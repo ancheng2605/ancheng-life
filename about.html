@@ -26,7 +26,7 @@ section{padding:96px 0}
 
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
-.btn svg{width:20px;height:20px;flex:none}
+.btn svg{width:20px;height:20px;flex:none;vertical-align:middle}
 .btn-gold{background:var(--gold);color:#fff}
 .btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
 .btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
@@ -37,7 +37,7 @@ section{padding:96px 0}
 /* Header (shared nav) */
 header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px}
+.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .menu{white-space:nowrap;display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
 .menu>li{position:relative}
@@ -61,12 +61,14 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
 .burger.open span:nth-child(2){opacity:0}
 .burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
 /* 內頁標題區 */
 .page-hero{padding:150px 0 78px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.72),rgba(36,48,60,.82)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
 .page-hero .eyebrow{color:var(--gold-soft)}
 .page-hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:.16em;font-weight:600;line-height:1.5}
 .page-hero p.lead{font-family:var(--sans);color:#e9e6de;max-width:620px;margin:16px auto 0;letter-spacing:.06em}
 .page-hero h1::after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
+
 /* About */
 .promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
 .promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 32px;text-align:center;transition:.4s;position:relative;overflow:hidden}
@@ -111,18 +113,27 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 
 /* 社群與最新消息 */
 .social{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:36px}
-.social .btn{min-width:220px;background:#fff}
-.social .btn:hover{background:var(--navy)}
-.news-list{max-width:940px;margin:52px auto 0;display:grid;gap:26px}
+.social .btn{min-width:220px;background:#fff;border-color:var(--line);color:var(--navy)}
+.social .btn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.social-grid{max-width:1080px;margin:52px auto 0;display:grid;grid-template-columns:5fr 7fr;gap:28px;align-items:start}
+.fb-wall-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.fb-wall-header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line);font-family:var(--sans)}
+.fb-wall-header strong{color:var(--navy);font-size:1rem;letter-spacing:.06em}
+.fb-wall-header span{font-size:.78rem;color:var(--gold);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:2px 10px}
+.fb-embed-placeholder{min-height:420px;border:1px dashed var(--gold);border-radius:10px;background:var(--cream);padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--sans);color:var(--muted);gap:10px}
+.fb-embed-placeholder b{color:var(--navy);font-size:1rem}
+.fb-embed-placeholder code{display:block;width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.82rem;color:var(--navy);text-align:left;overflow-x:auto}
+.news-list{display:grid;gap:24px}
 .news{display:grid;grid-template-columns:5fr 7fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.4s}
 .news:hover{box-shadow:var(--shadow);border-color:var(--gold-soft)}
-.news-img{min-height:240px;background:#3a4856 center/cover no-repeat}
-.news-body{padding:32px 36px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.news-img{min-height:220px;background:#3a4856 center/cover no-repeat}
+.news-body{padding:26px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .news-body .cat{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;color:var(--navy);border:1px solid var(--gold);border-radius:999px;padding:2px 14px}
-.news-body h3{color:var(--navy);font-size:1.28rem;letter-spacing:.06em;margin:14px 0 8px;line-height:1.6}
-.news-body p{font-family:var(--sans);color:var(--muted);font-size:.95rem}
-.news-body a{font-family:var(--sans);font-size:.9rem;letter-spacing:.1em;color:var(--navy);border-bottom:1px solid var(--gold);margin-top:16px}
+.news-body h3{color:var(--navy);font-size:1.2rem;letter-spacing:.06em;margin:12px 0 8px;line-height:1.55}
+.news-body p{font-family:var(--sans);color:var(--muted);font-size:.92rem}
+.news-body a{font-family:var(--sans);font-size:.9rem;letter-spacing:.1em;color:var(--navy);border-bottom:1px solid var(--gold);margin-top:14px}
 .news-body a:hover{color:var(--gold)}
+
 /* Footer */
 footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.08em}
 footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
@@ -164,6 +175,7 @@ footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
   .btn-verify{width:100%;padding:13px 16px;font-size:.92rem;border-radius:16px}
   .loc-card{padding:32px 20px}
   .loc-actions .btn,.social .btn{width:100%;max-width:340px}
+  .social-grid{grid-template-columns:1fr}
   .news{grid-template-columns:1fr}
   .news-img{min-height:200px}
   .news-body{padding:26px 24px}
@@ -173,13 +185,10 @@ footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
   .float-bar .f1,.float-bar .f2{background:var(--gold)}
   .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
 }
-
 </style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
-<!-- 共用導覽列 -->
 <header>
   <div class="container nav">
     <a href="index.html" class="brand">安誠生命禮儀</a>
@@ -195,205 +204,212 @@ footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
           <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
         </ul>
       </li>
-      <li><a href="incense.html">金誠金香鋪</a></li>
+      <li><a href="incense.html">金誠金香舖</a></li>
       <li><a href="contact.html#booking">預約諮詢</a></li>
       <li><a href="contact.html">聯絡我們</a></li>
-      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>LINE 線上諮詢</a></li>
+      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINE 線上諮詢</a></li>
     </ul>
   </div>
 </header>
 
 <main id="top">
-<section class="page-hero">
-  <div class="container reveal">
-    <p class="eyebrow">ABOUT ANCHENG</p>
-    <h1>關於安誠</h1>
-    <p class="lead">以誠相伴、帶著愛前行</p>
-  </div>
-</section>
-
-<!-- 品牌初心 -->
-<section id="story" class="alt">
-  <div class="container">
-    <p class="eyebrow">OUR BEGINNING</p>
-    <h2 class="section-title reveal">品牌創立初心</h2>
-    <div class="story reveal">
-      <p class="motto">以誠相伴・帶著愛前行</p>
-      <p class="body">告別，是每個家庭終會面對的時刻。在最不捨、也最慌亂的時候，家屬需要的是一位說得清楚、做得踏實、願意陪在身旁的人。</p>
-      <p class="body">「安」，是讓逝者安息、讓家人安心；「誠」，是待每一個家庭如同自己的家人。我們以誠信說明每一項服務與費用，以耐心傾聽每一份心意，陪您帶著思念與愛，好好道別，也好好向前走。</p>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">ABOUT ANCHENG</p>
+      <h1>關於安誠</h1>
+      <p class="lead">以誠相伴、帶著愛前行。合法立案、契約透明，用安穩與尊重陪每一個家庭走過告別。</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 三大服務承諾 -->
-<section id="promise">
-  <div class="container">
-    <p class="eyebrow">OUR PROMISES</p>
-    <h2 class="section-title reveal">三大服務承諾</h2>
-    <div class="promises">
-      <article class="promise reveal">
-        <div class="num">01</div>
-        <h3>契約公開透明</h3>
-        <div class="tag">絕無隱藏費用</div>
-        <p>服務內容與費用於簽約前逐項說明，白紙黑字載明於契約，讓家屬明明白白、安心託付。</p>
-      </article>
-      <article class="promise reveal">
-        <div class="num">02</div>
-        <h3>尊重多元信仰</h3>
-        <div class="tag">客製化專屬儀式</div>
-        <p>無論佛道教、基督天主教或無宗教信仰，皆依逝者心願與家庭習俗，量身規劃專屬儀式。</p>
-      </article>
-      <article class="promise reveal">
-        <div class="num">03</div>
-        <h3>一對一專責陪伴</h3>
-        <div class="tag">專責禮儀師全程服務</div>
-        <p>由專責禮儀師從接體到後續關懷全程陪同，隨時解答疑問，讓家屬不再孤單面對。</p>
-      </article>
+  <section id="promises">
+    <div class="container">
+      <p class="eyebrow">OUR PROMISES</p>
+      <h2 class="section-title reveal">以誠相伴・三大核心承諾</h2>
+      <p class="section-desc reveal">面對至親離世，家屬最需要的是安心。我們以誠信為本，用專業與溫度，陪您走過每一個重要時刻。</p>
+      <div class="promises">
+        <article class="promise reveal">
+          <div class="num">01</div>
+          <h3>契約公開透明</h3>
+          <div class="tag">絕無隱藏費用</div>
+          <p>服務內容與費用於簽約前逐項說明，清楚載明於契約，讓每一份託付都有依據。</p>
+        </article>
+        <article class="promise reveal">
+          <div class="num">02</div>
+          <h3>尊重多元信仰</h3>
+          <div class="tag">依心願規劃儀式</div>
+          <p>無論佛道教、基督天主教或無宗教信仰，皆依逝者心願與家庭習俗妥善安排。</p>
+        </article>
+        <article class="promise reveal">
+          <div class="num">03</div>
+          <h3>一對一專責陪伴</h3>
+          <div class="tag">禮儀師全程服務</div>
+          <p>由專責禮儀師陪伴家屬處理各項流程，耐心說明、即時回應，讓告別不再徬徨。</p>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 政府合法立案 -->
-<section id="license" class="alt">
-  <div class="container">
-    <p class="eyebrow">LICENSED &amp; REGISTERED</p>
-    <h2 class="section-title reveal">合法立案・安心託付</h2>
-    <div class="cert reveal">
-      <div class="cert-inner">
-        <h3>政府合法立案證明</h3>
-        <dl>
-          <div><dt>公司全銜</dt><dd>安誠生命禮儀有限公司<span class="nowrap">（統一編號：62075429）</span></dd></div>
-          <div><dt>殯葬服務業許可字號</dt><dd>新北府民殯字第1155116134號<span class="nowrap">（核可狀態：政府已核可）</span></dd></div>
-          <div><dt>登記地址</dt><dd>新北市板橋區海山路31號</dd></div>
-          <div><dt>台北服務處暨<br>金誠金香鋪門市</dt><dd>台北市大同區延平北路四段69號</dd></div>
-        </dl>
-        <p class="pledge">採用政府公告定型化契約・價格公開透明</p>
-        <div class="cert-verify">
-          <a class="btn btn-verify" href="https://www.mso.ntpc.gov.tw/home.jsp?id=e837ee31c63180d3&amp;act=be4f48068b2b0031&amp;dataserno=f061f23a1981976f6db9c784d44a619d&amp;mclassno=457bb1a658237ed42aa0c7573b39a1cd" target="_blank" rel="noopener noreferrer">前往新北市政府殯葬管理處查驗合法資格 ↗</a>
+  <section class="alt" id="story">
+    <div class="container">
+      <p class="eyebrow">OUR STORY</p>
+      <h2 class="section-title reveal">品牌故事與理念</h2>
+      <div class="story reveal">
+        <p class="motto">「真誠相伴，圓滿人生最後的溫柔。」</p>
+        <p class="body">在生命中最脆弱的時刻，家屬不需要冰冷的推銷與繁複的壓力，而是一位能聽懂心聲、把細節做好的陪伴者。安誠生命禮儀有限公司從傾聽出發，把每一場告別視為對生命的敬意。</p>
+        <p class="body">我們相信，好的禮儀不在鋪張，而在於貼近家屬的心情與逝者的尊嚴。從接體、豎靈、告別奠禮到後續的百日、對年、合爐與祭祀諮詢，安誠一步一步陪您完成，讓思念有安放的地方。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="license">
+    <div class="container">
+      <p class="eyebrow">OFFICIAL REGISTRATION</p>
+      <h2 class="section-title reveal">合法立案與透明保障</h2>
+      <p class="section-desc reveal">依法設立與許可，讓家屬在最需要依靠的時候，擁有清楚可查的保障。</p>
+      <div class="cert reveal">
+        <div class="cert-inner">
+          <h3>安誠生命禮儀有限公司・立案資訊</h3>
+          <dl>
+            <div><dt>公司名稱</dt><dd>安誠生命禮儀有限公司</dd></div>
+            <div><dt>統一編號</dt><dd>62075429</dd></div>
+            <div><dt>殯葬服務業許可字號</dt><dd>新北府民殯字第1155116134號</dd></div>
+            <div><dt>登記地址</dt><dd>新北市板橋區海山路31號</dd></div>
+            <div><dt>台北服務處暨金誠金香舖</dt><dd>台北市大同區延平北路四段69號</dd></div>
+            <div><dt>服務縣市</dt><dd>台北市、新北市、基隆市、新竹市、新竹縣</dd></div>
+            <div><dt>服務時間</dt><dd>24 小時全年無休</dd></div>
+          </dl>
+          <div class="pledge">契約公開透明・尊重多元信仰・一對一專責陪伴</div>
+          <div class="cert-verify">
+            <a class="btn btn-verify" href="https://www.mso.ntpc.gov.tw/home.jsp?id=e837ee31c63180d3&act=be4f48068b2b0031&dataserno=f061f23a1981976f6db9c784d44a619d&mclassno=457bb1a658237ed42aa0c7573b39a1cd" target="_blank" rel="noopener noreferrer">前往新北市政府民政局查詢許可字號 <span class="nowrap">（新北府民殯字第1155116134號）↗</span></a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 地緣優勢 -->
-<section id="location" class="location">
-  <div class="container">
-    <p class="eyebrow">LOCATION</p>
-    <h2 class="section-title reveal">地緣優勢</h2>
-    <div class="loc-card reveal">
-      <small>營業地址</small>
-      <div class="addr">台北市大同區延平北路四段69號</div>
-      <p>（緊鄰重慶北路交流道，迅速支援雙北、基隆、桃竹地區）</p>
-      <div class="loc-actions">
-        <a class="btn btn-gold" href="tel:0901227892">☎ 撥打 24H 服務專線</a>
-        <a class="btn btn-light" href="contact.html#map">查看門市地圖</a>
+  <section class="location" id="location">
+    <div class="container">
+      <p class="eyebrow">SERVICE AREA</p>
+      <h2 class="section-title reveal">雙北、基隆、新竹縣市・即時守護</h2>
+      <p class="section-desc reveal" style="color:#d7dce0">以雙北為核心，串聯基隆與新竹縣市，24 小時待命，第一時間回應您的需求。</p>
+      <div class="loc-card reveal">
+        <small>SERVICE REGIONS</small>
+        <div class="addr">台北市・新北市・基隆市・新竹市・新竹縣</div>
+        <p>登記地址：新北市板橋區海山路31號｜台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</p>
+        <div class="loc-actions">
+          <a class="btn btn-gold" href="tel:0901227892">☎ 24H 專線：0901-227-892 林先生</a>
+          <a class="btn btn-light" href="contact.html">查看完整聯絡與交通資訊 →</a>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 社群動態與最新消息 -->
-<section id="news">
-  <div class="container">
-    <p class="eyebrow">NEWS &amp; SOCIAL</p>
-    <h2 class="section-title reveal">安誠社群動態與最新消息</h2>
-    <p class="section-desc reveal">追蹤安誠社群，掌握禮俗知識與服務近況。</p>
-    <div class="social reveal">
-      <a class="btn btn-outline" href="https://www.facebook.com/share/1GqoDyUp8U/" target="_blank" rel="noopener noreferrer">安誠 Facebook</a>
-      <a class="btn btn-outline" href="https://www.instagram.com/ancheng2605?evlk=MWI4cTI2Zms2dTgzbA==" target="_blank" rel="noopener noreferrer">安誠 Instagram</a>
-      <a class="btn btn-outline" href="https://www.threads.com/@ancheng2605" target="_blank" rel="noopener noreferrer">安誠 Threads</a>
+  <section class="alt" id="updates">
+    <div class="container">
+      <p class="eyebrow">COMMUNITY &amp; NOTES</p>
+      <h2 class="section-title reveal">社群動態與禮俗分享</h2>
+      <p class="section-desc reveal">透過社群分享禮俗知識與日常陪伴，讓更多家庭在需要時能提早了解、心裡有底。</p>
+
+      <div class="social reveal">
+        <a class="btn btn-outline" href="https://www.facebook.com/ancheng2605" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+          安誠 Facebook
+        </a>
+        <a class="btn btn-outline" href="https://www.instagram.com/ancheng2605?evlk=MWI4cTI2Zms2dTgzbA==" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          安誠 Instagram
+        </a>
+        <a class="btn btn-outline" href="https://www.threads.com/@ancheng2605" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.609-4.558-.011-1.08-.434-2.027-1.192-2.667-.317.875-.819 1.622-1.497 2.222-.92.815-2.078 1.258-3.35 1.281-1.918.034-3.492-.941-3.917-2.426-.343-1.199.01-2.556.921-3.541.869-.94 2.13-1.477 3.551-1.512.976-.024 1.874.12 2.673.428-.068-1.16-.444-2.013-1.121-2.536-.669-.516-1.656-.767-2.933-.746-1.158.02-2.059.354-2.678.993l-1.474-1.436c.996-1.028 2.411-1.564 4.205-1.594 1.805-.031 3.249.42 4.29 1.341 1.076.952 1.648 2.342 1.701 4.132.515.236.993.53 1.428.882 1.253 1.015 1.915 2.467 1.929 4.2.015 1.87-.595 4.24-2.257 5.869-1.849 1.812-4.059 2.573-7.159 2.596zm.112-11.278c-1.883.046-2.99.908-2.893 2.248.055.764.685 1.35 1.568 1.335 1.704-.03 2.668-.934 2.866-2.688-.479-.622-1.035-.906-1.541-.895z"/></svg>
+          安誠 Threads
+        </a>
+      </div>
+
+      <div class="social-grid">
+        <!-- 左側：Facebook 即時動態牆嵌入框 -->
+        <aside class="fb-wall-box reveal" aria-label="Facebook 即時動態牆">
+          <div class="fb-wall-header">
+            <strong>Facebook 即時動態牆</strong>
+            <span>預留嵌入區</span>
+          </div>
+          <!-- 【請在此貼上 Facebook 官方 Page Plugin iframe 代碼】
+               範例（請將下方 data-href / src 替換為您的 Facebook 粉絲專頁網址與 Page Plugin 語法）：
+               <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fancheng2605&tabs=timeline&width=380&height=460&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" width="100%" height="460" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+          -->
+          <div class="fb-embed-placeholder">
+            <b>請在此貼上 Facebook 官方 Page Plugin iframe 代碼</b>
+            <p>於原始碼此處替換為 Meta 產生的 Page Plugin <code>&lt;iframe&gt;</code>，即可同步顯示安誠粉絲專頁最新貼文。</p>
+            <code>&lt;!-- 請在此貼上 Facebook 官方 Page Plugin iframe 代碼 --&gt;</code>
+          </div>
+        </aside>
+
+        <!-- 右側：2 張精選動態圖文卡片 -->
+        <div class="news-list">
+          <article class="news reveal">
+            <div class="news-img" style="background-image:url('https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1000&q=80')" role="img" aria-label="禮俗分享意境"></div>
+            <div class="news-body">
+              <span class="cat">INSTAGRAM 精選</span>
+              <h3>做七、百日、對年與合爐時程怎麼算？</h3>
+              <p>整理家屬最常詢問的治喪與後續祭祀重點，依家族信仰與實際狀況彈性調整，不讓禮俗成為負擔。</p>
+              <a href="https://www.instagram.com/ancheng2605?evlk=MWI4cTI2Zms2dTgzbA==" target="_blank" rel="noopener noreferrer">前往安誠 Instagram 查看 →</a>
+            </div>
+          </article>
+
+          <article class="news reveal">
+            <div class="news-img" style="background-image:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1000&q=80')" role="img" aria-label="陪伴與關懷意境"></div>
+            <div class="news-body">
+              <span class="cat">THREADS 日常隨筆</span>
+              <h3>把每一份思念，安放在溫柔而清楚的安排裡</h3>
+              <p>分享一線陪伴家屬的真實觀察與日常提醒：先穩定情緒、把流程看懂，每一步都能走得更從容。</p>
+              <a href="https://www.threads.com/@ancheng2605" target="_blank" rel="noopener noreferrer">前往安誠 Threads 閱讀 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
     </div>
-    <!-- 最新動態精選卡片：更新時替換圖片、分類、標題、摘要與貼文連結即可 -->
-    <div class="news-list">
-      <article class="news reveal">
-        <div class="news-img" role="img" aria-label="禮俗知識意境圖" style="background-image:url('https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=900&q=80')"></div>
-        <div class="news-body">
-          <span class="cat">禮俗知識</span>
-          <h3>百日、對年、合爐，時間怎麼算？</h3>
-          <p>各地習俗與各家傳承略有不同，日期建議事先與禮儀師及家中長輩確認。歡迎追蹤我們，認識後續祭祀的準備事項。</p>
-          <a href="https://www.facebook.com/share/1GqoDyUp8U/" target="_blank" rel="noopener noreferrer">前往 Facebook →</a>
-        </div>
-      </article>
-      <article class="news reveal">
-        <div class="news-img" role="img" aria-label="環保自然葬意境圖" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80')"></div>
-        <div class="news-body">
-          <span class="cat">環保自然葬</span>
-          <h3>樹葬、花葬、海葬，認識回歸自然的方式</h3>
-          <p>環保自然葬的申請資格與辦理時間依各地主管機關公告為準。安誠可協助您了解流程與所需文件。</p>
-          <a href="https://www.instagram.com/ancheng2605?evlk=MWI4cTI2Zms2dTgzbA==" target="_blank" rel="noopener noreferrer">前往 Instagram →</a>
-        </div>
-      </article>
-      <article class="news reveal">
-        <div class="news-img" role="img" aria-label="服務理念意境圖" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80')"></div>
-        <div class="news-body">
-          <span class="cat">服務理念</span>
-          <h3>簽約之前，請先把費用問清楚</h3>
-          <p>服務項目、內容與費用逐項確認，有疑問當場提出。讓每一分花費都清楚明白，家人才能安心道別。</p>
-          <a href="https://www.threads.com/@ancheng2605" target="_blank" rel="noopener noreferrer">前往 Threads →</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
 
-<!-- 共用頁尾 -->
 <footer>
   <div class="container">
     <div class="fb">安誠生命禮儀</div>
     <nav aria-label="頁尾導覽">
-      <a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香鋪</a>
+      <a href="index.html">首頁</a>
+      <a href="about.html">關於安誠</a>
+      <a href="chinese.html">中式服務流程</a>
+      <a href="western.html">西式追思流程</a>
+      <a href="burial.html">火葬／土葬／環保葬</a>
+      <a href="memorial.html">百日・對年・三年與合爐</a>
+      <a href="incense.html">金誠金香舖</a>
+      <a href="contact.html">聯絡我們</a>
     </nav>
     <div class="legal">
-      <div><span>安誠生命禮儀有限公司</span><i>｜</i><span>統一編號：62075429</span><i>｜</i><span>殯葬服務業許可字號：新北府民殯字第1155116134號</span></div>
-      <div><span>營業地址：台北市大同區延平北路四段69號</span><i>｜</i><span>24H 服務專線：<a href="tel:0901227892">0901-227-892</a> 林先生 / <a href="tel:0905121292">0905-121-292</a> 林小姐</span></div>
+      <div>安誠生命禮儀有限公司｜統一編號：62075429｜殯葬服務業許可字號：新北府民殯字第1155116134號｜登記地址：新北市板橋區海山路31號｜台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</div>
+      <div>24H 專線：<a href="tel:0901227892">0901-227-892 林先生</a>｜<a href="tel:0905121292">0905-121-292 林小姐</a></div>
     </div>
     <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
   </div>
 </footer>
 
-<!-- 手機版懸浮列 -->
 <nav class="float-bar" aria-label="快速聯絡">
-  <a class="f1" href="tel:0901227892">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    撥打林先生
-  </a>
-  <a class="f2" href="tel:0905121292">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    撥打林小姐
-  </a>
-  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
-    LINE 諮詢
-  </a>
+  <a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a>
+  <a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a>
+  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a>
 </nav>
 
 <script>
 (function(){
-  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
-  var sub=document.querySelector('.has-sub'), subBtn=sub.querySelector('.sub-toggle');
-  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}
-  burger.addEventListener('click',function(){
-    var open=menu.classList.toggle('open');
-    burger.classList.toggle('open',open);
-    burger.setAttribute('aria-expanded',open?'true':'false');
-  });
-  subBtn.addEventListener('click',function(e){
-    e.stopPropagation();
-    var o=sub.classList.toggle('open');
-    subBtn.setAttribute('aria-expanded',o?'true':'false');
-  });
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeAll);});
-  document.addEventListener('click',function(e){if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}});
-  window.addEventListener('resize',function(){if(window.innerWidth>960)closeAll();});
-
-  /* 捲動淡入 */
-  var items=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
-    items.forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);});
-  }else{items.forEach(function(el){el.classList.add('show');});}
+  const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
+  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
+  burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
+  subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
+  document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
+  window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
 })();
 </script>
 </body>
