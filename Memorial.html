@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百日・對年・三年與合爐｜安誠生命禮儀</title>
+<meta name="description" content="安誠生命禮儀百日、對年、三年與合爐祭祀說明，附祭祀日期參考工具、合爐流程與常見問題。">
+<style>
+:root{
+  --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;
+  --green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;
+  --radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin:0 auto}
+section{padding:96px 0}
+.eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
+.section-title{text-align:center;font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
+.section-title::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
+.section-desc{text-align:center;color:var(--muted);max-width:640px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
+.btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
+.btn-line:hover{background:var(--green-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 0 0 3px rgba(181,152,101,.2),0 8px 24px rgba(45,106,79,.45)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+
+/* Header (shared nav) */
+header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px}
+.brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.menu{display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
+.menu>li{position:relative}
+.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.96rem;letter-spacing:.1em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
+.menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
+.menu>li>a:not(.nav-cta):hover,.menu .sub-toggle:hover,.menu>li:focus-within>.sub-toggle{color:var(--gold-soft)}
+.menu>li>a:not(.nav-cta):hover::after,.menu .sub-toggle:hover::after{width:100%}
+.sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px;transition:.3s}
+.sub{list-style:none;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:240px;background:var(--navy);border:1px solid rgba(181,152,101,.4);border-radius:12px;padding:10px 0;opacity:0;visibility:hidden;transition:.3s;box-shadow:0 16px 36px rgba(0,0,0,.28)}
+.sub::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}
+.sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
+.has-sub:hover .sub,.has-sub.open .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.has-sub:hover .caret,.has-sub.open .caret{transform:rotate(225deg) translateY(-2px)}
+.menu a.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 22px;border-radius:999px;font-size:.9rem;letter-spacing:.05em;line-height:1.4}
+.menu a.nav-cta svg{width:18px;height:18px;flex:none}
+.menu a.nav-cta:hover{background:var(--green-deep);border-color:#c9ad7c;box-shadow:0 0 0 3px rgba(181,152,101,.2),0 6px 18px rgba(45,106,79,.5)}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
+/* Hero */
+.hero{min-height:100vh;padding:130px 0 90px;display:flex;align-items:center;position:relative;color:#fff;text-align:center;
+  background:linear-gradient(180deg,rgba(26,35,45,.55),rgba(36,48,60,.62)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
+.hero h1{font-size:clamp(2rem,5.4vw,3.6rem);letter-spacing:.14em;font-weight:600;line-height:1.5;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero .sub-line{margin-top:22px;font-family:var(--sans);font-size:clamp(1rem,2vw,1.2rem);letter-spacing:.14em;color:var(--gold-soft)}
+.hero .line-gold{width:60px;height:2px;background:var(--gold);margin:0 auto 28px}
+.hero-actions{margin-top:44px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:sans-serif;font-size:.72rem;letter-spacing:.3em;color:rgba(255,255,255,.6)}
+.scroll-hint::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.5);margin:8px auto 0;animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* About */
+.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+.promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 32px;text-align:center;transition:.4s;position:relative;overflow:hidden}
+.promise::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:.4s}
+.promise:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.promise:hover::before{transform:scaleX(1)}
+.promise .num{font-size:2.8rem;color:var(--gold-soft);font-weight:300;line-height:1;margin-bottom:14px}
+.promise h3{font-size:1.28rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.promise .tag{font-family:var(--sans);color:var(--gold);font-size:.92rem;letter-spacing:.08em;margin-bottom:16px}
+.promise p{font-family:var(--sans);color:var(--muted);font-size:.94rem}
+
+/* Services overview */
+.services{background:#fff}
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:60px}
+.service-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:400px;color:#fff;display:flex;align-items:flex-end;box-shadow:var(--shadow)}
+.service-card .bg{position:absolute;inset:0;transition:transform .8s ease;background-size:cover;background-position:center;background-color:#3a4856}
+.service-card:hover .bg{transform:scale(1.07)}
+.service-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,35,45,.05) 25%,rgba(26,35,45,.88) 100%)}
+.service-body{position:relative;z-index:2;padding:36px;width:100%}
+.service-body .idx{font-family:sans-serif;color:var(--gold-soft);letter-spacing:.3em;font-size:.8rem}
+.service-body h3{font-size:1.5rem;letter-spacing:.08em;margin:6px 0 10px;line-height:1.5}
+.service-body p{font-family:var(--sans);font-size:.96rem;color:#e9e6de;max-width:440px}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--sans);font-size:.92rem;letter-spacing:.12em;color:var(--gold-soft);border-bottom:1px solid var(--gold);padding-bottom:2px;transition:.3s}
+.service-card:hover .more{color:#fff;gap:14px}
+.bg1{background-image:url("https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#5b6b7a,#24303C)}
+.bg2{background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#8a8068,#3a4856)}
+.bg3{background-image:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#4d6359,#24303C)}
+.bg4{background-image:url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#5f6f80,#24303C)}
+
+/* Shop banner */
+.shop{background:#efebe2}
+.shop-card{display:grid;grid-template-columns:5fr 6fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.shop-visual{position:relative;min-height:380px;color:#fff;display:flex;align-items:flex-end;
+  background:linear-gradient(180deg,rgba(26,35,45,.1),rgba(26,35,45,.78)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat,linear-gradient(135deg,#8a7650,#24303C)}
+.shop-visual::before{content:"";position:absolute;inset:18px;border:1px solid rgba(217,201,166,.6);border-radius:8px;pointer-events:none}
+.shop-visual .seal{position:relative;padding:40px 38px}
+.shop-visual .seal b{display:block;font-size:2.2rem;letter-spacing:.3em;font-weight:600}
+.shop-visual .seal span{font-family:var(--sans);color:var(--gold-soft);letter-spacing:.2em;font-size:.9rem}
+.shop-body{padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
+.shop-body .eyebrow{text-align:left;letter-spacing:.25em}
+.shop-body h3{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--navy);letter-spacing:.06em;line-height:1.55;margin-bottom:20px}
+.shop-body h3::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin-top:16px}
+.shop-body p{font-family:var(--sans);color:var(--muted);font-size:.98rem;line-height:1.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.chips span{font-family:var(--sans);font-size:.84rem;letter-spacing:.06em;color:var(--navy);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 14px}
+.shop-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+
+/* Booking + Contact */
+.booking{background:var(--cream)}
+.book-grid{display:grid;grid-template-columns:6fr 5fr;gap:36px;margin-top:60px;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 40px;box-shadow:var(--shadow)}
+.form-card h3{font-size:1.3rem;color:var(--navy);letter-spacing:.1em;margin-bottom:6px}
+.form-card .hint{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:26px}
+.field{margin-bottom:18px;font-family:var(--sans)}
+.field label{display:block;font-size:.88rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.field label em{color:#a8553d;font-style:normal;margin-left:3px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.96rem;color:var(--text);background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:.3s}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(181,152,101,.2);background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.form-card .btn{width:100%;margin-top:6px}
+.form-status{margin-top:16px;font-family:var(--sans);font-size:.93rem;display:none;padding:12px 16px;border-radius:10px;line-height:1.7}
+.form-status.ok{display:block;background:#e7f1ec;color:var(--green-deep);border:1px solid #b9d6c7}
+.form-status.err{display:block;background:#f7e9e4;color:#8a4330;border:1px solid #e5c3b8}
+.privacy{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
+
+.info-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:44px 38px;box-shadow:var(--shadow);border:1px solid rgba(181,152,101,.45)}
+.info-card h3{font-size:1.3rem;letter-spacing:.1em;color:var(--gold-soft);margin-bottom:24px}
+.info-row{font-family:var(--sans);margin-bottom:22px}
+.info-row small{display:block;color:var(--gold);letter-spacing:.22em;font-size:.76rem;margin-bottom:4px}
+.info-row strong{font-weight:500;font-size:1.02rem;color:#fff;letter-spacing:.04em}
+.tel{display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:13px 18px;margin-bottom:10px;transition:.3s}
+.tel:hover{background:var(--gold);border-color:var(--gold)}
+.tel small{font-size:.86rem;letter-spacing:.14em;color:#cfd2d6}
+.tel:hover small{color:#fff}
+.tel b{font-size:1.25rem;letter-spacing:.05em;font-weight:600}
+.badge{font-family:var(--sans);display:inline-block;margin-top:8px;padding:4px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.08em}
+.map-frame{margin-top:36px;position:relative;min-height:380px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#e6e1d6}
+.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-link{text-align:center;margin-top:18px}
+
+/* Footer */
+footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.08em}
+footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
+footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}
+footer nav a:hover{color:var(--gold-soft)}
+
+.float-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:1100px){.menu{gap:20px}.menu a,.menu .sub-toggle{font-size:.9rem;letter-spacing:.06em}}
+@media (max-width:1024px){
+  .promises{gap:18px}.promise{padding:36px 22px}
+  .book-grid{grid-template-columns:1fr}
+}
+
+/* Mobile */
+@media (max-width:900px){
+  body{padding-bottom:68px}
+  section{padding:68px 0}
+  .burger{display:block}
+  .menu{position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s ease;border-bottom:1px solid rgba(181,152,101,.3)}
+  .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}
+  .menu>li{width:100%;text-align:center}
+  .menu>li>a:not(.nav-cta),.menu .sub-toggle{display:block;width:100%;padding:16px 0;font-size:1.05rem}
+  .menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{display:none}
+  .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .4s ease}
+  .sub::before{display:none}
+  .has-sub:hover .sub,.has-sub:focus-within .sub{transform:none}
+  .has-sub.open .sub{max-height:300px;padding:6px 0;transform:none}
+  .sub a{padding:13px 0;font-size:.98rem;color:#d6d2c6}
+  .menu li:last-child{padding:12px 0 0;text-align:center}
+  .menu a.nav-cta{padding:12px 28px;justify-content:center}
+  .hero{padding:110px 0 80px}
+  .hero-actions .btn{width:100%;max-width:340px}
+  .scroll-hint{display:none}
+  .promises,.service-grid{grid-template-columns:1fr}
+  .service-card{min-height:340px}
+  .service-body{padding:26px}
+  .shop-card{grid-template-columns:1fr}
+  .shop-visual{min-height:240px}
+  .shop-visual .seal{padding:30px 28px}
+  .shop-body{padding:34px 24px}
+  .shop-actions .btn{width:100%}
+  .form-card{padding:32px 22px}
+  .two{grid-template-columns:1fr}
+  .info-card{padding:34px 24px}
+  .map-frame{min-height:300px}
+  .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
+  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
+  .float-bar a svg{width:20px;height:20px}
+  .float-bar .f1,.float-bar .f2{background:var(--gold)}
+  .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
+}
+
+/* ===== 分頁專用樣式 ===== */
+.menu a.current,.sub a.current,.menu .sub-toggle.current{color:var(--gold-soft)}
+.menu .sub-toggle.current::after{width:100%}
+.page-hero{padding:150px 0 84px;color:#fff;text-align:center;position:relative;
+  background:linear-gradient(180deg,rgba(26,35,45,.74),rgba(36,48,60,.84)),var(--hero-img) center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
+.crumb{font-family:var(--sans);font-size:.84rem;letter-spacing:.12em;color:var(--gold-soft);margin-bottom:18px}
+.crumb a:hover{color:#fff}
+.page-hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.14em;font-weight:600;line-height:1.5}
+.page-hero .line-gold{width:60px;height:2px;background:var(--gold);margin:22px auto}
+.page-hero .lead{font-family:var(--sans);max-width:680px;margin:0 auto;color:#e6e2d6;font-size:1.02rem;letter-spacing:.06em}
+.page-hero .hero-actions{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+section.tight{padding:80px 0}
+.flow{display:grid;grid-template-columns:repeat(9,1fr);margin-top:56px;position:relative}
+.flow::before{content:"";position:absolute;top:28px;left:5.5%;right:5.5%;height:1px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.flow a{text-align:center;padding:0 4px;position:relative;display:block}
+.flow .dot{width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:1.2rem;border:4px solid var(--cream);box-shadow:0 0 0 1px var(--gold);transition:.4s;position:relative;z-index:1}
+.flow a:hover .dot{background:var(--gold);color:#fff;transform:scale(1.08)}
+.flow .t{display:block;font-family:var(--sans);font-size:.84rem;letter-spacing:.04em;color:var(--navy);line-height:1.55}
+.steps{margin-top:60px;position:relative}
+.step-item{display:grid;grid-template-columns:84px 1fr;gap:0 24px;position:relative;padding-bottom:36px}
+.step-item::before{content:"";position:absolute;left:41px;top:84px;bottom:0;width:1px;background:repeating-linear-gradient(180deg,var(--gold) 0 6px,transparent 6px 12px)}
+.step-item:last-child{padding-bottom:0}
+.step-item:last-child::before{display:none}
+.step-num{width:84px;height:84px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;border:5px solid var(--cream);box-shadow:0 0 0 1px var(--gold);font-size:1.9rem;line-height:1;position:relative;z-index:1}
+.step-num small{font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;margin-top:5px;color:var(--gold)}
+.step-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 36px;box-shadow:0 6px 24px rgba(36,48,60,.06);transition:.4s}
+.step-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step-card h3{font-size:1.4rem;color:var(--navy);letter-spacing:.08em;line-height:1.5}
+.step-card .time{display:inline-block;margin:6px 0 12px;font-family:var(--sans);font-size:.8rem;letter-spacing:.12em;color:var(--gold);border:1px solid var(--gold-soft);border-radius:999px;padding:1px 14px}
+.step-card p.d{font-family:var(--sans);color:var(--muted);font-size:.96rem}
+.step-card h4{font-family:var(--sans);font-size:.84rem;letter-spacing:.2em;color:var(--navy);margin:20px 0 8px}
+.ticks{list-style:none;font-family:var(--sans);font-size:.94rem;color:var(--text)}
+.ticks li{position:relative;padding-left:22px;margin-bottom:6px}
+.ticks li::before{content:"";position:absolute;left:3px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.note{font-family:var(--sans);font-size:.9rem;background:#f4efe3;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#5a5446;margin-top:16px;line-height:1.8}
+.note b{color:var(--navy)}
+.step-link{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:.9rem;letter-spacing:.1em;color:var(--green);border-bottom:1px solid var(--gold)}
+.step-link:hover{color:var(--gold)}
+.memo{background:#fff}
+.memo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:56px}
+.memo-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:36px 34px}
+.memo-card.wide{grid-column:1/-1}
+.memo-card h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.memo-card h3 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;font-family:var(--sans)}
+.memo-card .sub-d{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:18px}
+.check{list-style:none;font-family:var(--sans);font-size:.95rem}
+.check li{margin-bottom:10px}
+.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.7}
+.check input{margin-top:.4em;width:18px;height:18px;accent-color:var(--green);flex:none}
+.check input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold)}
+.check b{color:var(--navy);font-weight:600}
+.tbl{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.93rem;margin:6px 0 4px}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+.tbl th{color:var(--gold);letter-spacing:.14em;font-size:.8rem;font-weight:500}
+.tbl td:first-child{white-space:nowrap;color:var(--navy);font-weight:600}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.yes,.no{font-family:var(--sans);font-size:.93rem;border-radius:12px;padding:18px 20px;line-height:1.85}
+.yes{background:#e9f1ec;border:1px solid #c5ddcf}
+.no{background:#f7ece7;border:1px solid #e8cdc2}
+.yes h5,.no h5{letter-spacing:.14em;font-size:.84rem;margin-bottom:6px;font-weight:600}
+.yes h5{color:var(--green-deep)}.no h5{color:#8a4330}
+.memo-foot{font-family:var(--sans);font-size:.86rem;color:var(--muted);text-align:center;margin-top:30px}
+.memo-tools{text-align:center;margin-top:26px}
+.cta{background:var(--navy);color:#fff;text-align:center;padding:84px 0;
+  background:linear-gradient(rgba(36,48,60,.94),rgba(26,35,45,.96)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2000&q=70") center/cover,var(--navy)}
+.cta h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:.12em;font-weight:600}
+.cta h2::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
+.cta p{font-family:var(--sans);color:#c9ccd0;max-width:560px;margin:18px auto 0}
+.cta .hero-actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:50px}
+.tab{font-family:var(--sans);font-size:1rem;letter-spacing:.08em;padding:13px 28px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--navy);cursor:pointer;transition:.3s}
+.tab:hover{background:rgba(181,152,101,.14)}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{display:none;margin-top:44px}
+.panel.active{display:block}
+.panel-intro{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 34px;font-family:var(--sans);color:var(--muted);font-size:.96rem;margin-bottom:50px}
+.panel-intro b{color:var(--navy)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.icard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:34px 30px;transition:.4s}
+.icard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.icard h3{font-size:1.2rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.icard .tag{font-family:var(--sans);font-size:.85rem;color:var(--gold);letter-spacing:.1em;margin-bottom:14px}
+.icard p{font-family:var(--sans);font-size:.93rem;color:var(--muted);margin-bottom:12px}
+.mini-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px;counter-reset:ms}
+.mini{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;text-align:center;counter-increment:ms}
+.mini::before{content:counter(ms);display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--gold-soft);margin:0 auto 14px;box-shadow:0 0 0 1px var(--gold),0 0 0 5px #fff;font-size:1.1rem}
+.mini h3{font-size:1.08rem;color:var(--navy);letter-spacing:.08em;margin-bottom:8px}
+.mini p{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+.alt{background:#fff}
+@media (max-width:1024px){.mini-steps{grid-template-columns:1fr 1fr}.cards3{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .page-hero{padding:116px 0 64px}
+  .page-hero .hero-actions .btn,.cta .hero-actions .btn{width:100%;max-width:340px}
+  section.tight{padding:60px 0}
+  .flow{grid-template-columns:repeat(3,1fr);row-gap:26px;margin-top:40px}
+  .flow::before{display:none}
+  .step-item{grid-template-columns:56px 1fr;gap:0 14px}
+  .step-item::before{left:27px;top:56px}
+  .step-num{width:56px;height:56px;font-size:1.3rem;border-width:3px}
+  .step-num small{display:none}
+  .step-card{padding:22px 20px}
+  .step-card h3{font-size:1.2rem}
+  .memo-grid,.two-col,.cards3,.mini-steps{grid-template-columns:1fr}
+  .memo-card{padding:26px 20px}
+  .panel-intro{padding:22px 20px}
+  .tab{padding:11px 20px;font-size:.94rem}
+  .tbl td:first-child{white-space:normal}
+}
+@media print{
+  header,footer,.float-bar,.page-hero,.flow-sec,.steps-sec,.cta,.memo-tools,.panel-sec{display:none!important}
+  body{background:#fff;padding:0}
+  .memo{padding:0}
+  .memo-card{break-inside:avoid;border:1px solid #bbb}
+}
+
+/* ===== 第二批分頁追加樣式 ===== */
+.faq{max-width:860px;margin:50px auto 0}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;transition:.3s}
+.faq details[open]{border-color:var(--gold);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 22px;font-family:var(--sans);font-size:1rem;color:var(--navy);letter-spacing:.04em;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 22px 20px;font-family:var(--sans);font-size:.94rem;color:var(--muted);line-height:1.9}
+.flow.four{grid-template-columns:repeat(4,1fr)}
+.flow.four::before{left:12.5%;right:12.5%}
+.flow.four .dot{width:64px;height:64px;font-size:1rem;letter-spacing:.04em}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 22px;margin-top:50px}
+.tbl-wrap .tbl{min-width:640px}
+.calc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);max-width:800px;margin:50px auto 0}
+.calc-row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+.calc-row .field{flex:1;min-width:200px;margin:0}
+.calc-row .btn{padding:13px 28px}
+.res{margin-top:26px;display:none}
+.res.show{display:block}
+.res .lun{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin-bottom:8px}
+.res .lun b{color:var(--navy)}
+.shop-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.meta-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;text-align:center;font-family:var(--sans)}
+.meta-box small{display:block;color:var(--gold);letter-spacing:.2em;font-size:.76rem;margin-bottom:6px}
+.meta-box strong{display:block;color:var(--navy);font-weight:500;font-size:1.02rem;line-height:1.7}
+.meta-box a.t{display:block;color:var(--navy);font-weight:500}
+.meta-box a.t:hover{color:var(--gold)}
+@media (max-width:900px){
+  .flow.four{grid-template-columns:repeat(2,1fr)}
+  .shop-meta{grid-template-columns:1fr}
+  .calc-card{padding:24px 20px}
+  .tbl-wrap{padding:6px 14px}
+}
+</style>
+</head>
+<body>
+
+<!-- 共用導覽列 -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand">安誠生命禮儀</a>
+    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html#about">關於安誠</a></li>
+      <li class="has-sub">
+        <button class="sub-toggle current" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
+        <ul class="sub">
+          <li><a href="chinese.html">中式服務流程</a></li>
+          <li><a href="western.html">西式追思流程</a></li>
+          <li><a href="burial.html">火葬／土葬／環保葬</a></li>
+          <li><a class="current" aria-current="page" href="memorial.html">百日・對年・三年與合爐</a></li>
+        </ul>
+      </li>
+      <li><a href="incense.html">金誠金香舖</a></li>
+      <li><a href="index.html#booking">預約諮詢</a></li>
+      <li><a href="index.html#contact">聯絡我們</a></li>
+      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>LINE 線上諮詢</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<section class="page-hero" style="--hero-img:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=2000&q=80')">
+  <div class="container reveal">
+    <div class="crumb"><a href="index.html">首頁</a> ／ <a href="index.html#services">禮儀服務</a> ／ 百日・對年・三年與合爐</div>
+    <h1>百日・對年・三年與合爐</h1>
+    <div class="line-gold"></div>
+    <p class="lead">喪禮結束後，還有許多重要的紀念與祭祀。我們協助家屬釐清時程、準備供品與儀式，一步步安心完成。</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="tel:0901227892">☎ 24H 諮詢專線</a>
+      <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>LINE 線上諮詢</a>
+    </div>
+  </div>
+</section>
+<section id="flow" class="flow-sec tight">
+  <div class="container">
+    <p class="eyebrow">MEMORIAL TIMELINE</p>
+    <h2 class="section-title reveal">後續祭祀時程</h2>
+    <p class="section-desc reveal">四個重要時間點，是家屬後續最需要留意的祭祀。點選可跳至說明。</p>
+    <div class="flow four reveal"><a href="#step-1"><span class="dot">百日</span><span class="t">往生後 100 天</span></a><a href="#step-2"><span class="dot">對年</span><span class="t">往生滿一年</span></a><a href="#step-3"><span class="dot">三年</span><span class="t">往生後第三年</span></a><a href="#step-4"><span class="dot">合爐</span><span class="t">牌位併入祖先</span></a></div>
+  </div>
+</section>
+<section class="steps-sec tight" style="padding-top:0">
+  <div class="container"><div class="steps">
+<article class="step-item reveal" id="step-1">
+  <div class="step-num">1<small>STEP</small></div>
+  <div class="step-card">
+    <h3>百日</h3>
+    <span class="time">往生後第 100 天</span>
+    <p class="d">百日是喪禮後第一個重要的祭祀，代表逝者離世已滿一百天。家屬以祭拜與誦經表達思念，也象徵逐漸走出最初的悲傷。</p>
+    <h4>我們協助</h4>
+    <ul class="ticks"><li>協助擇日與規劃簡單祭拜，或邀請法師誦經</li><li>準備供品與金紙（可至同址金香舖由專人配紙）</li><li>協助通知親友與場地安排</li><li>說明家屬當天的流程與需要配合的事項</li></ul>
+    <div class="note"><b>常見說法：</b>祭拜日期常見「寧前不後」，也就是可提前辦理，但不宜延後；實際請與禮儀師或家中長輩確認。</div>
+    <a class="step-link" href="incense.html">前往金誠金香舖準備供品 →</a>
+  </div>
+</article>
+<article class="step-item reveal" id="step-2">
+  <div class="step-num">2<small>STEP</small></div>
+  <div class="step-card">
+    <h3>對年</h3>
+    <span class="time">往生滿一年（依農曆）</span>
+    <p class="d">對年即逝者往生滿一週年，是喪禮後最重要的紀念日之一。許多家庭會舉行較完整的祭拜或法會，並依習俗完成除靈（撤除臨時靈位）。</p>
+    <h4>我們協助</h4>
+    <ul class="ticks"><li>協助規劃對年法會或祭拜形式</li><li>說明除靈的時機與儀式</li><li>準備供品與法會用品</li><li>視需要協助通知親友與場地</li></ul>
+    <div class="note"><b>家屬須知：</b>對年的日期通常依<b>農曆往生日</b>計算；是否在此時除靈，各地習俗不同，請與禮儀師確認。</div>
+    
+  </div>
+</article>
+<article class="step-item reveal" id="step-3">
+  <div class="step-num">3<small>STEP</small></div>
+  <div class="step-card">
+    <h3>三年</h3>
+    <span class="time">往生後第三年</span>
+    <p class="d">三年是喪期的最後一個重要儀式，傳統上也是完成合爐的常見時機。家屬以較完整的祭祀，圓滿整個喪期。</p>
+    <h4>我們協助</h4>
+    <ul class="ticks"><li>協助擇日與祭祀規劃</li><li>說明三年儀式與合爐的銜接方式</li><li>準備供品與祭祀用品</li><li>必要時協助邀請法師或長輩主持</li></ul>
+    <div class="note"><b>算法不同：</b>「三年」的計算在各地不同，有人指滿兩週年、也有人指滿三週年。請與禮儀師或家中長輩確認，也可使用下方日期工具比較。</div>
+    
+  </div>
+</article>
+<article class="step-item reveal" id="step-4">
+  <div class="step-num">4<small>STEP</small></div>
+  <div class="step-card">
+    <h3>合爐</h3>
+    <span class="time">依習俗擇日（常見於三年後）</span>
+    <p class="d">合爐是將逝者的牌位併入祖先牌位，從此與祖先共同受祀，象徵逝者正式成為家族祖先的一員。</p>
+    <h4>我們協助</h4>
+    <ul class="ticks"><li>協助擇日與儀式用品準備</li><li>說明牌位過爐（併入祖先牌位）的流程</li><li>若家中尚無祖先牌位，協助討論設立方式</li><li>說明合爐後的日常祭祀安排</li></ul>
+    <div class="note"><b>家屬須知：</b>合爐時機與做法因地區與家族而異，有些家庭在對年或三年時完成，請先與家中長輩討論。</div>
+    
+  </div>
+</article>
+  </div></div>
+</section>
+<section id="calc" class="alt tight">
+  <div class="container">
+    <p class="eyebrow">DATE HELPER</p>
+    <h2 class="section-title reveal">祭祀日期參考工具</h2>
+    <p class="section-desc reveal">輸入往生日期（國曆），即可參考百日、對年與三年的大約日期。僅供參考，正式日期請以禮儀師擇日為準。</p>
+    <div class="calc-card reveal">
+      <div class="calc-row">
+        <div class="field"><label for="dod">往生日期（國曆）</label><input type="date" id="dod"></div>
+        <button class="btn btn-gold" type="button" id="calcBtn">計算參考日期</button>
+      </div>
+      <div class="res" id="res">
+        <p class="lun" id="lun"></p>
+        <table class="tbl"><thead><tr><th>項目</th><th>參考日期（國曆）</th><th>說明</th></tr></thead><tbody id="resBody"></tbody></table>
+        <div class="note"><b>提醒：</b>百日以往生日為第一天起算；對年與三年依「農曆往生日」推算。因各地習俗與農曆閏月等差異，且常有「寧前不後」的做法，請務必再與禮儀師或家中長輩確認，實際日期以擇日為準。</div>
+      </div>
+      <div class="note" id="calcErr" style="display:none"></div>
+    </div>
+  </div>
+</section>
+<section id="hel" class="tight">
+  <div class="container">
+    <p class="eyebrow">MERGING THE ALTAR</p>
+    <h2 class="section-title reveal">合爐流程說明</h2>
+    <p class="section-desc reveal">一般常見的合爐步驟如下。實際依地方習俗與家族傳統調整，請以禮儀師與長輩的說明為準。</p>
+    <div class="steps"><article class="step-item reveal">
+  <div class="step-num">1<small>STEP</small></div>
+  <div class="step-card">
+    <h3>擇日</h3>
+    <p class="d">合爐須擇吉日辦理，可由禮儀師、廟宇或家中長輩協助決定。</p>
+    <ul class="ticks" style="margin-top:12px"><li>確認家族成員時間</li><li>避開特殊節日與家人不便的時段</li></ul>
+  </div>
+</article>
+<article class="step-item reveal">
+  <div class="step-num">2<small>STEP</small></div>
+  <div class="step-card">
+    <h3>準備供品與用品</h3>
+    <p class="d">依地方習俗準備牲禮或素果、金紙與香燭，並預先備妥逝者牌位與祖先牌位。</p>
+    <ul class="ticks" style="margin-top:12px"><li>可至金誠金香舖由專人協助配紙</li><li>確認所需用品清單</li></ul>
+  </div>
+</article>
+<article class="step-item reveal">
+  <div class="step-num">3<small>STEP</small></div>
+  <div class="step-card">
+    <h3>祭告祖先</h3>
+    <p class="d">由家中長輩或主祭者向祖先稟告，說明今日合爐之意，並上香祭拜。</p>
+    <ul class="ticks" style="margin-top:12px"><li>說明稟告內容與順序</li><li>家屬依序上香</li></ul>
+  </div>
+</article>
+<article class="step-item reveal">
+  <div class="step-num">4<small>STEP</small></div>
+  <div class="step-card">
+    <h3>牌位過爐</h3>
+    <p class="d">依儀式將逝者牌位併入祖先牌位或香爐，完成合爐。</p>
+    <ul class="ticks" style="margin-top:12px"><li>由主祭者或禮儀師引導</li><li>視地方習俗，可能需要焚化臨時靈位</li></ul>
+  </div>
+</article>
+<article class="step-item reveal">
+  <div class="step-num">5<small>STEP</small></div>
+  <div class="step-card">
+    <h3>後續祭祀</h3>
+    <p class="d">合爐後，逝者隨祖先於每年的節日與忌日一同祭祀。</p>
+    <ul class="ticks" style="margin-top:12px"><li>說明日常祭祀與忌日時的處理</li><li>提醒下次祭祀重要日期</li></ul>
+  </div>
+</article></div>
+  </div>
+</section>
+<section id="faq" class="alt tight">
+  <div class="container">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="section-title reveal">常見疑問</h2>
+    <div class="faq reveal"><details><summary>對年一定要做法會嗎？</summary><div class="ans">不一定。許多家庭只做簡單的祭拜，也有家庭邀請法師誦經，依家屬意願與預算而定，禮儀師會依您的需求規劃。</div></details><details><summary>家裡沒有祖先牌位，可以合爐嗎？</summary><div class="ans">可以。可與禮儀師討論設立新的祖先牌位，或以簡化方式處理。建議先與家中長輩溝通。</div></details><details><summary>為什麼會說祭拜日期「寧前不後」？</summary><div class="ans">這是民間常見的說法，指祭拜可提前、不宜延後。是否採用、提前多少，各家習慣不同，可請禮儀師協助決定。</div></details><details><summary>農曆有閏月時，日期要怎麼算？</summary><div class="ans">閏月的處理各地做法不同，建議由禮儀師或擇日老師協助決定，不必自己傷腦筋。</div></details><details><summary>需要的金紙和供品去哪裡準備？</summary><div class="ans">可到同址的金誠金香舖，由專人依儀式與預算協助配紙與搭配，也可先以 LINE 預約。</div></details></div>
+  </div>
+</section>
+<section class="cta">
+  <div class="container reveal">
+    <h2>需要專人為您說明？</h2>
+    <p>無論是否已有規劃，歡迎隨時與我們聯繫。我們將由一對一禮儀師，依您的信仰與習俗，耐心說明每一個步驟。</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="index.html#booking">預約諮詢</a>
+      <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>加入官方 LINE</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="fb">安誠生命禮儀</div>
+    <nav aria-label="頁尾導覽">
+      <a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香舖</a>
+    </nav>
+    <div style="margin-bottom:6px">台北市大同區延平北路四段69號｜24H 專線 0901-227-892 林先生・0905-121-292 林小姐</div>
+    <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
+  </div>
+</footer>
+
+<!-- 手機版懸浮列 -->
+<nav class="float-bar" aria-label="快速聯絡">
+  <a class="f1" href="tel:0901227892">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    撥打林先生
+  </a>
+  <a class="f2" href="tel:0905121292">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    撥打林小姐
+  </a>
+  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
+    LINE 諮詢
+  </a>
+</nav>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
+  var sub=document.querySelector('.has-sub'), subBtn=sub.querySelector('.sub-toggle');
+  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}
+  burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false');});
+  subBtn.addEventListener('click',function(e){e.stopPropagation();var o=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',o?'true':'false');});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeAll);});
+  document.addEventListener('click',function(e){if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}});
+  window.addEventListener('resize',function(){if(window.innerWidth>900)closeAll();});
+
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
+    items.forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);});
+  }else{items.forEach(function(el){el.classList.add('show');});}
+
+  var pb=document.getElementById('printMemo');
+  if(pb){pb.addEventListener('click',function(){window.print();});}
+
+  var tabs=document.querySelectorAll('.tab');
+  if(tabs.length){
+    function pick(id,focus){
+      tabs.forEach(function(t){var on=t.getAttribute('data-p')===id;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;if(on&&focus)t.focus();});
+      document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('active',p.id==='panel-'+id);});
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){pick(t.getAttribute('data-p'));history.replaceState(null,'','#'+t.getAttribute('data-p'));});
+      t.addEventListener('keydown',function(e){
+        var n=-1;if(e.key==='ArrowRight')n=(i+1)%tabs.length;if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;
+        if(n>-1){e.preventDefault();pick(tabs[n].getAttribute('data-p'),true);}
+      });
+    });
+    var h=(location.hash||'').replace('#','');
+    if(h&&document.getElementById('panel-'+h)){pick(h);setTimeout(function(){var el=document.getElementById('tabs');if(el)el.scrollIntoView();},50);}
+  }
+})();
+</script>
+
+<script>
+function lunarOf(d){
+  var p=new Intl.DateTimeFormat('en-u-ca-chinese',{month:'numeric',day:'numeric'}).formatToParts(d),m='',dd='';
+  p.forEach(function(x){if(x.type==='month')m=x.value;if(x.type==='day')dd=x.value;});
+  return {m:m,leap:/bis/i.test(m),n:parseInt(m,10),d:parseInt(dd,10)};
+}
+function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);}
+function anniv(start,years){
+  var t=lunarOf(start),base=new Date(start.getFullYear()+years,start.getMonth(),start.getDate(),12),i,c,l,best=null;
+  for(i=-35;i<=35;i++){c=addDays(base,i);l=lunarOf(c);
+    if(l.n===t.n&&!l.leap&&l.d===t.d)return c;
+    if(l.n===t.n&&!l.leap&&l.d===29&&t.d===30)best=c;}
+  return best;
+}
+
+
+(function(){
+  var btn=document.getElementById('calcBtn');if(!btn)return;
+  var inp=document.getElementById('dod'),res=document.getElementById('res'),body=document.getElementById('resBody'),lun=document.getElementById('lun'),err=document.getElementById('calcErr');
+  function fmt(d){return d.toLocaleDateString('zh-TW',{year:'numeric',month:'long',day:'numeric',weekday:'long'});}
+  function row(a,b,c){return '<tr><td>'+a+'</td><td>'+b+'</td><td>'+c+'</td></tr>';}
+  btn.addEventListener('click',function(){
+    err.style.display='none';res.classList.remove('show');
+    if(!inp.value){err.textContent='請先選擇往生日期。';err.style.display='block';return;}
+    var p=inp.value.split('-'),s=new Date(+p[0],+p[1]-1,+p[2],12);
+    try{
+      var l=lunarOf(s),h='';
+      var y1=anniv(s,1),y2=anniv(s,2),y3=anniv(s,3);
+      lun.innerHTML='往生日期換算為農曆：<b>'+l.n+' 月 '+l.d+' 日'+(l.leap?'（閏月）':'')+'</b>';
+      h+=row('百日',fmt(addDays(s,99)),'往生當日算第 1 天，第 100 天');
+      h+=row('對年（滿一年）',y1?fmt(y1):'請洽禮儀師擇日','依農曆往生日');
+      h+=row('三年（算法一）',y2?fmt(y2):'請洽禮儀師擇日','滿兩週年（往生後第三年）');
+      h+=row('三年（算法二）',y3?fmt(y3):'請洽禮儀師擇日','滿三週年');
+      body.innerHTML=h;res.classList.add('show');
+    }catch(e){err.textContent='您的瀏覽器暫時無法換算農曆，請直接與禮儀師聯繫擇日。';err.style.display='block';}
+  });
+})();
+
+</script>
+</body>
+</html>
