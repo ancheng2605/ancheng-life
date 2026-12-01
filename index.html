@@ -362,11 +362,14 @@ footer nav a:hover{color:var(--gold-soft)}
       <div class="form-card reveal">
         <h3>線上預約表單</h3>
         <p class="hint">標示 <span style="color:#a8553d">*</span> 為必填欄位</p>
-        <form id="bookForm" novalidate>
+        <form id="bookForm" action="https://formsubmit.co/ancheng2605@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="【安誠官網】新的線上預約諮詢通知！">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
           <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="two">
-            <div class="field"><label for="f-name">您的稱呼<em>*</em></label><input id="f-name" name="姓名" type="text" required placeholder="例如：王先生／王小姐"></div>
-            <div class="field"><label for="f-phone">聯絡電話<em>*</em></label><input id="f-phone" name="電話" type="tel" required inputmode="tel" placeholder="例如：0912-345-678"></div>
+            <div class="field"><label for="f-name">您的稱呼<em>*</em></label><input id="f-name" name="您的稱呼" type="text" required placeholder="例如：王先生／王小姐"></div>
+            <div class="field"><label for="f-phone">聯絡電話<em>*</em></label><input id="f-phone" name="聯絡電話" type="tel" required inputmode="tel" placeholder="例如：0912-345-678"></div>
           </div>
           <div class="two">
             <div class="field"><label for="f-topic">諮詢項目<em>*</em></label>
@@ -392,7 +395,7 @@ footer nav a:hover{color:var(--gold-soft)}
               <option>隨時皆可</option><option>上午（9:00–12:00）</option><option>下午（12:00–18:00）</option><option>晚上（18:00–21:00）</option>
             </select>
           </div>
-          <div class="field"><label for="f-msg">想詢問的內容</label><textarea id="f-msg" name="留言" placeholder="簡單說明您的需求或疑問，例如：預計日期、宗教信仰、預算考量等"></textarea></div>
+          <div class="field"><label for="f-msg">想詢問的內容</label><textarea id="f-msg" name="想詢問的內容" placeholder="簡單說明您的需求或疑問，例如：預計日期、宗教信仰、預算考量等"></textarea></div>
           <button class="btn btn-gold" type="submit" id="submitBtn">送出預約諮詢</button>
           <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
           <p class="privacy">您所填寫的資料僅用於聯繫與諮詢服務，不會提供予第三方。</p>
@@ -459,11 +462,6 @@ footer nav a:hover{color:var(--gold-soft)}
 
 <script>
 (function(){
-  /* ====== 表單 Email 通知設定 ======
-     使用 FormSubmit 服務（免後端）。請把下方信箱改為「接收預約通知」的 Email。
-     第一次送出後，該信箱會收到一封啟用確認信，點擊確認後即可正常收信。 */
-  var NOTIFY_EMAIL = 'your-email@example.com';
-
   var burger=document.getElementById('burger'), menu=document.getElementById('menu');
   var sub=document.querySelector('.has-sub'), subBtn=sub.querySelector('.sub-toggle');
   function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}
@@ -493,17 +491,15 @@ footer nav a:hover{color:var(--gold-soft)}
   function show(cls,msg){status.className='form-status '+cls;status.textContent=msg;}
   form.addEventListener('submit',function(ev){
     ev.preventDefault();
-    var name=form.elements['姓名'].value.trim(), phone=form.elements['電話'].value.trim(), topic=form.elements['諮詢項目'].value;
+    var name=form.elements['您的稱呼'].value.trim(), phone=form.elements['聯絡電話'].value.trim(), topic=form.elements['諮詢項目'].value;
     if(!name||!phone||!topic){show('err','請填寫稱呼、聯絡電話與諮詢項目。');return;}
     if(!/^[0-9+\-\s()]{8,}$/.test(phone)){show('err','請輸入正確的聯絡電話。');return;}
     if(form.elements['_honey'].value){return;}
-    if(NOTIFY_EMAIL==='your-email@example.com'){show('err','表單尚未設定收件信箱。請撥打 0901-227-892 林先生或 0905-121-292 林小姐，或使用 LINE 諮詢。');return;}
+    /* 以 form 的 action（FormSubmit）為準，改用其 AJAX 端點，送出後留在本頁顯示成功訊息 */
+    var endpoint=form.getAttribute('action').replace('https://formsubmit.co/','https://formsubmit.co/ajax/');
     var fd=new FormData(form);
-    fd.append('_subject','【安誠官網】新的預約諮詢－'+name);
-    fd.append('_template','table');
-    fd.append('_captcha','false');
     btn.disabled=true;btn.textContent='送出中…';
-    fetch('https://formsubmit.co/ajax/'+encodeURIComponent(NOTIFY_EMAIL),{method:'POST',headers:{'Accept':'application/json'},body:fd})
+    fetch(endpoint,{method:'POST',headers:{'Accept':'application/json'},body:fd})
       .then(function(r){return r.json().then(function(j){if(!r.ok||j.success==='false'||j.success===false)throw new Error();return j;});})
       .then(function(){form.reset();show('ok','已收到您的預約，我們將盡快與您聯繫。若為緊急事件，請直接撥打 24 小時專線。');})
       .catch(function(){show('err','送出失敗，請稍後再試，或直接撥打 0901-227-892 林先生／0905-121-292 林小姐。');})
