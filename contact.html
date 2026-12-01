@@ -26,7 +26,7 @@ section{padding:96px 0}
 
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
-.btn svg{width:20px;height:20px;flex:none}
+.btn svg{width:20px;height:20px;flex:none;vertical-align:middle}
 .btn-gold{background:var(--gold);color:#fff}
 .btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
 .btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
@@ -37,7 +37,7 @@ section{padding:96px 0}
 /* Header (shared nav) */
 header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px}
+.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .menu{white-space:nowrap;display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
 .menu>li{position:relative}
@@ -61,14 +61,16 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
 .burger.open span:nth-child(2){opacity:0}
 .burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
 /* 內頁標題區 */
 .page-hero{padding:150px 0 78px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.72),rgba(36,48,60,.82)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
 .page-hero .eyebrow{color:var(--gold-soft)}
 .page-hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:.16em;font-weight:600;line-height:1.5}
 .page-hero p.lead{font-family:var(--sans);color:#e9e6de;max-width:620px;margin:16px auto 0;letter-spacing:.06em}
 .page-hero h1::after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
-.booking{background:var(--cream)}
-.book-grid{display:grid;grid-template-columns:6fr 5fr;gap:36px;margin-top:60px;align-items:start}
+
+.booking{background:var(--cream);padding-top:72px}
+.book-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:stretch}
 .form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 40px;box-shadow:var(--shadow)}
 .form-card h3{font-size:1.3rem;color:var(--navy);letter-spacing:.1em;margin-bottom:6px}
 .form-card .hint{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:26px}
@@ -87,23 +89,11 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .form-status.err{display:block;background:#f7e9e4;color:#8a4330;border:1px solid #e5c3b8}
 .privacy{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
 
-.info-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:44px 38px;box-shadow:var(--shadow);border:1px solid rgba(181,152,101,.45)}
+.info-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:44px 38px;box-shadow:var(--shadow);border:1px solid rgba(181,152,101,.45);display:flex;flex-direction:column}
 .info-card h3{font-size:1.3rem;letter-spacing:.1em;color:var(--gold-soft);margin-bottom:24px}
 .info-row{font-family:var(--sans);margin-bottom:22px}
 .info-row small{display:block;color:var(--gold);letter-spacing:.22em;font-size:.76rem;margin-bottom:4px}
 .info-row strong{font-weight:500;font-size:1.02rem;color:#fff;letter-spacing:.04em}
-.tel{display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:13px 18px;margin-bottom:10px;transition:.3s}
-.tel:hover{background:var(--gold);border-color:var(--gold)}
-.tel small{font-size:.86rem;letter-spacing:.14em;color:#cfd2d6}
-.tel:hover small{color:#fff}
-.tel b{font-size:1.25rem;letter-spacing:.05em;font-weight:600}
-.badge{font-family:var(--sans);display:inline-block;margin-top:8px;padding:4px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.08em}
-.map-frame{margin-top:36px;position:relative;min-height:380px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#e6e1d6}
-.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map-link{text-align:center;margin-top:18px}
-.booking{padding-top:72px}
-.book-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;margin-top:0}
-.info-card{display:flex;flex-direction:column}
 .info-card .btn{width:100%;margin-top:auto}
 .pill{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--sans);color:#fff;border-radius:999px;padding:15px 28px;margin-top:12px;border:1px solid transparent;transition:.3s}
 .pill span{letter-spacing:.14em}
@@ -111,6 +101,12 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .pill-dark{background:#121920;border-color:rgba(181,152,101,.55)}
 .pill-gold{background:var(--gold)}
 .pill:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.3);border-color:var(--gold-soft)}
+
+.map-section{background:#fff}
+.map-frame{margin-top:36px;position:relative;min-height:380px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#e6e1d6}
+.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-link{text-align:center;margin-top:22px}
+
 /* Footer */
 footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.08em}
 footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
@@ -165,7 +161,6 @@ footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
 </head>
 <body>
 
-<!-- 共用導覽列 -->
 <header>
   <div class="container nav">
     <a href="index.html" class="brand">安誠生命禮儀</a>
@@ -181,206 +176,179 @@ footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
           <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
         </ul>
       </li>
-      <li><a href="incense.html">金誠金香鋪</a></li>
+      <li><a href="incense.html">金誠金香舖</a></li>
       <li><a href="contact.html#booking">預約諮詢</a></li>
       <li><a href="contact.html">聯絡我們</a></li>
-      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>LINE 線上諮詢</a></li>
+      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINE 線上諮詢</a></li>
     </ul>
   </div>
 </header>
 
 <main id="top">
-<section class="page-hero">
-  <div class="container reveal">
-    <p class="eyebrow">BOOKING &amp; CONTACT</p>
-    <h1>預約諮詢與聯絡我們</h1>
-    <p class="lead">留下您的聯絡方式，我們將由專人儘速與您聯繫。若為緊急事件，請直接撥打 24 小時專線。</p>
-  </div>
-</section>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">CONTACT &amp; BOOKING</p>
+      <h1>預約諮詢與聯絡我們</h1>
+      <p class="lead">24 小時全年無休守護。無論緊急治喪、生前規劃、禮俗疑問或金誠金香舖配紙洽詢，皆可隨時聯繫。</p>
+    </div>
+  </section>
 
-<section id="booking" class="booking">
-  <div class="container">
-    <div class="book-grid">
-      <!-- 左：線上預約表單 -->
-      <div class="form-card reveal">
-        <h3>線上預約表單</h3>
-        <p class="hint">標示 <span style="color:#a8553d">*</span> 為必填欄位</p>
-        <form id="bookForm" action="https://formsubmit.co/3d8c2fa2a644129e28d49f85a2c90f3f" method="POST">
-          <input type="hidden" name="_subject" value="【安誠官網】新的線上預約諮詢通知！">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="two">
-            <div class="field"><label for="f-name">您的稱呼<em>*</em></label><input id="f-name" name="您的稱呼" type="text" required placeholder="例如：王先生／王小姐"></div>
-            <div class="field"><label for="f-phone">聯絡電話<em>*</em></label><input id="f-phone" name="聯絡電話" type="tel" required inputmode="tel" placeholder="例如：0912-345-678"></div>
-          </div>
-          <div class="two">
-            <div class="field"><label for="f-topic">諮詢項目<em>*</em></label>
-              <select id="f-topic" name="諮詢項目" required>
-                <option value="">請選擇</option>
-                <option>中式服務流程</option>
-                <option>西式追思流程</option>
-                <option>火葬／土葬／環保葬</option>
-                <option>百日・對年・三年與合爐</option>
-                <option>金誠金香鋪（配紙／禮俗諮詢）</option>
-                <option>其他</option>
-              </select>
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="book-grid">
+        <div class="form-card reveal">
+          <h3>線上預約諮詢</h3>
+          <p class="hint">填寫基本聯絡方式與需求方向，專責人員將儘速與您聯繫。</p>
+          <form id="bookingForm" novalidate>
+            <div class="hp" aria-hidden="true">
+              <label for="website">請勿填寫此欄位</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
             </div>
-            <div class="field"><label for="f-area">所在縣市</label>
-              <select id="f-area" name="所在縣市">
-                <option value="">請選擇</option>
-                <option>台北市</option><option>新北市</option><option>基隆市</option><option>新竹市</option><option>新竹縣</option><option>其他</option>
-              </select>
+            <div class="two">
+              <div class="field">
+                <label for="name">您的稱呼<em>*</em></label>
+                <input type="text" id="name" name="name" placeholder="例如：林先生 / 王小姐" required>
+              </div>
+              <div class="field">
+                <label for="phone">聯絡電話<em>*</em></label>
+                <input type="tel" id="phone" name="phone" placeholder="例如：0912-345-678" required>
+              </div>
             </div>
+            <div class="two">
+              <div class="field">
+                <label for="topic">諮詢項目</label>
+                <select id="topic" name="topic">
+                  <option value="緊急治喪協助">緊急治喪協助</option>
+                  <option value="生前契約與禮儀規劃">生前契約與禮儀規劃</option>
+                  <option value="百日・對年・三年・合爐">百日・對年・三年・合爐</option>
+                  <option value="金誠金香舖代客配紙與祭祀">金誠金香舖代客配紙與祭祀</option>
+                  <option value="其他禮俗或服務諮詢">其他禮俗或服務諮詢</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="region">所在縣市</label>
+                <select id="region" name="region">
+                  <option value="台北市">台北市</option>
+                  <option value="新北市">新北市</option>
+                  <option value="基隆市">基隆市</option>
+                  <option value="新竹市">新竹市</option>
+                  <option value="新竹縣">新竹縣</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">需求說明</label>
+              <textarea id="message" name="message" placeholder="可簡述信仰習俗、方便聯繫時段或想了解的流程與配紙項目"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold">送出諮詢需求</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            <p class="privacy">您的聯絡資料僅供安誠生命禮儀有限公司回覆諮詢使用，敬請安心。</p>
+          </form>
+        </div>
+
+        <aside class="info-card reveal" aria-label="24 小時聯絡與據點資訊">
+          <h3>24 小時專線與據點資訊</h3>
+          <div class="info-row">
+            <small>24H EMERGENCY HOTLINE</small>
+            <a class="tel" href="tel:0901227892"><small>林先生</small><b>0901-227-892</b></a>
+            <a class="tel" href="tel:0905121292"><small>林小姐</small><b>0905-121-292</b></a>
+            <span class="badge">24 小時全年無休・即時回應</span>
           </div>
-          <div class="field"><label for="f-time">方便聯絡時段</label>
-            <select id="f-time" name="方便聯絡時段">
-              <option>隨時皆可</option><option>上午（9:00–12:00）</option><option>下午（12:00–18:00）</option><option>晚上（18:00–21:00）</option>
-            </select>
+          <div class="info-row">
+            <small>REGISTERED ADDRESS</small>
+            <strong>安誠生命禮儀有限公司｜新北市板橋區海山路31號</strong>
           </div>
-          <div class="field"><label for="f-msg">想詢問的內容</label><textarea id="f-msg" name="想詢問的內容" placeholder="簡單說明您的需求或疑問，例如：預計日期、宗教信仰、預算考量等"></textarea></div>
-          <button class="btn btn-gold" type="submit" id="submitBtn">送出預約諮詢</button>
-          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-          <p class="privacy">您所填寫的資料僅用於聯繫與諮詢服務，不會提供予第三方。</p>
-        </form>
+          <div class="info-row">
+            <small>TAIPEI OFFICE &amp; INCENSE SHOP</small>
+            <strong>台北服務處暨金誠金香舖｜台北市大同區延平北路四段69號</strong>
+          </div>
+          <div class="info-row">
+            <small>SERVICE AREAS</small>
+            <strong>台北市、新北市、基隆市、新竹市、新竹縣</strong>
+          </div>
+          <a class="pill pill-dark" href="tel:0901227892"><span>直撥林先生</span><b>0901-227-892</b></a>
+          <a class="pill pill-gold" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><span>官方 LINE</span><b>線上諮詢</b></a>
+        </aside>
       </div>
+    </div>
+  </section>
 
-      <!-- 右：聯絡資訊 -->
-      <aside class="info-card reveal" id="contact">
-        <h3>聯絡資訊</h3>
-        <div class="info-row">
-          <small>24H HOTLINE 緊急服務專線</small>
-          <a class="pill pill-dark" href="tel:0901227892"><span>林先生</span><b>0901-227-892</b></a>
-          <a class="pill pill-gold" href="tel:0905121292"><span>林小姐</span><b>0905-121-292</b></a>
-        </div>
-        <div class="info-row">
-          <small>ADDRESS 營業地址</small>
-          <strong>台北市大同區延平北路四段69號</strong>
-        </div>
-        <div class="info-row">
-          <small>SERVICE AREA 服務範圍</small>
-          <strong>台北市、新北市、基隆市、新竹市、新竹縣</strong><br>
-          <span class="badge">24小時全年無休・到府服務</span>
-        </div>
-        <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>加入安誠官方 LINE</a>
-      </aside>
+  <section class="map-section" id="map">
+    <div class="container">
+      <p class="eyebrow">LOCATION MAP</p>
+      <h2 class="section-title reveal">台北服務處暨金誠金香舖位置</h2>
+      <p class="section-desc reveal">門市位於台北市大同區延平北路四段69號，歡迎預約到店洽詢或辦理祭祀配紙。</p>
+      <div class="map-frame reveal">
+        <iframe title="金誠金香舖與安誠生命禮儀台北服務處地圖" src="https://www.google.com/maps?q=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="map-link">
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟導航 ↗</a>
+      </div>
     </div>
-
-    <!-- 橫幅地圖 -->
-    <div class="map-frame reveal" id="map">
-      <iframe title="安誠生命禮儀 門市地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
-        src="https://www.google.com/maps?q=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F&hl=zh-TW&z=17&output=embed"></iframe>
-    </div>
-    <div class="map-link">
-      <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟導航</a>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
 
-<!-- 共用頁尾 -->
 <footer>
   <div class="container">
     <div class="fb">安誠生命禮儀</div>
     <nav aria-label="頁尾導覽">
-      <a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香鋪</a>
+      <a href="index.html">首頁</a>
+      <a href="about.html">關於安誠</a>
+      <a href="chinese.html">中式服務流程</a>
+      <a href="western.html">西式追思流程</a>
+      <a href="burial.html">火葬／土葬／環保葬</a>
+      <a href="memorial.html">百日・對年・三年與合爐</a>
+      <a href="incense.html">金誠金香舖</a>
+      <a href="contact.html">聯絡我們</a>
     </nav>
     <div class="legal">
-      <div><span>安誠生命禮儀有限公司</span><i>｜</i><span>統一編號：62075429</span><i>｜</i><span>殯葬服務業許可字號：新北府民殯字第1155116134號</span></div>
-      <div><span>營業地址：台北市大同區延平北路四段69號</span><i>｜</i><span>24H 服務專線：<a href="tel:0901227892">0901-227-892</a> 林先生 / <a href="tel:0905121292">0905-121-292</a> 林小姐</span></div>
+      <div>安誠生命禮儀有限公司｜統一編號：62075429｜殯葬服務業許可字號：新北府民殯字第1155116134號｜登記地址：新北市板橋區海山路31號｜台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</div>
+      <div>24H 專線：<a href="tel:0901227892">0901-227-892 林先生</a>｜<a href="tel:0905121292">0905-121-292 林小姐</a></div>
     </div>
     <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
   </div>
 </footer>
 
-<!-- 手機版懸浮列 -->
 <nav class="float-bar" aria-label="快速聯絡">
-  <a class="f1" href="tel:0901227892">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    撥打林先生
-  </a>
-  <a class="f2" href="tel:0905121292">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    撥打林小姐
-  </a>
-  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
-    LINE 諮詢
-  </a>
+  <a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a>
+  <a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a>
+  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a>
 </nav>
 
 <script>
 (function(){
-  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
-  var sub=document.querySelector('.has-sub'), subBtn=sub.querySelector('.sub-toggle');
-  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}
-  burger.addEventListener('click',function(){
-    var open=menu.classList.toggle('open');
-    burger.classList.toggle('open',open);
-    burger.setAttribute('aria-expanded',open?'true':'false');
-  });
-  subBtn.addEventListener('click',function(e){
-    e.stopPropagation();
-    var o=sub.classList.toggle('open');
-    subBtn.setAttribute('aria-expanded',o?'true':'false');
-  });
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeAll);});
-  document.addEventListener('click',function(e){if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}});
-  window.addEventListener('resize',function(){if(window.innerWidth>960)closeAll();});
+  const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
+  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
+  burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
+  subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
+  document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
+  window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
 
-  /* 捲動淡入 */
-  var items=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
-    items.forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);});
-  }else{items.forEach(function(el){el.classList.add('show');});}
-
-  /* 預約表單 */
-  var form=document.getElementById('bookForm'), status=document.getElementById('formStatus'), btn=document.getElementById('submitBtn');
-  function show(cls,msg){status.className='form-status '+cls;status.textContent=msg;}
-
-  /* ====== 雙通道送出設定 ====== */
-  var W3F_URL='https://api.web3forms.com/submit';
-  var W3F_KEY='fda3da67-a233-4a42-882f-44713c7fd9ba';
-  var SUBJECT='【安誠官網】新的線上預約諮詢通知！';
-  var FS_URL='https://formsubmit.co/ajax/3d8c2fa2a644129e28d49f85a2c90f3f';
-  var FIELDS=['您的稱呼','聯絡電話','諮詢項目','所在縣市','方便聯絡時段','想詢問的內容'];
-
-  /* fetch 加上逾時保護：連線異常或太久沒回應時，視為失敗，交給備援通道 */
-  function request(url,opts,ms){
-    var ctl=('AbortController' in window)?new AbortController():null, timer=null;
-    if(ctl){opts.signal=ctl.signal;timer=setTimeout(function(){ctl.abort();},ms);}
-    return fetch(url,opts).then(function(r){clearTimeout(timer);return r;},function(e){clearTimeout(timer);throw e;});
+  const form=document.getElementById('bookingForm'),status=document.getElementById('formStatus');
+  if(form&&status){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(form.website&&form.website.value.trim()!=='')return;
+      const name=form.name.value.trim(),phone=form.phone.value.trim();
+      if(!name||!phone){
+        status.className='form-status err';
+        status.textContent='請填寫您的稱呼與聯絡電話，或直接撥打 24H 專線 0901-227-892 / 0905-121-292。';
+        return;
+      }
+      const topic=form.topic.value,region=form.region.value,msg=form.message.value.trim();
+      const summary=`【安誠生命禮儀線上諮詢】稱呼：${name}｜電話：${phone}｜縣市：${region}｜項目：${topic}${msg?`｜說明：${msg}`:''}`;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(summary).catch(()=>{});
+      }
+      status.className='form-status ok';
+      status.innerHTML='已為您整理諮詢摘要（並嘗試複製至剪貼簿）。若需立即聯繫，請直接撥打 24H 專線或點擊下方加入官方 LINE 傳送需求：<br><a href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:600">前往安誠官方 LINE 傳送諮詢 →</a>';
+    });
   }
-  function sendWeb3Forms(){
-    var data={access_key:W3F_KEY,subject:SUBJECT,from_name:'安誠官網'};
-    FIELDS.forEach(function(f){data[f]=form.elements[f].value.trim();});
-    return request(W3F_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)},15000)
-      .then(function(r){return r.json().then(function(j){if(!r.ok||j.success!==true)throw new Error('web3forms');return j;});});
-  }
-  function sendFormSubmit(){
-    var fd=new FormData(form); /* 含 _subject、_template、_captcha 等隱藏欄位，與同一份表單資料 */
-    return request(FS_URL,{method:'POST',headers:{'Accept':'application/json'},body:fd},60000)
-      .then(function(r){return r.json().then(function(j){if(!r.ok||j.success===false||j.success==='false')throw new Error('formsubmit');return j;});});
-  }
-
-  form.addEventListener('submit',function(ev){
-    ev.preventDefault();
-    var name=form.elements['您的稱呼'].value.trim(), phone=form.elements['聯絡電話'].value.trim(), topic=form.elements['諮詢項目'].value;
-    if(!name||!phone||!topic){show('err','請填寫稱呼、聯絡電話與諮詢項目。');return;}
-    if(!/^[0-9+\-\s()]{8,}$/.test(phone)){show('err','請輸入正確的聯絡電話。');return;}
-    if(form.elements['_honey'].value){return;}
-    btn.disabled=true;btn.textContent='送出中…';status.className='form-status';status.textContent='';
-    /* 第一順位：Web3Forms（高速通道）；失敗時自動切換 FormSubmit（備援通道） */
-    sendWeb3Forms()
-      .catch(function(){
-        show('info','※ 系統繁忙，已為您切換至備援通道傳送，約需 10～30 秒，請稍候勿關閉視窗…');
-        return sendFormSubmit();
-      })
-      .then(function(){form.reset();show('ok','感謝您的預約，安誠禮儀團隊將於最快時間與您聯繫！');})
-      .catch(function(){show('err','送出失敗，請稍後再試，或直接撥打 0901-227-892 林先生／0905-121-292 林小姐。');})
-      .finally(function(){btn.disabled=false;btn.textContent='送出預約諮詢';});
-  });
 })();
 </script>
 </body>
