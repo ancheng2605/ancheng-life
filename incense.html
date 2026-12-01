@@ -1,140 +1,346 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>金誠金香舖｜安誠生命禮儀有限公司</title>
-<meta name="description" content="金誠金香舖位於台北市大同區延平北路四段69號，提供節慶金紙、環保香品、治喪做七百日對年合爐代客配紙與免費禮俗諮詢。">
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>金誠金香舖｜台北市大同區延平北路四段69號・安誠生命禮儀有限公司</title>
+<meta name="description" content="金誠金香舖位於台北市大同區延平北路四段69號，提供初一十五、清明中元節慶金紙、環保香品，以及治喪做七、百日、對年、合爐代客配紙與免費禮俗諮詢。">
 <style>
-:root{--navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;--green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;--radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+:root{
+  --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;
+  --green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;
+  --radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.container{width:min(1160px,92%);margin:0 auto}section{padding:96px 0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin:0 auto}
+section{padding:96px 0}
 .eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
 .section-title{text-align:center;font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
-.section-title:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
-.section-desc{text-align:center;color:var(--muted);max-width:680px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
+.section-title::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
+.section-desc{text-align:center;color:var(--muted);max-width:660px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
+
+/* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
-.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
-.btn-line{background:var(--green);color:#fff;border-color:var(--gold)}.btn-line:hover{background:var(--green-deep);transform:translateY(-2px)}
-.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}.btn-outline:hover{background:var(--navy);color:#fff}
+.btn svg{width:20px;height:20px;flex:none;vertical-align:middle}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
+.btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
+.btn-line:hover{background:var(--green-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 0 0 3px rgba(181,152,101,.2),0 8px 24px rgba(45,106,79,.45)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+
+/* Header (shared nav) */
 header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
 .brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px;white-space:nowrap}
-.brand:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.menu{white-space:nowrap;display:flex;align-items:center;gap:24px;list-style:none;font-family:var(--sans)}
-.menu>li{position:relative}.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.92rem;letter-spacing:.06em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
-.menu>li>a:not(.nav-cta):after,.menu .sub-toggle:after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
-.menu>li>a:hover,.menu .sub-toggle:hover{color:var(--gold-soft)}.menu>li>a:hover:after,.menu .sub-toggle:hover:after{width:100%}
-.sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px}
+.brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.menu{white-space:nowrap;display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
+.menu>li{position:relative}
+.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.96rem;letter-spacing:.1em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
+.menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
+.menu>li>a:not(.nav-cta):hover,.menu .sub-toggle:hover,.menu>li:focus-within>.sub-toggle{color:var(--gold-soft)}
+.menu>li>a:not(.nav-cta):hover::after,.menu .sub-toggle:hover::after{width:100%}
+.sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px;transition:.3s}
 .sub{list-style:none;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:240px;background:var(--navy);border:1px solid rgba(181,152,101,.4);border-radius:12px;padding:10px 0;opacity:0;visibility:hidden;transition:.3s;box-shadow:0 16px 36px rgba(0,0,0,.28)}
-.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}.sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
+.sub::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}
+.sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
 .has-sub:hover .sub,.has-sub.open .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.menu a.nav-cta{display:inline-flex;align-items:center;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 18px;border-radius:999px;font-size:.88rem}
-.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
-.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}.burger.open span:nth-child(2){opacity:0}.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
-.page-hero{padding:150px 0 78px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.68),rgba(36,48,60,.82)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,#24303C}
-.page-hero .eyebrow{color:var(--gold-soft)}.page-hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:.16em;font-weight:600;line-height:1.5}.page-hero h1:after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
-.page-hero .lead{font-family:var(--sans);color:#e9e6de;max-width:680px;margin:16px auto 0;letter-spacing:.06em}
-.alt{background:#fff}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
-footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.04em}
+.has-sub:hover .caret,.has-sub.open .caret{transform:rotate(225deg) translateY(-2px)}
+.menu a.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 22px;border-radius:999px;font-size:.9rem;letter-spacing:.05em;line-height:1.4}
+.menu a.nav-cta svg{width:18px;height:18px;flex:none}
+.menu a.nav-cta:hover{background:var(--green-deep);border-color:#c9ad7c;box-shadow:0 0 0 3px rgba(181,152,101,.2),0 6px 18px rgba(45,106,79,.5)}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+
+/* 內頁標題區 */
+.page-hero{padding:150px 0 78px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.72),rgba(36,48,60,.82)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
+.page-hero .eyebrow{color:var(--gold-soft)}
+.page-hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:.16em;font-weight:600;line-height:1.5}
+.page-hero p.lead{font-family:var(--sans);color:#e9e6de;max-width:660px;margin:16px auto 0;letter-spacing:.06em}
+.page-hero h1::after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
+.hero-cta-wrap{margin-top:28px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+/* 門市特色與服務項目 */
+.incense-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.incense-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:38px 30px;text-align:center;transition:.35s;position:relative;overflow:hidden}
+.incense-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:.35s}
+.incense-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.incense-card:hover::before{transform:scaleX(1)}
+.incense-card .num{font-size:2.5rem;color:var(--gold-soft);font-weight:300;line-height:1;margin-bottom:12px}
+.incense-card h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;margin-bottom:8px}
+.incense-card .tag{font-family:var(--sans);color:var(--gold);font-size:.9rem;letter-spacing:.06em;margin-bottom:14px}
+.incense-card p{font-family:var(--sans);color:var(--muted);font-size:.94rem}
+
+.alt{background:#fff}
+
+/* 門市資訊與交通 */
+.store-info{background:var(--navy);color:#fff}
+.store-info .section-title{color:#fff}
+.store-box{max-width:860px;margin:48px auto 0;text-align:center;border:1px solid rgba(181,152,101,.5);border-radius:var(--radius);padding:40px 32px;background:rgba(255,255,255,.04)}
+.store-box small{display:block;font-family:var(--sans);color:var(--gold);letter-spacing:.22em;margin-bottom:10px}
+.store-box .addr{font-size:clamp(1.2rem,3vw,1.7rem);letter-spacing:.08em}
+.store-box p{font-family:var(--sans);color:var(--gold-soft);margin-top:10px}
+.store-actions{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* 社群動態牆 + 2 張祭祀知識精選卡片 */
+.social-grid{max-width:1080px;margin:52px auto 0;display:grid;grid-template-columns:5fr 7fr;gap:28px;align-items:start}
+.fb-wall-box{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.fb-wall-header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line);font-family:var(--sans)}
+.fb-wall-header strong{color:var(--navy);font-size:1rem;letter-spacing:.06em}
+.fb-wall-header span{font-size:.78rem;color:var(--gold);background:#fff;border:1px solid var(--gold-soft);border-radius:999px;padding:2px 10px}
+.fb-embed-placeholder{min-height:420px;border:1px dashed var(--gold);border-radius:10px;background:#fff;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--sans);color:var(--muted);gap:10px}
+.fb-embed-placeholder b{color:var(--navy);font-size:1rem}
+.fb-embed-placeholder code{display:block;width:100%;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.82rem;color:var(--navy);text-align:left;overflow-x:auto}
+.notes-stack{display:grid;gap:24px}
+.note-card{display:grid;grid-template-columns:5fr 7fr;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.4s}
+.note-card:hover{box-shadow:var(--shadow);border-color:var(--gold-soft)}
+.note-img{min-height:220px;background:#3a4856 center/cover no-repeat}
+.note-body{padding:26px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.note-body .cat{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;color:var(--navy);border:1px solid var(--gold);border-radius:999px;padding:2px 14px}
+.note-body h3{color:var(--navy);font-size:1.2rem;letter-spacing:.06em;margin:12px 0 8px;line-height:1.55}
+.note-body p{font-family:var(--sans);color:var(--muted);font-size:.92rem}
+.note-body a{font-family:var(--sans);font-size:.9rem;letter-spacing:.1em;color:var(--navy);border-bottom:1px solid var(--gold);margin-top:14px}
+.note-body a:hover{color:var(--gold)}
+
+/* Footer */
+footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.08em}
 footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
-footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}footer nav a:hover{color:var(--gold-soft)}
-footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding-top:18px;margin-bottom:14px;color:#e8e4da;line-height:2}
-footer .legal span{display:inline-block}footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
+footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}
+footer nav a:hover{color:var(--gold-soft)}
+
 .float-bar{display:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media(max-width:1100px){.menu{gap:15px}.menu a,.menu .sub-toggle{font-size:.86rem}}
-@media(max-width:960px){
- body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}section{padding:68px 0}.burger{display:block}
- .menu{white-space:normal;position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s;border-bottom:1px solid rgba(181,152,101,.3)}
- .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}.menu>li{width:100%;text-align:center}
- .menu>li>a:not(.nav-cta),.menu .sub-toggle{display:block;width:100%;padding:15px 0;font-size:1.02rem}.menu>li>a:after,.menu .sub-toggle:after{display:none}
- .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .35s}
- .has-sub.open .sub{max-height:300px;padding:6px 0}.sub a{padding:12px 0;font-size:.96rem;color:#d6d2c6}
- .menu>li:last-child{padding:12px 0 0}.menu a.nav-cta{padding:12px 28px;justify-content:center}
- .page-hero{padding:128px 0 56px}
- footer .legal i{display:none}footer .legal span{display:block}
- .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
- .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
- .float-bar .f1,.float-bar .f2{background:var(--gold)}.float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding-top:18px;margin-bottom:14px;color:#e8e4da;line-height:2}
+footer .legal span{display:inline-block}
+footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
+@media (max-width:700px){footer .legal i{display:none}footer .legal span{display:block}}
+
+@media (max-width:1100px){.menu{gap:18px}.menu a,.menu .sub-toggle{font-size:.9rem;letter-spacing:.05em}}
+/* Mobile */
+@media (max-width:960px){
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  section{padding:68px 0}
+  .burger{display:block}
+  .menu{white-space:normal;position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s ease;border-bottom:1px solid rgba(181,152,101,.3)}
+  .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}
+  .menu>li{width:100%;text-align:center}
+  .menu>li>a:not(.nav-cta),.menu .sub-toggle{display:block;width:100%;padding:16px 0;font-size:1.05rem}
+  .menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{display:none}
+  .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .4s ease}
+  .sub::before{display:none}
+  .has-sub:hover .sub,.has-sub:focus-within .sub{transform:none}
+  .has-sub.open .sub{max-height:300px;padding:6px 0;transform:none}
+  .sub a{padding:13px 0;font-size:.98rem;color:#d6d2c6}
+  .menu>li:last-child{padding:12px 0 0;text-align:center}
+  .menu a.nav-cta{padding:12px 28px;justify-content:center}
+  .page-hero{padding:128px 0 56px}
+  .incense-grid{grid-template-columns:1fr}
+  .store-box{padding:32px 20px}
+  .social-grid{grid-template-columns:1fr}
+  .note-card{grid-template-columns:1fr}
+  .note-img{min-height:200px}
+  .note-body{padding:26px 24px}
+  .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
+  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
+  .float-bar a svg{width:20px;height:20px}
+  .float-bar .f1,.float-bar .f2{background:var(--gold)}
+  .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
 }
+</style>
+</head>
+<body>
 
-.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;margin-top:52px}
-.intro-photo{min-height:420px;border-radius:var(--radius);background:linear-gradient(180deg,rgba(26,35,45,.08),rgba(26,35,45,.28)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85") center/cover;box-shadow:var(--shadow)}
-.intro-copy h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);letter-spacing:.08em;margin-bottom:18px}
-.intro-copy p{font-family:var(--sans);color:var(--muted);margin:0 0 14px;line-height:2}
-.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
-.feature{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--navy);font-family:var(--sans)}
-.feature b{display:block;color:var(--gold);font-size:.88rem;letter-spacing:.12em;margin-bottom:4px}
-.feature span{font-size:.96rem}
-.social-head{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:24px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-.post-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.post-image{height:220px;background-size:cover;background-position:center}
-.post-body{padding:26px;display:flex;flex-direction:column;flex:1}
-.post-tag{font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;color:var(--gold)}
-.post-body h3{font-size:1.2rem;color:var(--navy);line-height:1.55;margin:10px 0}
-.post-body p{font-family:var(--sans);font-size:.93rem;color:var(--muted);line-height:1.9;flex:1}
-.post-body .btn{margin-top:20px;padding:11px 18px;font-size:.88rem}
-.address-panel{background:var(--navy);color:#fff;text-align:center}
-.address-panel .section-title{color:#fff}.address-panel .address{font-size:clamp(1.2rem,3vw,1.7rem);letter-spacing:.08em;margin:32px 0 8px}
-.address-panel p{font-family:var(--sans);color:var(--gold-soft)}
-@media(max-width:960px){.intro-grid{grid-template-columns:1fr;gap:28px}.intro-photo{min-height:260px}.cards{grid-template-columns:1fr}.post-image{height:230px}.feature-list{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.feature-list{grid-template-columns:1fr}}
-</style></head><body>
-
-<header><div class="container nav">
-<a href="index.html" class="brand">安誠生命禮儀</a>
-<button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
-<ul class="menu" id="menu">
-<li><a href="about.html">關於安誠</a></li>
-<li class="has-sub"><button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
-<ul class="sub"><li><a href="chinese.html">中式服務流程</a></li><li><a href="western.html">西式追思流程</a></li><li><a href="burial.html">火葬／土葬／環保葬</a></li><li><a href="memorial.html">百日・對年・三年與合爐</a></li></ul></li>
-<li><a href="incense.html">金誠金香舖</a></li><li><a href="contact.html#booking">預約諮詢</a></li><li><a href="contact.html">聯絡我們</a></li>
-<li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE 線上諮詢</a></li>
-</ul></div></header>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand">安誠生命禮儀</a>
+    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="about.html">關於安誠</a></li>
+      <li class="has-sub">
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
+        <ul class="sub">
+          <li><a href="chinese.html">中式服務流程</a></li>
+          <li><a href="western.html">西式追思流程</a></li>
+          <li><a href="burial.html">火葬／土葬／環保葬</a></li>
+          <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
+        </ul>
+      </li>
+      <li><a href="incense.html">金誠金香舖</a></li>
+      <li><a href="contact.html#booking">預約諮詢</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINE 線上諮詢</a></li>
+    </ul>
+  </div>
+</header>
 
 <main id="top">
-<section class="page-hero"><div class="container reveal"><p class="eyebrow">JINCHENG INCENSE SHOP</p><h1>金誠金香舖</h1><p class="lead">一份心意，一份敬重；陪您把每個重要日子準備周全。</p></div></section>
-<section class="alt"><div class="container"><p class="eyebrow">ABOUT OUR SHOP</p><h2 class="section-title reveal">在地金香服務・禮俗安心諮詢</h2>
-<div class="intro-grid"><div class="intro-photo reveal" role="img" aria-label="溫暖晨光與自然意境"></div>
-<div class="intro-copy reveal"><h2>金誠金香舖｜把心意準備得恰到好處</h2>
-<p>金誠金香舖位於台北市大同區延平北路四段69號，提供日常祭祀、傳統節慶與治喪期間所需的金紙、銀紙及環保香品。無論是初一十五的家中祭拜，或清明、中元等重要節日，都能依照您的需求協助挑選。</p>
-<p>遇到做七、百日、對年、合爐等治喪禮俗，也可由專人協助代客配紙，並提供免費禮俗諮詢。各地習俗與家庭做法可能不同，歡迎先詢問，再依家中信仰與實際需求準備。</p>
-<div class="feature-list"><div class="feature"><b>DAILY WORSHIP</b><span>初一十五・日常祭祀</span></div><div class="feature"><b>FESTIVAL</b><span>清明・中元節慶金紙</span></div><div class="feature"><b>INCENSE</b><span>環保香品・祭祀用品</span></div><div class="feature"><b>RITUAL SUPPORT</b><span>做七百日對年合爐配紙</span></div></div>
-<div style="margin-top:28px"><a class="btn btn-gold" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE 詢問配紙與禮俗</a></div></div></div></div></section>
-<section id="facebook"><div class="container"><p class="eyebrow">FACEBOOK &amp; KNOWLEDGE</p><h2 class="section-title reveal">金誠金香舖 Facebook 專頁動態</h2>
-<p class="section-desc reveal">節慶祭祀提醒、金紙準備方向與傳統禮俗小知識，陪您更從容地準備每一份心意。</p>
-<div class="social-head reveal"><a class="btn btn-line" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">追蹤金誠金香舖 Facebook ↗</a></div>
-<div class="cards">
-<article class="post-card reveal"><div class="post-image" role="img" aria-label="清明時節山林與晨光" style="background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85')"></div><div class="post-body"><span class="post-tag">節慶準備｜清明</span><h3>清明祭祖，金紙用品怎麼準備？</h3><p>清明掃墓可先確認家族慣用的祭拜方式與墓園規範，再依祭拜對象準備合適用品。若不確定品項或數量，歡迎到店詢問，讓準備更清楚、不必慌張。</p><a class="btn btn-outline" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往 FB 查看更多 ↗</a></div></article>
-<article class="post-card reveal"><div class="post-image" role="img" aria-label="香品與柔和光線" style="background-image:url('https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=85')"></div><div class="post-body"><span class="post-tag">日常祭祀｜環保香品</span><h3>選擇香品，兼顧心意與環境</h3><p>香品種類與使用情境各有不同，可依室內外空間、通風條件與個人需求挑選。若想了解環保香品的選擇方向，歡迎親洽金誠金香舖諮詢。</p><a class="btn btn-outline" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往 FB 查看更多 ↗</a></div></article>
-<article class="post-card reveal"><div class="post-image" role="img" aria-label="傳統祭祀供桌與花卉" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85')"></div><div class="post-body"><span class="post-tag">治喪禮俗｜代客配紙</span><h3>做七、百日、對年與合爐</h3><p>不同階段所需的祭祀用品可能因信仰、地方習俗及家庭安排而異。可先告知目前進行的儀程，由我們協助整理配紙方向，提供免費禮俗諮詢。</p><a class="btn btn-outline" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往 FB 查看更多 ↗</a></div></article>
-</div><p class="section-desc" style="font-size:.82rem;margin-top:24px">※ 上方為精選主題介紹卡，並非即時同步的 Facebook 貼文嵌入；最新貼文請點選按鈕前往專頁查看。</p>
-</div></section>
-<section class="address-panel"><div class="container"><p class="eyebrow">VISIT OUR STORE</p><h2 class="section-title reveal">歡迎親臨門市・免費禮俗諮詢</h2><div class="address">台北市大同區延平北路四段69號</div><p>台北服務處暨金誠金香舖門市</p><div style="margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener noreferrer">Google 地圖導航</a><a class="btn btn-line" href="tel:0901227892">電話洽詢</a></div></div></section>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">JINCHENG INCENSE SHOP</p>
+      <h1>金誠金香舖</h1>
+      <p class="lead">位於台北市大同區延平北路四段69號，與安誠生命禮儀台北服務處同址。提供初一十五、清明中元節慶金紙、環保香品，以及治喪做七、百日、對年、合爐代客配紙與免費禮俗諮詢。</p>
+      <div class="hero-cta-wrap">
+        <a class="btn btn-gold" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+          追蹤金誠金香舖 Facebook
+        </a>
+        <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE 洽詢配紙與禮俗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="offerings">
+    <div class="container">
+      <p class="eyebrow">STORE SERVICES</p>
+      <h2 class="section-title reveal">門市祭祀與代客配紙服務</h2>
+      <p class="section-desc reveal">無論日常敬神祈福、重要節慶祭祖，或治喪期間與後續祭祀，皆可依家族信仰與實際需求協助準備。</p>
+      <div class="incense-grid">
+        <article class="incense-card reveal">
+          <div class="num">01</div>
+          <h3>初一十五與節慶金紙</h3>
+          <div class="tag">日常敬拜・清明中元</div>
+          <p>備有初一十五、神明祝壽、清明掃墓、中元普渡等常用金紙與祭祀用品，清楚分類，方便家屬與信眾挑選。</p>
+        </article>
+        <article class="incense-card reveal">
+          <div class="num">02</div>
+          <h3>環保香品與敬拜用品</h3>
+          <div class="tag">低煙溫和・安心敬意</div>
+          <p>提供多種環保香品與祭拜配件，兼顧敬神誠意與室內空氣品質，適合居家、神明廳與公塔祭祀使用。</p>
+        </article>
+        <article class="incense-card reveal">
+          <div class="num">03</div>
+          <h3>治喪做七・百日・對年・合爐配紙</h3>
+          <div class="tag">代客配紙・免費禮俗諮詢</div>
+          <p>協助治喪期間做七、百日、對年、三年與合爐所需紙紮與祭祀品項代客配紙，並提供免費禮俗諮詢，讓家屬不必自行摸索。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="store-info" id="store-location">
+    <div class="container">
+      <p class="eyebrow">TAIPEI STORE</p>
+      <h2 class="section-title reveal">門市位置與聯絡方式</h2>
+      <div class="store-box reveal">
+        <small>金誠金香舖｜安誠生命禮儀台北服務處</small>
+        <div class="addr">台北市大同區延平北路四段69號</div>
+        <p>安誠生命禮儀有限公司登記地址：新北市板橋區海山路31號｜服務範圍：台北市、新北市、基隆市、新竹市、新竹縣</p>
+        <div class="store-actions">
+          <a class="btn btn-gold" href="tel:0901227892">☎ 洽詢專線：0901-227-892 林先生</a>
+          <a class="btn btn-line" href="tel:0905121292">☎ 洽詢專線：0905-121-292 林小姐</a>
+          <a class="btn btn-outline" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+            追蹤金誠金香舖 Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="ritual-notes">
+    <div class="container">
+      <p class="eyebrow">RITUAL GUIDE &amp; FEED</p>
+      <h2 class="section-title reveal">門市動態與祭祀知識精選</h2>
+      <p class="section-desc reveal">同步關注金誠金香舖 Facebook 最新公告，並透過精選祭祀指南提前了解做七、百日、對年、合爐與節慶準備重點。</p>
+
+      <div class="social-grid">
+        <!-- 左側：Facebook 即時動態牆 iframe 區塊 -->
+        <aside class="fb-wall-box reveal" aria-label="金誠金香舖 Facebook 即時動態牆">
+          <div class="fb-wall-header">
+            <strong>金誠金香舖 FB 動態牆</strong>
+            <span>預留嵌入區</span>
+          </div>
+          <!-- 【請在此貼上 Facebook 官方 Page Plugin iframe 代碼】
+               範例（請將下方 src 替換為金誠金香舖粉絲專頁的官方 Page Plugin iframe 代碼）：
+               <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1E9mCSSkVZ%2F&tabs=timeline&width=380&height=460&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" width="100%" height="460" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+          -->
+          <div class="fb-embed-placeholder">
+            <b>請在此貼上 Facebook 官方 Page Plugin iframe 代碼</b>
+            <p>於此處貼上金誠金香舖粉絲專頁的 <code>&lt;iframe&gt;</code> 嵌入語法，即可顯示最新節慶與配紙公告。</p>
+            <code>&lt;!-- 請在此貼上 Facebook 官方 Page Plugin iframe 代碼 --&gt;</code>
+          </div>
+        </aside>
+
+        <!-- 右側：2 張門市祭祀知識精選卡片 -->
+        <div class="notes-stack">
+          <article class="note-card reveal">
+            <div class="note-img" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=80')" role="img" aria-label="治喪做七與百日對年祭祀指引"></div>
+            <div class="note-body">
+              <span class="cat">治喪與後續祭祀</span>
+              <h3>做七、百日、對年與合爐配紙怎麼準備？</h3>
+              <p>依家屬信仰、祭拜地點與時程協助代客配紙，說明各階段流程重點與注意事項，並提供免費禮俗諮詢。</p>
+              <a href="memorial.html">查看百日・對年・三年與合爐說明 →</a>
+            </div>
+          </article>
+
+          <article class="note-card reveal">
+            <div class="note-img" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80')" role="img" aria-label="初一十五與清明中元節慶祭祀指南"></div>
+            <div class="note-body">
+              <span class="cat">節慶與日常敬拜</span>
+              <h3>初一十五、清明中元金紙與環保香品挑選</h3>
+              <p>整理日常敬神祭祖與重要節慶常見品項與環保香品選擇方向，歡迎親臨台北市大同區延平北路四段69號或線上洽詢。</p>
+              <a href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往金誠金香舖 Facebook →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer><div class="container"><div class="fb">安誠生命禮儀</div>
-<nav aria-label="頁尾導覽"><a href="index.html">首頁</a><a href="about.html">關於安誠</a><a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香舖</a><a href="contact.html">聯絡我們</a></nav>
-<div class="legal"><div>安誠生命禮儀有限公司｜統一編號：62075429｜殯葬服務業許可字號：新北府民殯字第1155116134號｜登記地址：新北市板橋區海山路31號｜台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</div>
-<div>24H 專線：<a href="tel:0901227892">0901-227-892 林先生</a>｜<a href="tel:0905121292">0905-121-292 林小姐</a></div></div>
-<div>© 安誠生命禮儀有限公司 All Rights Reserved.</div></div></footer>
-<nav class="float-bar" aria-label="快速聯絡"><a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a><a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a><a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a></nav>
+<footer>
+  <div class="container">
+    <div class="fb">安誠生命禮儀</div>
+    <nav aria-label="頁尾導覽">
+      <a href="index.html">首頁</a>
+      <a href="about.html">關於安誠</a>
+      <a href="chinese.html">中式服務流程</a>
+      <a href="western.html">西式追思流程</a>
+      <a href="burial.html">火葬／土葬／環保葬</a>
+      <a href="memorial.html">百日・對年・三年與合爐</a>
+      <a href="incense.html">金誠金香舖</a>
+      <a href="contact.html">聯絡我們</a>
+    </nav>
+    <div class="legal">
+      <div>安誠生命禮儀有限公司｜統一編號：62075429｜殯葬服務業許可字號：新北府民殯字第1155116134號｜登記地址：新北市板橋區海山路31號｜台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</div>
+      <div>24H 專線：<a href="tel:0901227892">0901-227-892 林先生</a>｜<a href="tel:0905121292">0905-121-292 林小姐</a></div>
+    </div>
+    <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
+  </div>
+</footer>
 
+<nav class="float-bar" aria-label="快速聯絡">
+  <a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a>
+  <a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a>
+  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a>
+</nav>
 
 <script>
 (function(){
- const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
- function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
- burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
- subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
- menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
- document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
- window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
- const items=document.querySelectorAll('.reveal');
- if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
+  const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
+  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
+  burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
+  subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
+  document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
+  window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
+  const items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
 })();
 </script>
-
-</body></html>
+</body>
+</html>
