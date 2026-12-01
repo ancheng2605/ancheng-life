@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>關於安誠｜安誠生命禮儀有限公司</title>
+<meta name="description" content="安誠生命禮儀有限公司，以誠相伴、帶著愛前行。契約公開透明、尊重多元信仰、一對一專責陪伴。統一編號62075429。">
+<style>
+:root{
+  --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;
+  --green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;
+  --radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin:0 auto}
+section{padding:96px 0}
+.eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
+.section-title{text-align:center;font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
+.section-title::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
+.section-desc{text-align:center;color:var(--muted);max-width:640px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
+.btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
+.btn-line:hover{background:var(--green-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 0 0 3px rgba(181,152,101,.2),0 8px 24px rgba(45,106,79,.45)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+
+/* Header (shared nav) */
+header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px}
+.brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.menu{white-space:nowrap;display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
+.menu>li{position:relative}
+.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.96rem;letter-spacing:.1em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
+.menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
+.menu>li>a:not(.nav-cta):hover,.menu .sub-toggle:hover,.menu>li:focus-within>.sub-toggle{color:var(--gold-soft)}
+.menu>li>a:not(.nav-cta):hover::after,.menu .sub-toggle:hover::after{width:100%}
+.sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px;transition:.3s}
+.sub{list-style:none;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:240px;background:var(--navy);border:1px solid rgba(181,152,101,.4);border-radius:12px;padding:10px 0;opacity:0;visibility:hidden;transition:.3s;box-shadow:0 16px 36px rgba(0,0,0,.28)}
+.sub::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}
+.sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
+.has-sub:hover .sub,.has-sub.open .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.has-sub:hover .caret,.has-sub.open .caret{transform:rotate(225deg) translateY(-2px)}
+.menu a.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 22px;border-radius:999px;font-size:.9rem;letter-spacing:.05em;line-height:1.4}
+.menu a.nav-cta svg{width:18px;height:18px;flex:none}
+.menu a.nav-cta:hover{background:var(--green-deep);border-color:#c9ad7c;box-shadow:0 0 0 3px rgba(181,152,101,.2),0 6px 18px rgba(45,106,79,.5)}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}
+.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+/* 內頁標題區 */
+.page-hero{padding:150px 0 78px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.72),rgba(36,48,60,.82)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
+.page-hero .eyebrow{color:var(--gold-soft)}
+.page-hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:.16em;font-weight:600;line-height:1.5}
+.page-hero p.lead{font-family:var(--sans);color:#e9e6de;max-width:620px;margin:16px auto 0;letter-spacing:.06em}
+.page-hero h1::after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
+/* About */
+.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+.promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 32px;text-align:center;transition:.4s;position:relative;overflow:hidden}
+.promise::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:.4s}
+.promise:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.promise:hover::before{transform:scaleX(1)}
+.promise .num{font-size:2.8rem;color:var(--gold-soft);font-weight:300;line-height:1;margin-bottom:14px}
+.promise h3{font-size:1.28rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.promise .tag{font-family:var(--sans);color:var(--gold);font-size:.92rem;letter-spacing:.08em;margin-bottom:16px}
+.promise p{font-family:var(--sans);color:var(--muted);font-size:.94rem}
+.alt{background:#fff}
+.story{max-width:760px;margin:40px auto 0;text-align:center}
+.story .motto{font-size:clamp(1.25rem,2.8vw,1.65rem);color:var(--navy);letter-spacing:.14em;margin-bottom:24px}
+.story p+p{margin-top:18px}
+.story .body{font-family:var(--sans);color:var(--muted);font-size:1rem;line-height:2.1}
+
+/* 立案證明卡片 */
+.cert{max-width:860px;margin:56px auto 0;background:#fff;border:1px solid var(--gold);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow)}
+.cert-inner{border:1px solid var(--gold-soft);border-radius:8px;padding:42px 48px}
+.cert h3{text-align:center;color:var(--navy);font-size:clamp(1.25rem,2.8vw,1.6rem);letter-spacing:.14em;margin-bottom:28px}
+.cert dl{font-family:var(--sans)}
+.cert dl div{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.cert dt{color:var(--muted);font-size:.9rem;letter-spacing:.1em}
+.cert dd{color:var(--navy);font-weight:600;letter-spacing:.04em;overflow-wrap:anywhere}
+.cert .pledge{margin-top:18px;text-align:center;background:var(--cream);border:1px solid var(--gold-soft);border-radius:10px;padding:15px 18px;color:var(--navy);letter-spacing:.08em;font-weight:600}
+
+.nowrap{display:inline-block}
+.cert-verify{margin-top:22px;text-align:center}
+.btn-verify{border:1px solid var(--gold);color:var(--navy);background:#fff;text-align:center;line-height:1.6}
+.btn-verify:hover,.btn-verify:focus-visible{background:var(--gold);color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
+
+/* 地緣優勢 */
+.location{background:var(--navy);color:#fff}
+.location .section-title{color:#fff}
+.loc-card{max-width:860px;margin:48px auto 0;text-align:center;border:1px solid rgba(181,152,101,.5);border-radius:var(--radius);padding:40px 32px;background:rgba(255,255,255,.04)}
+.loc-card small{display:block;font-family:var(--sans);color:var(--gold);letter-spacing:.22em;margin-bottom:10px}
+.loc-card .addr{font-size:clamp(1.2rem,3vw,1.7rem);letter-spacing:.08em}
+.loc-card p{font-family:var(--sans);color:var(--gold-soft);margin-top:10px}
+.loc-actions{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-light{border-color:var(--gold-soft);color:#fff}
+.btn-light:hover{background:var(--gold);border-color:var(--gold)}
+
+/* 社群與最新消息 */
+.social{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:36px}
+.social .btn{min-width:220px;background:#fff}
+.social .btn:hover{background:var(--navy)}
+.news-list{max-width:940px;margin:52px auto 0;display:grid;gap:26px}
+.news{display:grid;grid-template-columns:5fr 7fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.4s}
+.news:hover{box-shadow:var(--shadow);border-color:var(--gold-soft)}
+.news-img{min-height:240px;background:#3a4856 center/cover no-repeat}
+.news-body{padding:32px 36px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.news-body .cat{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;color:var(--navy);border:1px solid var(--gold);border-radius:999px;padding:2px 14px}
+.news-body h3{color:var(--navy);font-size:1.28rem;letter-spacing:.06em;margin:14px 0 8px;line-height:1.6}
+.news-body p{font-family:var(--sans);color:var(--muted);font-size:.95rem}
+.news-body a{font-family:var(--sans);font-size:.9rem;letter-spacing:.1em;color:var(--navy);border-bottom:1px solid var(--gold);margin-top:16px}
+.news-body a:hover{color:var(--gold)}
+/* Footer */
+footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.08em}
+footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
+footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}
+footer nav a:hover{color:var(--gold-soft)}
+
+.float-bar{display:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding-top:18px;margin-bottom:14px;color:#e8e4da;line-height:2}
+footer .legal span{display:inline-block}
+footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
+@media (max-width:700px){footer .legal i{display:none}footer .legal span{display:block}}
+
+@media (min-width:961px) and (max-width:1024px){.promises{gap:18px}.promise{padding:36px 22px}}
+@media (max-width:1100px){.menu{gap:18px}.menu a,.menu .sub-toggle{font-size:.9rem;letter-spacing:.05em}}
+/* Mobile */
+@media (max-width:960px){
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  section{padding:68px 0}
+  .burger{display:block}
+  .menu{white-space:normal;position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s ease;border-bottom:1px solid rgba(181,152,101,.3)}
+  .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}
+  .menu>li{width:100%;text-align:center}
+  .menu>li>a:not(.nav-cta),.menu .sub-toggle{display:block;width:100%;padding:16px 0;font-size:1.05rem}
+  .menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{display:none}
+  .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .4s ease}
+  .sub::before{display:none}
+  .has-sub:hover .sub,.has-sub:focus-within .sub{transform:none}
+  .has-sub.open .sub{max-height:300px;padding:6px 0;transform:none}
+  .sub a{padding:13px 0;font-size:.98rem;color:#d6d2c6}
+  .menu>li:last-child{padding:12px 0 0;text-align:center}
+  .menu a.nav-cta{padding:12px 28px;justify-content:center}
+  .page-hero{padding:128px 0 56px}
+  .promises{grid-template-columns:1fr}
+  .cert-inner{padding:30px 20px}
+  .cert dl div{grid-template-columns:1fr;gap:2px}
+  .btn-verify{width:100%;padding:13px 16px;font-size:.92rem;border-radius:16px}
+  .loc-card{padding:32px 20px}
+  .loc-actions .btn,.social .btn{width:100%;max-width:340px}
+  .news{grid-template-columns:1fr}
+  .news-img{min-height:200px}
+  .news-body{padding:26px 24px}
+  .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
+  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
+  .float-bar a svg{width:20px;height:20px}
+  .float-bar .f1,.float-bar .f2{background:var(--gold)}
+  .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
+}
+
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<!-- 共用導覽列 -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand">安誠生命禮儀</a>
+    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="about.html">關於安誠</a></li>
+      <li class="has-sub">
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
+        <ul class="sub">
+          <li><a href="chinese.html">中式服務流程</a></li>
+          <li><a href="western.html">西式追思流程</a></li>
+          <li><a href="burial.html">火葬／土葬／環保葬</a></li>
+          <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
+        </ul>
+      </li>
+      <li><a href="incense.html">金誠金香鋪</a></li>
+      <li><a href="contact.html#booking">預約諮詢</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>LINE 線上諮詢</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<section class="page-hero">
+  <div class="container reveal">
+    <p class="eyebrow">ABOUT ANCHENG</p>
+    <h1>關於安誠</h1>
+    <p class="lead">以誠相伴、帶著愛前行</p>
+  </div>
+</section>
+
+<!-- 品牌初心 -->
+<section id="story" class="alt">
+  <div class="container">
+    <p class="eyebrow">OUR BEGINNING</p>
+    <h2 class="section-title reveal">品牌創立初心</h2>
+    <div class="story reveal">
+      <p class="motto">以誠相伴・帶著愛前行</p>
+      <p class="body">告別，是每個家庭終會面對的時刻。在最不捨、也最慌亂的時候，家屬需要的是一位說得清楚、做得踏實、願意陪在身旁的人。</p>
+      <p class="body">「安」，是讓逝者安息、讓家人安心；「誠」，是待每一個家庭如同自己的家人。我們以誠信說明每一項服務與費用，以耐心傾聽每一份心意，陪您帶著思念與愛，好好道別，也好好向前走。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 三大服務承諾 -->
+<section id="promise">
+  <div class="container">
+    <p class="eyebrow">OUR PROMISES</p>
+    <h2 class="section-title reveal">三大服務承諾</h2>
+    <div class="promises">
+      <article class="promise reveal">
+        <div class="num">01</div>
+        <h3>契約公開透明</h3>
+        <div class="tag">絕無隱藏費用</div>
+        <p>服務內容與費用於簽約前逐項說明，白紙黑字載明於契約，讓家屬明明白白、安心託付。</p>
+      </article>
+      <article class="promise reveal">
+        <div class="num">02</div>
+        <h3>尊重多元信仰</h3>
+        <div class="tag">客製化專屬儀式</div>
+        <p>無論佛道教、基督天主教或無宗教信仰，皆依逝者心願與家庭習俗，量身規劃專屬儀式。</p>
+      </article>
+      <article class="promise reveal">
+        <div class="num">03</div>
+        <h3>一對一專責陪伴</h3>
+        <div class="tag">專責禮儀師全程服務</div>
+        <p>由專責禮儀師從接體到後續關懷全程陪同，隨時解答疑問，讓家屬不再孤單面對。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 政府合法立案 -->
+<section id="license" class="alt">
+  <div class="container">
+    <p class="eyebrow">LICENSED &amp; REGISTERED</p>
+    <h2 class="section-title reveal">合法立案・安心託付</h2>
+    <div class="cert reveal">
+      <div class="cert-inner">
+        <h3>政府合法立案證明</h3>
+        <dl>
+          <div><dt>公司全銜</dt><dd>安誠生命禮儀有限公司<span class="nowrap">（統一編號：62075429）</span></dd></div>
+          <div><dt>殯葬服務業許可字號</dt><dd>新北府民殯字第1155116134號<span class="nowrap">（核可狀態：政府已核可）</span></dd></div>
+          <div><dt>登記地址</dt><dd>新北市板橋區海山路31號</dd></div>
+          <div><dt>台北服務處暨<br>金誠金香鋪門市</dt><dd>台北市大同區延平北路四段69號</dd></div>
+        </dl>
+        <p class="pledge">採用政府公告定型化契約・價格公開透明</p>
+        <div class="cert-verify">
+          <a class="btn btn-verify" href="https://www.mso.ntpc.gov.tw/home.jsp?id=e837ee31c63180d3&amp;act=be4f48068b2b0031&amp;dataserno=f061f23a1981976f6db9c784d44a619d&amp;mclassno=457bb1a658237ed42aa0c7573b39a1cd" target="_blank" rel="noopener noreferrer">前往新北市政府殯葬管理處查驗合法資格 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 地緣優勢 -->
+<section id="location" class="location">
+  <div class="container">
+    <p class="eyebrow">LOCATION</p>
+    <h2 class="section-title reveal">地緣優勢</h2>
+    <div class="loc-card reveal">
+      <small>營業地址</small>
+      <div class="addr">台北市大同區延平北路四段69號</div>
+      <p>（緊鄰重慶北路交流道，迅速支援雙北、基隆、桃竹地區）</p>
+      <div class="loc-actions">
+        <a class="btn btn-gold" href="tel:0901227892">☎ 撥打 24H 服務專線</a>
+        <a class="btn btn-light" href="contact.html#map">查看門市地圖</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 社群動態與最新消息 -->
+<section id="news">
+  <div class="container">
+    <p class="eyebrow">NEWS &amp; SOCIAL</p>
+    <h2 class="section-title reveal">安誠社群動態與最新消息</h2>
+    <p class="section-desc reveal">追蹤安誠社群，掌握禮俗知識與服務近況。</p>
+    <div class="social reveal">
+      <a class="btn btn-outline" href="https://www.facebook.com/share/1GqoDyUp8U/" target="_blank" rel="noopener noreferrer">安誠 Facebook</a>
+      <a class="btn btn-outline" href="https://www.instagram.com/ancheng2605?evlk=MWI4cTI2Zms2dTgzbA==" target="_blank" rel="noopener noreferrer">安誠 Instagram</a>
+      <a class="btn btn-outline" href="https://www.threads.com/@ancheng2605" target="_blank" rel="noopener noreferrer">安誠 Threads</a>
+    </div>
+    <!-- 最新動態精選卡片：更新時替換圖片、分類、標題、摘要與貼文連結即可 -->
+    <div class="news-list">
+      <article class="news reveal">
+        <div class="news-img" role="img" aria-label="禮俗知識意境圖" style="background-image:url('https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="news-body">
+          <span class="cat">禮俗知識</span>
+          <h3>百日、對年、合爐，時間怎麼算？</h3>
+          <p>各地習俗與各家傳承略有不同，日期建議事先與禮儀師及家中長輩確認。歡迎追蹤我們，認識後續祭祀的準備事項。</p>
+          <a href="https://www.facebook.com/share/1GqoDyUp8U/" target="_blank" rel="noopener noreferrer">前往 Facebook →</a>
+        </div>
+      </article>
+      <article class="news reveal">
+        <div class="news-img" role="img" aria-label="環保自然葬意境圖" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="news-body">
+          <span class="cat">環保自然葬</span>
+          <h3>樹葬、花葬、海葬，認識回歸自然的方式</h3>
+          <p>環保自然葬的申請資格與辦理時間依各地主管機關公告為準。安誠可協助您了解流程與所需文件。</p>
+          <a href="https://www.instagram.com/ancheng2605?evlk=MWI4cTI2Zms2dTgzbA==" target="_blank" rel="noopener noreferrer">前往 Instagram →</a>
+        </div>
+      </article>
+      <article class="news reveal">
+        <div class="news-img" role="img" aria-label="服務理念意境圖" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="news-body">
+          <span class="cat">服務理念</span>
+          <h3>簽約之前，請先把費用問清楚</h3>
+          <p>服務項目、內容與費用逐項確認，有疑問當場提出。讓每一分花費都清楚明白，家人才能安心道別。</p>
+          <a href="https://www.threads.com/@ancheng2605" target="_blank" rel="noopener noreferrer">前往 Threads →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 共用頁尾 -->
+<footer>
+  <div class="container">
+    <div class="fb">安誠生命禮儀</div>
+    <nav aria-label="頁尾導覽">
+      <a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香鋪</a>
+    </nav>
+    <div class="legal">
+      <div><span>安誠生命禮儀有限公司</span><i>｜</i><span>統一編號：62075429</span><i>｜</i><span>殯葬服務業許可字號：新北府民殯字第1155116134號</span></div>
+      <div><span>營業地址：台北市大同區延平北路四段69號</span><i>｜</i><span>24H 服務專線：<a href="tel:0901227892">0901-227-892</a> 林先生 / <a href="tel:0905121292">0905-121-292</a> 林小姐</span></div>
+    </div>
+    <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
+  </div>
+</footer>
+
+<!-- 手機版懸浮列 -->
+<nav class="float-bar" aria-label="快速聯絡">
+  <a class="f1" href="tel:0901227892">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    撥打林先生
+  </a>
+  <a class="f2" href="tel:0905121292">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    撥打林小姐
+  </a>
+  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
+    LINE 諮詢
+  </a>
+</nav>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
+  var sub=document.querySelector('.has-sub'), subBtn=sub.querySelector('.sub-toggle');
+  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  subBtn.addEventListener('click',function(e){
+    e.stopPropagation();
+    var o=sub.classList.toggle('open');
+    subBtn.setAttribute('aria-expanded',o?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeAll);});
+  document.addEventListener('click',function(e){if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}});
+  window.addEventListener('resize',function(){if(window.innerWidth>960)closeAll();});
+
+  /* 捲動淡入 */
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
+    items.forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);});
+  }else{items.forEach(function(el){el.classList.add('show');});}
+})();
+</script>
+</body>
+</html>
