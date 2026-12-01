@@ -176,6 +176,52 @@ header{
 .badge{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;display:inline-block;margin-top:6px;padding:6px 18px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-soft);font-size:.88rem;letter-spacing:.1em}
 .c-box p.note{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:#c9ccd0;font-size:.95rem;margin-bottom:26px}
 
+/* Shop 金香門市 */
+.shop{background:#efebe2}
+.shop-card{
+  margin-top:60px;display:grid;grid-template-columns:5fr 6fr;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.shop-visual{
+  position:relative;min-height:440px;color:#fff;display:flex;align-items:flex-end;
+  background:
+    linear-gradient(180deg,rgba(26,35,45,.1),rgba(26,35,45,.78)),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat,
+    linear-gradient(135deg,#8a7650,#24303C);
+}
+.shop-visual::before{content:"";position:absolute;inset:18px;border:1px solid rgba(217,201,166,.6);border-radius:8px;pointer-events:none}
+.shop-visual .seal{position:relative;padding:40px 38px}
+.shop-visual .seal b{display:block;font-size:2.2rem;letter-spacing:.3em;font-weight:600}
+.shop-visual .seal span{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--gold-soft);letter-spacing:.2em;font-size:.9rem}
+.shop-body{padding:52px 48px}
+.shop-body .eyebrow{text-align:left;letter-spacing:.25em}
+.shop-body h3{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--navy);letter-spacing:.06em;line-height:1.55;margin-bottom:20px}
+.shop-body h3::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin-top:16px}
+.shop-body p{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--muted);font-size:.98rem;line-height:1.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.chips span{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:.84rem;letter-spacing:.06em;color:var(--navy);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 14px}
+.shop-addr{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;margin-top:18px;color:var(--navy);font-size:.95rem;letter-spacing:.04em}
+.shop-addr b{color:var(--gold)}
+.shop-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+
+/* Map 實體據點 */
+.location{background:var(--cream)}
+.map-wrap{
+  margin-top:50px;display:grid;grid-template-columns:4fr 7fr;gap:0;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.map-info{padding:44px 38px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.map-info h3{font-size:1.3rem;color:var(--navy);letter-spacing:.1em}
+.map-info .row{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:.95rem;color:var(--muted)}
+.map-info .row small{display:block;color:var(--gold);letter-spacing:.2em;font-size:.76rem;margin-bottom:2px}
+.map-info .row strong{color:var(--navy);font-weight:500;font-size:1.02rem}
+.map-info .row a.t{display:block;color:var(--navy);font-weight:500;font-size:1.02rem}
+.map-info .row a.t:hover{color:var(--gold)}
+.map-frame{min-height:420px;position:relative;background:#e6e1d6}
+.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
 /* Footer */
 footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:.88rem;letter-spacing:.08em}
 footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
@@ -209,7 +255,14 @@ footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;lett
     padding:8px 0 22px;max-height:0;overflow:hidden;opacity:0;transition:.4s ease;
     border-bottom:1px solid rgba(181,152,101,.3);
   }
-  .menu.open{max-height:420px;opacity:1}
+  .menu.open{max-height:560px;opacity:1}
+  .shop-card,.map-wrap{grid-template-columns:1fr}
+  .shop-visual{min-height:260px}
+  .shop-visual .seal{padding:30px 28px}
+  .shop-body{padding:34px 24px}
+  .shop-actions .btn{width:100%}
+  .map-info{padding:32px 24px}
+  .map-frame{min-height:320px}
   .menu li{width:100%;text-align:center}
   .menu a:not(.nav-cta){display:block;padding:16px 0;font-size:1.05rem}
   .menu a:not(.nav-cta)::after{display:none}
@@ -256,6 +309,7 @@ footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;lett
     <ul class="menu" id="menu">
       <li><a href="#about">關於安誠</a></li>
       <li><a href="#services">服務項目</a></li>
+      <li><a href="#shop">金香門市</a></li>
       <li><a href="#process">治喪流程</a></li>
       <li><a href="#contact">聯絡我們</a></li>
       <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE 線上諮詢</a></li>
@@ -350,6 +404,31 @@ footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;lett
   </div>
 </section>
 
+<!-- 延伸服務：金誠金香舖 -->
+<section id="shop" class="shop">
+  <div class="container">
+    <h2 class="section-title reveal" style="font-size:clamp(1.5rem,2.8vw,2rem)">延伸服務・在地實體門市</h2>
+    <article class="shop-card reveal">
+      <div class="shop-visual" role="img" aria-label="溫暖光影意境圖">
+        <div class="seal"><b>金香舖</b><span>JINCHENG INCENSE SHOP</span></div>
+      </div>
+      <div class="shop-body">
+        <p class="eyebrow">EXTENDED SERVICE</p>
+        <h3>金誠金香舖｜傳統祭祀用品與代客配紙</h3>
+        <p>安誠於「台北市大同區延平北路四段69號」同址設有實體金香門市，親切服務大同區與大台北鄰里。提供初一十五、清明掃墓、中元普渡、以及做七、百日、對年、合爐等各式傳統金銀紙、環保香品與專業祭拜諮詢。無論是日常敬神祭祖或治喪禮俗疑問，皆有專人為您免費解答並協助搭配，歡迎鄰里親臨門市選購。</p>
+        <div class="chips">
+          <span>初一十五</span><span>清明掃墓</span><span>中元普渡</span><span>做七</span><span>百日</span><span>對年</span><span>合爐</span>
+        </div>
+        <div class="shop-addr"><b>門市地址｜</b>台北市大同區延平北路四段69號</div>
+        <div class="shop-actions">
+          <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">加 LINE 預約配紙／禮俗諮詢</a>
+          <a class="btn btn-outline" href="#map">查看門市地圖</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
 <!-- 第四區：治喪流程 -->
 <section id="process">
   <div class="container">
@@ -409,12 +488,37 @@ footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;lett
     </div>
   </div>
 </section>
+
+<!-- 實體據點：Google 地圖 -->
+<section id="map" class="location">
+  <div class="container">
+    <p class="eyebrow">LOCATION</p>
+    <h2 class="section-title reveal">實體據點・門市地圖</h2>
+    <div class="map-wrap reveal">
+      <div class="map-info">
+        <h3>安誠生命禮儀・金誠金香舖</h3>
+        <div class="row"><small>ADDRESS 營業地址</small><strong>台北市大同區延平北路四段69號</strong></div>
+        <div class="row"><small>24H HOTLINE 緊急服務專線</small>
+          <a class="t" href="tel:0901227892">0901-227-892 林先生</a>
+          <a class="t" href="tel:0905121292">0905-121-292 林小姐</a>
+        </div>
+        <div class="row"><small>SERVICE AREA 服務範圍</small><strong>台北市、新北市、基隆市、新竹市、新竹縣</strong></div>
+        <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟導航</a>
+      </div>
+      <div class="map-frame">
+        <iframe title="安誠生命禮儀 門市地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://www.google.com/maps?q=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F&hl=zh-TW&z=17&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <!-- 第六區：頁尾 -->
 <footer>
   <div class="container">
     <div class="fb">安誠生命禮儀</div>
+    <div style="margin-bottom:6px">台北市大同區延平北路四段69號｜24H 專線 0901-227-892 林先生・0905-121-292 林小姐</div>
     <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
   </div>
 </footer>
