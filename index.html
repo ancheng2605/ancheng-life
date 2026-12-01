@@ -1,539 +1,154 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>安誠生命禮儀｜24小時全年無休，守護北台灣每一個家庭</title>
-<meta name="description" content="安誠生命禮儀有限公司：契約公開透明、尊重多元信仰、一對一禮儀師專責服務。24小時全年無休，服務台北市、新北市、基隆市、新竹市、新竹縣。">
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>安誠生命禮儀｜以誠相伴・帶著愛前行</title>
+<meta name="description" content="安誠生命禮儀有限公司，24小時全年無休，服務台北市、新北市、基隆市、新竹市、新竹縣。契約公開透明、尊重多元信仰、一對一專責陪伴。">
 <style>
-:root{
-  --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;
-  --green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;
-  --radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);
-  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
-}
+:root{--navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;--green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;--radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.container{width:min(1160px,92%);margin:0 auto}
-section{padding:96px 0}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.container{width:min(1160px,92%);margin:0 auto}section{padding:96px 0}
 .eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
 .section-title{text-align:center;font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
-.section-title::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
-.section-desc{text-align:center;color:var(--muted);max-width:640px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
-
-/* Buttons */
+.section-title:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
+.section-desc{text-align:center;color:var(--muted);max-width:680px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
-.btn svg{width:20px;height:20px;flex:none}
-.btn-gold{background:var(--gold);color:#fff}
-.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
-.btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
-.btn-line:hover{background:var(--green-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 0 0 3px rgba(181,152,101,.2),0 8px 24px rgba(45,106,79,.45)}
-.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
-.btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
-
-/* Header (shared nav) */
+.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
+.btn-line{background:var(--green);color:#fff;border-color:var(--gold)}.btn-line:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}.btn-outline:hover{background:var(--navy);color:#fff}
 header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
 .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px}
-.brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.menu{display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
-.menu>li{position:relative}
-.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.96rem;letter-spacing:.1em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
-.menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
-.menu>li>a:not(.nav-cta):hover,.menu .sub-toggle:hover,.menu>li:focus-within>.sub-toggle{color:var(--gold-soft)}
-.menu>li>a:not(.nav-cta):hover::after,.menu .sub-toggle:hover::after{width:100%}
-.sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px;transition:.3s}
+.brand{color:#fff;font-size:1.3rem;letter-spacing:.2em;font-weight:600;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.menu{white-space:nowrap;display:flex;align-items:center;gap:24px;list-style:none;font-family:var(--sans)}
+.menu>li{position:relative}.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.92rem;letter-spacing:.06em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
+.menu>li>a:not(.nav-cta):after,.menu .sub-toggle:after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
+.menu>li>a:hover,.menu .sub-toggle:hover{color:var(--gold-soft)}.menu>li>a:hover:after,.menu .sub-toggle:hover:after{width:100%}
+.sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px}
 .sub{list-style:none;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:240px;background:var(--navy);border:1px solid rgba(181,152,101,.4);border-radius:12px;padding:10px 0;opacity:0;visibility:hidden;transition:.3s;box-shadow:0 16px 36px rgba(0,0,0,.28)}
-.sub::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
-.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}
-.sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
+.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}.sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
 .has-sub:hover .sub,.has-sub.open .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.has-sub:hover .caret,.has-sub.open .caret{transform:rotate(225deg) translateY(-2px)}
-.menu a.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 22px;border-radius:999px;font-size:.9rem;letter-spacing:.05em;line-height:1.4}
-.menu a.nav-cta svg{width:18px;height:18px;flex:none}
-.menu a.nav-cta:hover{background:var(--green-deep);border-color:#c9ad7c;box-shadow:0 0 0 3px rgba(181,152,101,.2),0 6px 18px rgba(45,106,79,.5)}
-.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}
-.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
-.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
-.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
-.burger.open span:nth-child(2){opacity:0}
-.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
-
-/* Hero */
-.hero{min-height:100vh;padding:130px 0 90px;display:flex;align-items:center;position:relative;color:#fff;text-align:center;
-  background:linear-gradient(180deg,rgba(26,35,45,.55),rgba(36,48,60,.62)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
-.hero h1{font-size:clamp(2rem,5.4vw,3.6rem);letter-spacing:.14em;font-weight:600;line-height:1.5;text-shadow:0 2px 20px rgba(0,0,0,.25)}
-.hero .sub-line{margin-top:22px;font-family:var(--sans);font-size:clamp(1rem,2vw,1.2rem);letter-spacing:.14em;color:var(--gold-soft)}
-.hero .line-gold{width:60px;height:2px;background:var(--gold);margin:0 auto 28px}
-.hero-actions{margin-top:44px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
-.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:sans-serif;font-size:.72rem;letter-spacing:.3em;color:rgba(255,255,255,.6)}
-.scroll-hint::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.5);margin:8px auto 0;animation:drop 2s infinite}
-@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
-/* About */
-.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
-.promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 32px;text-align:center;transition:.4s;position:relative;overflow:hidden}
-.promise::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:.4s}
-.promise:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
-.promise:hover::before{transform:scaleX(1)}
-.promise .num{font-size:2.8rem;color:var(--gold-soft);font-weight:300;line-height:1;margin-bottom:14px}
-.promise h3{font-size:1.28rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
-.promise .tag{font-family:var(--sans);color:var(--gold);font-size:.92rem;letter-spacing:.08em;margin-bottom:16px}
-.promise p{font-family:var(--sans);color:var(--muted);font-size:.94rem}
-
-/* Services overview */
-.services{background:#fff}
-.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:60px}
-.service-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:400px;color:#fff;display:flex;align-items:flex-end;box-shadow:var(--shadow)}
-.service-card .bg{position:absolute;inset:0;transition:transform .8s ease;background-size:cover;background-position:center;background-color:#3a4856}
-.service-card:hover .bg{transform:scale(1.07)}
-.service-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,35,45,.05) 25%,rgba(26,35,45,.88) 100%)}
-.service-body{position:relative;z-index:2;padding:36px;width:100%}
-.service-body .idx{font-family:sans-serif;color:var(--gold-soft);letter-spacing:.3em;font-size:.8rem}
-.service-body h3{font-size:1.5rem;letter-spacing:.08em;margin:6px 0 10px;line-height:1.5}
-.service-body p{font-family:var(--sans);font-size:.96rem;color:#e9e6de;max-width:440px}
-.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--sans);font-size:.92rem;letter-spacing:.12em;color:var(--gold-soft);border-bottom:1px solid var(--gold);padding-bottom:2px;transition:.3s}
-.service-card:hover .more{color:#fff;gap:14px}
-.bg1{background-image:url("https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#5b6b7a,#24303C)}
-.bg2{background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#8a8068,#3a4856)}
-.bg3{background-image:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#4d6359,#24303C)}
-.bg4{background-image:url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#5f6f80,#24303C)}
-
-/* Shop banner */
-.shop{background:#efebe2}
-.shop-card{display:grid;grid-template-columns:5fr 6fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-.shop-visual{position:relative;min-height:380px;color:#fff;display:flex;align-items:flex-end;
-  background:linear-gradient(180deg,rgba(26,35,45,.1),rgba(26,35,45,.78)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat,linear-gradient(135deg,#8a7650,#24303C)}
-.shop-visual::before{content:"";position:absolute;inset:18px;border:1px solid rgba(217,201,166,.6);border-radius:8px;pointer-events:none}
-.shop-visual .seal{position:relative;padding:40px 38px}
-.shop-visual .seal b{display:block;font-size:2.2rem;letter-spacing:.3em;font-weight:600}
-.shop-visual .seal span{font-family:var(--sans);color:var(--gold-soft);letter-spacing:.2em;font-size:.9rem}
-.shop-body{padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
-.shop-body .eyebrow{text-align:left;letter-spacing:.25em}
-.shop-body h3{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--navy);letter-spacing:.06em;line-height:1.55;margin-bottom:20px}
-.shop-body h3::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin-top:16px}
-.shop-body p{font-family:var(--sans);color:var(--muted);font-size:.98rem;line-height:1.95}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
-.chips span{font-family:var(--sans);font-size:.84rem;letter-spacing:.06em;color:var(--navy);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 14px}
-.shop-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-
-/* Booking + Contact */
-.booking{background:var(--cream)}
-.book-grid{display:grid;grid-template-columns:6fr 5fr;gap:36px;margin-top:60px;align-items:start}
-.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 40px;box-shadow:var(--shadow)}
-.form-card h3{font-size:1.3rem;color:var(--navy);letter-spacing:.1em;margin-bottom:6px}
-.form-card .hint{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:26px}
-.field{margin-bottom:18px;font-family:var(--sans)}
-.field label{display:block;font-size:.88rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
-.field label em{color:#a8553d;font-style:normal;margin-left:3px}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.96rem;color:var(--text);background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:.3s}
-.field textarea{min-height:110px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(181,152,101,.2);background:#fff}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
-.form-card .btn{width:100%;margin-top:6px}
-.form-status{margin-top:16px;font-family:var(--sans);font-size:.93rem;display:none;padding:12px 16px;border-radius:10px;line-height:1.7}
-.form-status.ok{display:block;background:#e7f1ec;color:var(--green-deep);border:1px solid #b9d6c7}
-.form-status.info{display:block;background:#f4efe3;color:#5a5446;border:1px solid var(--gold-soft)}
-.form-status.err{display:block;background:#f7e9e4;color:#8a4330;border:1px solid #e5c3b8}
-.privacy{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
-
-.info-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:44px 38px;box-shadow:var(--shadow);border:1px solid rgba(181,152,101,.45)}
-.info-card h3{font-size:1.3rem;letter-spacing:.1em;color:var(--gold-soft);margin-bottom:24px}
-.info-row{font-family:var(--sans);margin-bottom:22px}
-.info-row small{display:block;color:var(--gold);letter-spacing:.22em;font-size:.76rem;margin-bottom:4px}
-.info-row strong{font-weight:500;font-size:1.02rem;color:#fff;letter-spacing:.04em}
-.tel{display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:13px 18px;margin-bottom:10px;transition:.3s}
-.tel:hover{background:var(--gold);border-color:var(--gold)}
-.tel small{font-size:.86rem;letter-spacing:.14em;color:#cfd2d6}
-.tel:hover small{color:#fff}
-.tel b{font-size:1.25rem;letter-spacing:.05em;font-weight:600}
-.badge{font-family:var(--sans);display:inline-block;margin-top:8px;padding:4px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.08em}
-.map-frame{margin-top:36px;position:relative;min-height:380px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#e6e1d6}
-.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map-link{text-align:center;margin-top:18px}
-
-/* Footer */
-footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.08em}
+.menu a.nav-cta{display:inline-flex;align-items:center;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 18px;border-radius:999px;font-size:.88rem}
+.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}.burger.open span:nth-child(2){opacity:0}.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.page-hero{padding:150px 0 78px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.68),rgba(36,48,60,.82)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,#24303C}
+.page-hero .eyebrow{color:var(--gold-soft)}.page-hero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);letter-spacing:.16em;font-weight:600;line-height:1.5}.page-hero h1:after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
+.page-hero .lead{font-family:var(--sans);color:#e9e6de;max-width:680px;margin:16px auto 0;letter-spacing:.06em}
+.alt{background:#fff}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.04em}
 footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
-footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}
-footer nav a:hover{color:var(--gold-soft)}
-
+footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}footer nav a:hover{color:var(--gold-soft)}
+footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding-top:18px;margin-bottom:14px;color:#e8e4da;line-height:2}
+footer .legal span{display:inline-block}footer .legal i{font-style:normal;color:var(--gold);margin:0 8px}
 .float-bar{display:none}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
-.reveal.show{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-@media (max-width:1100px){.menu{gap:20px}.menu a,.menu .sub-toggle{font-size:.9rem;letter-spacing:.06em}}
-@media (max-width:1024px){
-  .promises{gap:18px}.promise{padding:36px 22px}
-  .book-grid{grid-template-columns:1fr}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:1100px){.menu{gap:15px}.menu a,.menu .sub-toggle{font-size:.86rem}}
+@media(max-width:960px){
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}section{padding:68px 0}.burger{display:block}
+ .menu{white-space:normal;position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s;border-bottom:1px solid rgba(181,152,101,.3)}
+ .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}.menu>li{width:100%;text-align:center}
+ .menu>li>a:not(.nav-cta),.menu .sub-toggle{display:block;width:100%;padding:15px 0;font-size:1.02rem}.menu>li>a:after,.menu .sub-toggle:after{display:none}
+ .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .35s}
+ .has-sub.open .sub{max-height:300px;padding:6px 0}.sub a{padding:12px 0;font-size:.96rem;color:#d6d2c6}
+ .menu>li:last-child{padding:12px 0 0}.menu a.nav-cta{padding:12px 28px;justify-content:center}
+ .page-hero{padding:128px 0 56px}
+ footer .legal i{display:none}footer .legal span{display:block}
+ .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
+ .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
+ .float-bar .f1,.float-bar .f2{background:var(--gold)}.float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
 }
 
-/* Mobile */
-@media (max-width:900px){
-  body{padding-bottom:68px}
-  section{padding:68px 0}
-  .burger{display:block}
-  .menu{position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s ease;border-bottom:1px solid rgba(181,152,101,.3)}
-  .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}
-  .menu>li{width:100%;text-align:center}
-  .menu>li>a:not(.nav-cta),.menu .sub-toggle{display:block;width:100%;padding:16px 0;font-size:1.05rem}
-  .menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{display:none}
-  .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .4s ease}
-  .sub::before{display:none}
-  .has-sub:hover .sub,.has-sub:focus-within .sub{transform:none}
-  .has-sub.open .sub{max-height:300px;padding:6px 0;transform:none}
-  .sub a{padding:13px 0;font-size:.98rem;color:#d6d2c6}
-  .menu li:last-child{padding:12px 0 0;text-align:center}
-  .menu a.nav-cta{padding:12px 28px;justify-content:center}
-  .hero{padding:110px 0 80px}
-  .hero-actions .btn{width:100%;max-width:340px}
-  .scroll-hint{display:none}
-  .promises,.service-grid{grid-template-columns:1fr}
-  .service-card{min-height:340px}
-  .service-body{padding:26px}
-  .shop-card{grid-template-columns:1fr}
-  .shop-visual{min-height:240px}
-  .shop-visual .seal{padding:30px 28px}
-  .shop-body{padding:34px 24px}
-  .shop-actions .btn{width:100%}
-  .form-card{padding:32px 22px}
-  .two{grid-template-columns:1fr}
-  .info-card{padding:34px 24px}
-  .map-frame{min-height:300px}
-  .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
-  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
-  .float-bar a svg{width:20px;height:20px}
-  .float-bar .f1,.float-bar .f2{background:var(--gold)}
-  .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
-}
-</style>
-</head>
-<body>
+.hero{min-height:100vh;padding:130px 0 90px;display:flex;align-items:center;position:relative;color:#fff;text-align:center;background:linear-gradient(180deg,rgba(26,35,45,.55),rgba(36,48,60,.68)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat,#24303C}
+.hero .line-gold{width:60px;height:2px;background:var(--gold);margin:0 auto 28px}.hero h1{font-size:clamp(2rem,5.4vw,3.6rem);letter-spacing:.14em;font-weight:600;line-height:1.5;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero .sub-line{margin-top:22px;font-family:var(--sans);font-size:clamp(1rem,2vw,1.2rem);letter-spacing:.1em;color:var(--gold-soft)}
+.hero-actions{margin-top:40px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:sans-serif;font-size:.72rem;letter-spacing:.3em;color:rgba(255,255,255,.6)}
+.scroll-hint:after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.5);margin:8px auto 0}
+.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:54px}
+.promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:40px 28px;text-align:center;transition:.35s;position:relative;overflow:hidden}
+.promise:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:.35s}
+.promise:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.promise:hover:before{transform:scaleX(1)}
+.promise .num{font-size:2.7rem;color:var(--gold-soft);font-weight:300;line-height:1;margin-bottom:14px}.promise h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.promise .tag{font-family:var(--sans);color:var(--gold);font-size:.9rem;letter-spacing:.08em;margin-bottom:14px}.promise p{font-family:var(--sans);color:var(--muted);font-size:.94rem}
+.services{background:#fff}.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:48px}
+.service-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:340px;color:#fff;display:flex;align-items:flex-end;box-shadow:var(--shadow)}
+.service-card .bg{position:absolute;inset:0;transition:transform .8s;background-size:cover;background-position:center;background-color:#3a4856}
+.service-card:hover .bg{transform:scale(1.06)}.service-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,35,45,.05) 20%,rgba(26,35,45,.9) 100%)}
+.service-body{position:relative;z-index:2;padding:30px;width:100%}.service-body .idx{font-family:sans-serif;color:var(--gold-soft);letter-spacing:.3em;font-size:.8rem}
+.service-body h3{font-size:1.4rem;letter-spacing:.06em;margin:6px 0 8px;line-height:1.5}.service-body p{font-family:var(--sans);font-size:.94rem;color:#e9e6de;max-width:440px}
+.more{display:inline-flex;margin-top:14px;font-family:var(--sans);font-size:.9rem;letter-spacing:.12em;color:var(--gold-soft);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.bg1{background-image:url("https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=85")}
+.bg2{background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=85")}
+.bg3{background-image:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85")}
+.bg4{background-image:url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=85")}
+.shop{background:#efebe2}.shop-card{display:grid;grid-template-columns:5fr 6fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.shop-visual{min-height:360px;color:#fff;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(26,35,45,.08),rgba(26,35,45,.8)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85") center/cover}
+.shop-visual .seal{padding:36px}.shop-visual b{display:block;font-size:2rem;letter-spacing:.22em}.shop-visual span{font-family:var(--sans);color:var(--gold-soft);letter-spacing:.16em;font-size:.85rem}
+.shop-body{padding:44px;display:flex;flex-direction:column;justify-content:center}.shop-body .eyebrow{text-align:left}.shop-body h3{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--navy);letter-spacing:.06em;margin-bottom:16px}
+.shop-body p{font-family:var(--sans);color:var(--muted);font-size:.96rem;line-height:1.95}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.chips span{font-family:var(--sans);font-size:.82rem;color:var(--navy);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 13px}
+.shop-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.contact{background:var(--navy);color:#fff}.contact .section-title{color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.contact-card{border:1px solid rgba(181,152,101,.5);border-radius:var(--radius);padding:34px;background:rgba(255,255,255,.04)}
+.contact-card h3{color:var(--gold-soft);font-size:1.2rem;letter-spacing:.1em;margin-bottom:20px}
+.contact-card p{font-family:var(--sans);color:#e8e4da;margin:8px 0;line-height:1.9}
+.contact-card a.tel{display:block;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:12px 16px;margin:10px 0;font-family:var(--sans);color:#fff}
+.contact-card a.tel b{float:right;font-size:1.08rem}.contact-card .small{color:var(--gold-soft);font-size:.85rem}
+@media(max-width:960px){.hero{min-height:82vh;padding:110px 0 80px}.hero-actions .btn{width:100%;max-width:340px}.scroll-hint{display:none}.promises,.service-grid{grid-template-columns:1fr}.service-card{min-height:310px}.shop-card{grid-template-columns:1fr}.shop-visual{min-height:230px}.shop-body{padding:30px 24px}.shop-actions .btn{width:100%}.contact-grid{grid-template-columns:1fr}}
+</style></head><body>
 
-<!-- 共用導覽列 -->
-<header>
-  <div class="container nav">
-    <a href="index.html" class="brand">安誠生命禮儀</a>
-    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
-    <ul class="menu" id="menu">
-      <li><a href="index.html#about">關於安誠</a></li>
-      <li class="has-sub">
-        <button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
-        <ul class="sub">
-          <li><a href="chinese.html">中式服務流程</a></li>
-          <li><a href="western.html">西式追思流程</a></li>
-          <li><a href="burial.html">火葬／土葬／環保葬</a></li>
-          <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
-        </ul>
-      </li>
-      <li><a href="incense.html">金誠金香舖</a></li>
-      <li><a href="index.html#booking">預約諮詢</a></li>
-      <li><a href="index.html#contact">聯絡我們</a></li>
-      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>LINE 線上諮詢</a></li>
-    </ul>
-  </div>
-</header>
+<header><div class="container nav">
+<a href="index.html" class="brand">安誠生命禮儀</a>
+<button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
+<ul class="menu" id="menu">
+<li><a href="about.html">關於安誠</a></li>
+<li class="has-sub"><button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
+<ul class="sub"><li><a href="chinese.html">中式服務流程</a></li><li><a href="western.html">西式追思流程</a></li><li><a href="burial.html">火葬／土葬／環保葬</a></li><li><a href="memorial.html">百日・對年・三年與合爐</a></li></ul></li>
+<li><a href="incense.html">金誠金香舖</a></li><li><a href="contact.html#booking">預約諮詢</a></li><li><a href="contact.html">聯絡我們</a></li>
+<li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE 線上諮詢</a></li>
+</ul></div></header>
 
 <main id="top">
-<!-- 主視覺 -->
-<section class="hero">
-  <div class="container reveal">
-    <div class="line-gold"></div>
-    <h1>真誠相伴，<br>圓滿人生最後的溫柔</h1>
-    <p class="sub-line">安誠生命禮儀｜24小時全年無休，守護北台灣每一個家庭</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="tel:0901227892">☎ 立即撥打 24H 諮詢專線</a>
-      <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>加入官方 LINE</a>
-    </div>
-  </div>
-  <div class="scroll-hint">SCROLL</div>
-</section>
-
-<!-- 關於安誠：三大核心承諾 -->
-<section id="about">
-  <div class="container">
-    <p class="eyebrow">ABOUT ANCHENG</p>
-    <h2 class="section-title reveal">關於安誠・三大服務承諾</h2>
-    <p class="section-desc reveal">面對至親離世，家屬最需要的是安心。我們以誠信為本，用專業與溫度，陪您走過每一個重要時刻。</p>
-    <div class="promises">
-      <article class="promise reveal">
-        <div class="num">01</div>
-        <h3>契約公開透明</h3>
-        <div class="tag">絕無隱藏費用</div>
-        <p>服務內容與費用於簽約前逐項說明，白紙黑字載明於契約，讓家屬明明白白、安心託付。</p>
-      </article>
-      <article class="promise reveal">
-        <div class="num">02</div>
-        <h3>尊重多元信仰</h3>
-        <div class="tag">客製化專屬儀式</div>
-        <p>無論佛道教、基督天主教或無宗教信仰，皆依逝者心願與家庭習俗，量身規劃專屬儀式。</p>
-      </article>
-      <article class="promise reveal">
-        <div class="num">03</div>
-        <h3>全程細心陪伴</h3>
-        <div class="tag">一對一禮儀師專責服務</div>
-        <p>由專責禮儀師從接體到後續關懷全程陪同，隨時解答疑問，讓家屬不再孤單面對。</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 禮儀服務總覽 -->
-<section id="services" class="services">
-  <div class="container">
-    <p class="eyebrow">OUR SERVICES</p>
-    <h2 class="section-title reveal">禮儀服務總覽</h2>
-    <p class="section-desc reveal">從傳統儀式到現代追思，從安葬規劃到後續祭祀，點選下方項目了解完整流程。</p>
-    <div class="service-grid">
-      <a class="service-card reveal" href="chinese.html">
-        <div class="bg bg1" role="img" aria-label="溫暖自然光影"></div>
-        <div class="service-body">
-          <span class="idx">SERVICE 01</span>
-          <h3>中式服務流程</h3>
-          <p>佛教、道教與傳統民間習俗，從接體、豎靈、誦經到告別奠禮，依禮俗完整安排。</p>
-          <span class="more">了解更多 →</span>
-        </div>
-      </a>
-      <a class="service-card reveal" href="western.html">
-        <div class="bg bg2" role="img" aria-label="純白花藝"></div>
-        <div class="service-body">
-          <span class="idx">SERVICE 02</span>
-          <h3>西式追思流程</h3>
-          <p>基督教、天主教禮拜與無宗教追思會，以純白花藝與簡約儀式，莊嚴而不失溫度。</p>
-          <span class="more">了解更多 →</span>
-        </div>
-      </a>
-      <a class="service-card reveal" href="burial.html">
-        <div class="bg bg3" role="img" aria-label="寧靜森林"></div>
-        <div class="service-body">
-          <span class="idx">SERVICE 03</span>
-          <h3>火葬／土葬／環保葬</h3>
-          <p>火化、土葬申請，以及樹葬、花葬、海葬等環保自然葬，協助辦理手續與儀式。</p>
-          <span class="more">了解更多 →</span>
-        </div>
-      </a>
-      <a class="service-card reveal" href="memorial.html">
-        <div class="bg bg4" role="img" aria-label="寧靜湖光山色"></div>
-        <div class="service-body">
-          <span class="idx">SERVICE 04</span>
-          <h3>百日・對年・三年與合爐</h3>
-          <p>後續祭祀時程提醒與協助，陪伴家屬走完每一個階段，安心完成每一項禮俗。</p>
-          <span class="more">了解更多 →</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- 同址門市：金誠金香舖 -->
-<section id="shop" class="shop">
-  <div class="container">
-    <article class="shop-card reveal">
-      <div class="shop-visual" role="img" aria-label="溫暖光影意境圖">
-        <div class="seal"><b>金香舖</b><span>JINCHENG INCENSE SHOP</span></div>
-      </div>
-      <div class="shop-body">
-        <p class="eyebrow">SAME-ADDRESS STORE</p>
-        <h3>同址門市｜金誠金香舖</h3>
-        <p>安誠於「台北市大同區延平北路四段69號」同址設有實體金香門市，提供初一十五、清明掃墓、中元普渡，以及做七、百日、對年、合爐等各式傳統金銀紙、環保香品與專業祭拜諮詢，並有專人免費解答、協助配紙，歡迎鄰里親臨選購。</p>
-        <div class="chips">
-          <span>初一十五</span><span>清明掃墓</span><span>中元普渡</span><span>做七</span><span>百日</span><span>對年</span><span>合爐</span>
-        </div>
-        <div class="shop-actions">
-          <a class="btn btn-gold" href="incense.html">了解金香舖詳情 →</a>
-          <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>加 LINE 預約配紙</a>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- 預約諮詢 -->
-<section id="booking" class="booking">
-  <div class="container">
-    <p class="eyebrow">BOOKING</p>
-    <h2 class="section-title reveal">預約諮詢</h2>
-    <p class="section-desc reveal">留下您的聯絡方式，我們將由專人儘速與您聯繫。若為緊急事件，請直接撥打 24 小時專線。</p>
-    <div class="book-grid">
-      <div class="form-card reveal">
-        <h3>線上預約表單</h3>
-        <p class="hint">標示 <span style="color:#a8553d">*</span> 為必填欄位</p>
-        <form id="bookForm" action="https://formsubmit.co/3d8c2fa2a644129e28d49f85a2c90f3f" method="POST">
-          <input type="hidden" name="_subject" value="【安誠官網】新的線上預約諮詢通知！">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="two">
-            <div class="field"><label for="f-name">您的稱呼<em>*</em></label><input id="f-name" name="您的稱呼" type="text" required placeholder="例如：王先生／王小姐"></div>
-            <div class="field"><label for="f-phone">聯絡電話<em>*</em></label><input id="f-phone" name="聯絡電話" type="tel" required inputmode="tel" placeholder="例如：0912-345-678"></div>
-          </div>
-          <div class="two">
-            <div class="field"><label for="f-topic">諮詢項目<em>*</em></label>
-              <select id="f-topic" name="諮詢項目" required>
-                <option value="">請選擇</option>
-                <option>中式服務流程</option>
-                <option>西式追思流程</option>
-                <option>火葬／土葬／環保葬</option>
-                <option>百日・對年・三年與合爐</option>
-                <option>金誠金香舖（配紙／禮俗諮詢）</option>
-                <option>其他</option>
-              </select>
-            </div>
-            <div class="field"><label for="f-area">所在縣市</label>
-              <select id="f-area" name="所在縣市">
-                <option value="">請選擇</option>
-                <option>台北市</option><option>新北市</option><option>基隆市</option><option>新竹市</option><option>新竹縣</option><option>其他</option>
-              </select>
-            </div>
-          </div>
-          <div class="field"><label for="f-time">方便聯絡時段</label>
-            <select id="f-time" name="方便聯絡時段">
-              <option>隨時皆可</option><option>上午（9:00–12:00）</option><option>下午（12:00–18:00）</option><option>晚上（18:00–21:00）</option>
-            </select>
-          </div>
-          <div class="field"><label for="f-msg">想詢問的內容</label><textarea id="f-msg" name="想詢問的內容" placeholder="簡單說明您的需求或疑問，例如：預計日期、宗教信仰、預算考量等"></textarea></div>
-          <button class="btn btn-gold" type="submit" id="submitBtn">送出預約諮詢</button>
-          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-          <p class="privacy">您所填寫的資料僅用於聯繫與諮詢服務，不會提供予第三方。</p>
-        </form>
-      </div>
-
-      <aside class="info-card reveal" id="contact">
-        <h3>聯絡資訊</h3>
-        <div class="info-row">
-          <small>24H HOTLINE 緊急服務專線</small>
-          <a class="tel" href="tel:0901227892"><small>林先生</small><b>0901-227-892</b></a>
-          <a class="tel" href="tel:0905121292"><small>林小姐</small><b>0905-121-292</b></a>
-        </div>
-        <div class="info-row">
-          <small>ADDRESS 營業地址</small>
-          <strong>台北市大同區延平北路四段69號</strong>
-        </div>
-        <div class="info-row">
-          <small>SERVICE AREA 服務範圍</small>
-          <strong>台北市、新北市、基隆市、新竹市、新竹縣</strong><br>
-          <span class="badge">24小時全年無休・到府服務</span>
-        </div>
-        <a class="btn btn-line" style="width:100%" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>加入安誠官方 LINE</a>
-      </aside>
-    </div>
-
-    <div class="map-frame reveal" id="map">
-      <iframe title="安誠生命禮儀 門市地圖" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
-        src="https://www.google.com/maps?q=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F&hl=zh-TW&z=17&output=embed"></iframe>
-    </div>
-    <div class="map-link">
-      <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%BB%B6%E5%B9%B3%E5%8C%97%E8%B7%AF%E5%9B%9B%E6%AE%B569%E8%99%9F" target="_blank" rel="noopener noreferrer">在 Google 地圖開啟導航</a>
-    </div>
-  </div>
-</section>
+<section class="hero"><div class="container reveal"><div class="line-gold"></div><h1>真誠相伴，<br>圓滿人生最後的溫柔</h1><p class="sub-line">安誠生命禮儀｜24小時全年無休，守護每一個需要陪伴的家庭</p>
+<div class="hero-actions"><a class="btn btn-gold" href="tel:0901227892">☎ 立即撥打 24H 專線</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">加入官方 LINE</a></div></div><div class="scroll-hint">SCROLL</div></section>
+<section id="about"><div class="container"><p class="eyebrow">OUR PROMISES</p><h2 class="section-title reveal">以誠相伴・三大核心承諾</h2><p class="section-desc reveal">面對至親離世，家屬最需要的是安心。我們以誠信為本，用專業與溫度，陪您走過每一個重要時刻。</p>
+<div class="promises"><article class="promise reveal"><div class="num">01</div><h3>契約公開透明</h3><div class="tag">絕無隱藏費用</div><p>服務內容與費用於簽約前逐項說明，清楚載明於契約，讓每一份託付都有依據。</p></article>
+<article class="promise reveal"><div class="num">02</div><h3>尊重多元信仰</h3><div class="tag">依心願規劃儀式</div><p>無論佛道教、基督天主教或無宗教信仰，皆依逝者心願與家庭習俗妥善安排。</p></article>
+<article class="promise reveal"><div class="num">03</div><h3>一對一專責陪伴</h3><div class="tag">禮儀師全程服務</div><p>由專責禮儀師陪伴家屬處理各項流程，耐心說明、即時回應，讓告別不再徬徨。</p></article></div></div></section>
+<section id="services" class="services"><div class="container"><p class="eyebrow">FUNERAL SERVICES</p><h2 class="section-title reveal">禮儀服務導覽</h2><p class="section-desc reveal">從傳統儀式到現代追思，從安葬規劃到後續祭祀，依照每個家庭的需求細心安排。</p>
+<div class="service-grid">
+<a class="service-card reveal" href="chinese.html"><div class="bg bg1" role="img" aria-label="自然光影意境"></div><div class="service-body"><span class="idx">SERVICE 01</span><h3>中式服務流程</h3><p>佛教、道教與傳統民間習俗，從接體、豎靈到告別奠禮，依禮俗完整安排。</p><span class="more">了解更多 →</span></div></a>
+<a class="service-card reveal" href="western.html"><div class="bg bg2" role="img" aria-label="白色花藝意境"></div><div class="service-body"><span class="idx">SERVICE 02</span><h3>西式追思流程</h3><p>基督教、天主教與無宗教追思會，以尊重與溫度呈現生命故事。</p><span class="more">了解更多 →</span></div></a>
+<a class="service-card reveal" href="burial.html"><div class="bg bg3" role="img" aria-label="森林自然意境"></div><div class="service-body"><span class="idx">SERVICE 03</span><h3>火葬／土葬／環保葬</h3><p>火化、土葬及樹葬、花葬、海葬等方式，協助了解流程與相關安排。</p><span class="more">了解更多 →</span></div></a>
+<a class="service-card reveal" href="memorial.html"><div class="bg bg4" role="img" aria-label="湖光山色意境"></div><div class="service-body"><span class="idx">SERVICE 04</span><h3>百日・對年・三年與合爐</h3><p>後續祭祀時程與禮俗協助，陪伴家屬完成每個重要階段。</p><span class="more">了解更多 →</span></div></a>
+</div></div></section>
+<section class="shop"><div class="container"><article class="shop-card reveal"><div class="shop-visual" role="img" aria-label="晨光溫暖意境"><div class="seal"><b>金誠金香舖</b><span>JINCHENG INCENSE SHOP</span></div></div>
+<div class="shop-body"><p class="eyebrow">SAME-ADDRESS STORE</p><h3>同址門市｜金誠金香舖</h3><p>位於台北市大同區延平北路四段69號，提供初一十五、清明、中元節慶金紙、環保香品，以及治喪做七、百日、對年、合爐代客配紙與免費禮俗諮詢。無論日常祭祀或治喪準備，都歡迎先來詢問。</p><div class="chips"><span>初一十五</span><span>清明</span><span>中元</span><span>環保香品</span><span>做七百日</span><span>對年合爐</span></div><div class="shop-actions"><a class="btn btn-gold" href="incense.html">進入金誠金香舖專頁 →</a><a class="btn btn-line" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">Facebook 專頁</a></div></div></article></div></section>
+<section class="contact" id="contact"><div class="container"><p class="eyebrow">24H CONTACT</p><h2 class="section-title reveal">24 小時緊急聯絡・雙據點資訊</h2><p class="section-desc reveal" style="color:#d7dce0">若有緊急需求，請直接來電；一般服務與禮俗問題也歡迎透過官方 LINE 詢問。</p>
+<div class="contact-grid"><div class="contact-card reveal"><h3>24H 緊急服務專線</h3><a class="tel" href="tel:0901227892"><span class="small">林先生</span><b>0901-227-892</b></a><a class="tel" href="tel:0905121292"><span class="small">林小姐</span><b>0905-121-292</b></a><p style="margin-top:20px"><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">加入安誠官方 LINE</a></p></div>
+<div class="contact-card reveal"><h3>雙據點地址・服務範圍</h3><p><span class="small">登記地址</span><br>新北市板橋區海山路31號</p><p><span class="small">台北服務處暨金誠金香舖門市</span><br>台北市大同區延平北路四段69號</p><p><span class="small">服務範圍</span><br>台北市、新北市、基隆市、新竹市、新竹縣</p><p style="margin-top:18px"><a class="btn btn-gold" href="contact.html">聯絡資訊與交通方式 →</a></p></div></div></div></section>
 </main>
 
-<footer>
-  <div class="container">
-    <div class="fb">安誠生命禮儀</div>
-    <nav aria-label="頁尾導覽">
-      <a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香舖</a>
-    </nav>
-    <div style="margin-bottom:6px">台北市大同區延平北路四段69號｜24H 專線 0901-227-892 林先生・0905-121-292 林小姐</div>
-    <div>© 安誠生命禮儀有限公司 All Rights Reserved.</div>
-  </div>
-</footer>
+<footer><div class="container"><div class="fb">安誠生命禮儀</div>
+<nav aria-label="頁尾導覽"><a href="index.html">首頁</a><a href="about.html">關於安誠</a><a href="chinese.html">中式服務流程</a><a href="western.html">西式追思流程</a><a href="burial.html">火葬／土葬／環保葬</a><a href="memorial.html">百日・對年・三年與合爐</a><a href="incense.html">金誠金香舖</a><a href="contact.html">聯絡我們</a></nav>
+<div class="legal"><div>安誠生命禮儀有限公司｜統一編號：62075429｜殯葬服務業許可字號：新北府民殯字第1155116134號｜登記地址：新北市板橋區海山路31號｜台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</div>
+<div>24H 專線：<a href="tel:0901227892">0901-227-892 林先生</a>｜<a href="tel:0905121292">0905-121-292 林小姐</a></div></div>
+<div>© 安誠生命禮儀有限公司 All Rights Reserved.</div></div></footer>
+<nav class="float-bar" aria-label="快速聯絡"><a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a><a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a><a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a></nav>
 
-<!-- 手機版懸浮列 -->
-<nav class="float-bar" aria-label="快速聯絡">
-  <a class="f1" href="tel:0901227892">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    撥打林先生
-  </a>
-  <a class="f2" href="tel:0905121292">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-    撥打林小姐
-  </a>
-  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
-    LINE 諮詢
-  </a>
-</nav>
 
 <script>
 (function(){
-  var burger=document.getElementById('burger'), menu=document.getElementById('menu');
-  var sub=document.querySelector('.has-sub'), subBtn=sub.querySelector('.sub-toggle');
-  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}
-  burger.addEventListener('click',function(){
-    var open=menu.classList.toggle('open');
-    burger.classList.toggle('open',open);
-    burger.setAttribute('aria-expanded',open?'true':'false');
-  });
-  subBtn.addEventListener('click',function(e){
-    e.stopPropagation();
-    var o=sub.classList.toggle('open');
-    subBtn.setAttribute('aria-expanded',o?'true':'false');
-  });
-  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeAll);});
-  document.addEventListener('click',function(e){if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false');}});
-  window.addEventListener('resize',function(){if(window.innerWidth>900)closeAll();});
-
-  /* 捲動淡入 */
-  var items=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
-    items.forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);});
-  }else{items.forEach(function(el){el.classList.add('show');});}
-
-  /* 預約表單 */
-  var form=document.getElementById('bookForm'), status=document.getElementById('formStatus'), btn=document.getElementById('submitBtn');
-  function show(cls,msg){status.className='form-status '+cls;status.textContent=msg;}
-
-  /* ====== 雙通道送出設定 ====== */
-  var W3F_URL='https://api.web3forms.com/submit';
-  var W3F_KEY='fda3da67-a233-4a42-882f-44713c7fd9ba';
-  var SUBJECT='【安誠官網】新的線上預約諮詢通知！';
-  var FS_URL='https://formsubmit.co/ajax/3d8c2fa2a644129e28d49f85a2c90f3f';
-  var FIELDS=['您的稱呼','聯絡電話','諮詢項目','所在縣市','方便聯絡時段','想詢問的內容'];
-
-  /* fetch 加上逾時保護：連線異常或太久沒回應時，視為失敗，交給備援通道 */
-  function request(url,opts,ms){
-    var ctl=('AbortController' in window)?new AbortController():null, timer=null;
-    if(ctl){opts.signal=ctl.signal;timer=setTimeout(function(){ctl.abort();},ms);}
-    return fetch(url,opts).then(function(r){clearTimeout(timer);return r;},function(e){clearTimeout(timer);throw e;});
-  }
-  function sendWeb3Forms(){
-    var data={access_key:W3F_KEY,subject:SUBJECT,from_name:'安誠官網'};
-    FIELDS.forEach(function(f){data[f]=form.elements[f].value.trim();});
-    return request(W3F_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)},15000)
-      .then(function(r){return r.json().then(function(j){if(!r.ok||j.success!==true)throw new Error('web3forms');return j;});});
-  }
-  function sendFormSubmit(){
-    var fd=new FormData(form); /* 含 _subject、_template、_captcha 等隱藏欄位，與同一份表單資料 */
-    return request(FS_URL,{method:'POST',headers:{'Accept':'application/json'},body:fd},60000)
-      .then(function(r){return r.json().then(function(j){if(!r.ok||j.success===false||j.success==='false')throw new Error('formsubmit');return j;});});
-  }
-
-  form.addEventListener('submit',function(ev){
-    ev.preventDefault();
-    var name=form.elements['您的稱呼'].value.trim(), phone=form.elements['聯絡電話'].value.trim(), topic=form.elements['諮詢項目'].value;
-    if(!name||!phone||!topic){show('err','請填寫稱呼、聯絡電話與諮詢項目。');return;}
-    if(!/^[0-9+\-\s()]{8,}$/.test(phone)){show('err','請輸入正確的聯絡電話。');return;}
-    if(form.elements['_honey'].value){return;}
-    btn.disabled=true;btn.textContent='送出中…';status.className='form-status';status.textContent='';
-    /* 第一順位：Web3Forms（高速通道）；失敗時自動切換 FormSubmit（備援通道） */
-    sendWeb3Forms()
-      .catch(function(){
-        show('info','※ 系統繁忙，已為您切換至備援通道傳送，約需 10～30 秒，請稍候勿關閉視窗…');
-        return sendFormSubmit();
-      })
-      .then(function(){form.reset();show('ok','感謝您的預約，安誠禮儀團隊將於最快時間與您聯繫！');})
-      .catch(function(){show('err','送出失敗，請稍後再試，或直接撥打 0901-227-892 林先生／0905-121-292 林小姐。');})
-      .finally(function(){btn.disabled=false;btn.textContent='送出預約諮詢';});
-  });
+ const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
+ function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
+ burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
+ subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
+ menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
+ document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
+ window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
+ const items=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
 })();
 </script>
-</body>
-</html>
+
+</body></html>
