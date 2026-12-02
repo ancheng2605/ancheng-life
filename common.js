@@ -150,6 +150,7 @@
       /* 禮儀服務：文字連結 + 箭頭 */
       ['.sub-head', 'display:inline-flex;align-items:center'],
       ['.menu .sub-toggle', 'padding:4px 0 4px 8px'],
+      ['.sub-toggle .caret', 'margin-left:0'],
       ['.caret', 'display:block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:.3s'],
       ['.sub', 'list-style:none;margin:0;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:240px;background:var(--navy);border:1px solid rgba(181,152,101,.4);border-radius:12px;padding:10px 0;opacity:0;visibility:hidden;transition:.3s;box-shadow:0 16px 36px rgba(0,0,0,.28)'],
       ['.sub::before', 'content:"";position:absolute;top:-14px;left:0;right:0;height:14px'],
