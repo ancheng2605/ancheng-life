@@ -104,6 +104,12 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 /* 左：Facebook */
 .fb-embed{width:100%;height:130px;display:flex;justify-content:center;overflow:hidden;border-radius:10px;background:#fff}
 .fb-embed iframe{width:100%;height:130px;border:0;display:block}
+.fb-page{display:flex;align-items:center;flex-wrap:wrap;gap:14px 16px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;font-family:var(--sans)}
+.fb-page .av{flex:none;width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold-soft);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:"Noto Serif TC",serif;font-size:1.5rem}
+.fb-page .meta{flex:1 1 140px;min-width:0}
+.fb-page .meta b{display:block;color:var(--navy);font-size:1.1rem;letter-spacing:.08em}
+.fb-page .meta small{color:var(--muted);font-size:.85rem}
+.fb-page .btn{flex:none;padding:10px 22px;font-size:.9rem}
 .fb-info{flex:1 1 auto;margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;font-family:var(--sans);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
 .fb-info h4{color:var(--navy);font-size:1.05rem;letter-spacing:.1em;margin-bottom:10px}
 .fb-info dl div{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.92rem}
@@ -269,9 +275,11 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
         <!-- 左：Facebook 動態牆 -->
         <aside class="soc-card fb-card reveal" aria-label="金誠金香舖 Facebook 動態牆">
           <div style="display:flex;flex-direction:column;flex:1 1 auto">
-            <div class="soc-head"><strong>金誠金香舖 Facebook 動態牆</strong><span>即時同步</span></div>
-            <div class="fb-embed" id="fbBox" data-href="https://www.facebook.com/profile.php?id=61593665361527" data-width="480" data-height="130">
-              <iframe id="fbFrame" title="金誠金香舖 Facebook 動態" width="480" height="130" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665361527&tabs=&width=480&height=130&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"></iframe>
+            <div class="soc-head"><strong>金誠金香舖 Facebook</strong><span>官方粉專</span></div>
+            <div class="fb-page">
+              <div class="av" aria-hidden="true">金</div>
+              <div class="meta"><b>金誠金香舖</b><small>Facebook 官方粉絲專頁</small></div>
+              <a class="btn btn-outline" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">追蹤粉專</a>
             </div>
             <div class="fb-info">
               <div>
