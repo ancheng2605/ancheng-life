@@ -155,33 +155,19 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   .float-bar .f1,.float-bar .f2{background:var(--gold)}
   .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
 }
+.biz{max-width:640px;margin:24px auto 0;text-align:left;background:var(--cream);border:1px solid var(--gold-soft);border-radius:12px;padding:20px 24px;font-family:var(--sans)}
+.biz h4{color:var(--navy);font-size:1rem;letter-spacing:.1em;margin-bottom:8px}
+.biz dl div{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--line);font-size:.92rem}
+.biz dt{color:var(--muted)}.biz dd{color:var(--navy);font-weight:600;overflow-wrap:anywhere}
+@media(max-width:600px){.biz dl div{grid-template-columns:1fr;gap:2px}}
+.embed{display:flex;justify-content:center;overflow:hidden}.embed-label{font-family:var(--sans);font-size:.82rem;letter-spacing:.14em;color:var(--gold);margin:18px 0 8px}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="container nav">
-    <a href="index.html" class="brand">安誠生命禮儀</a>
-    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
-    <ul class="menu" id="menu">
-      <li><a href="about.html">關於安誠</a></li>
-      <li class="has-sub">
-        <button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
-        <ul class="sub">
-          <li><a href="chinese.html">中式服務流程</a></li>
-          <li><a href="western.html">西式追思流程</a></li>
-          <li><a href="burial.html">火葬／土葬／環保葬</a></li>
-          <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
-        </ul>
-      </li>
-      <li><a href="incense.html">金誠金香舖</a></li>
-      <li><a href="contact.html">聯絡我們</a></li>
-      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-        LINE 線上諮詢</a></li>
-    </ul>
-  </div>
-</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ln" viewBox="0 0 32 28"><ellipse cx="16" cy="12.5" rx="14.5" ry="11" fill="#fff"/><path d="M9.5 20.5 L8 27 L16.5 22.5 Z" fill="#fff"/><text x="16" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.6" font-weight="900" letter-spacing="-.2" fill="#1f4d39">LINE</text></symbol></svg>
+
+<div id="global-header"></div>
 
 <main id="top">
   <section class="page-hero">
@@ -194,7 +180,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
           追蹤金誠金香舖 Facebook
         </a>
-        <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE 洽詢配紙與禮俗</a>
+        <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>LINE 洽詢配紙與禮俗</a>
       </div>
     </div>
   </section>
@@ -235,9 +221,17 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
         <small>金誠金香舖｜安誠生命禮儀台北服務處</small>
         <div class="addr">台北市大同區延平北路四段69號</div>
         <p>安誠生命禮儀有限公司登記地址：新北市板橋區海山路31號｜服務範圍：台北市、新北市、基隆市、新竹市、新竹縣</p>
+        <div class="biz" aria-label="營業資訊與報帳說明">
+          <h4>營業資訊與報帳說明</h4>
+          <dl>
+            <div><dt>店名</dt><dd>金誠金香舖</dd></div>
+            <div><dt>營業地址</dt><dd>台北市大同區延平北路四段69號</dd></div>
+            <div><dt>統一編號</dt><dd>00727267（合法免用統一發票商號，可開立蓋有店章之正式收據供報帳）</dd></div>
+          </dl>
+        </div>
         <div class="store-actions">
-          <a class="btn btn-gold" href="tel:0901227892">☎ 洽詢專線：0901-227-892 林先生</a>
-          <a class="btn btn-line" href="tel:0905121292">☎ 洽詢專線：0905-121-292 林小姐</a>
+          <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 洽詢</a>
+          <a class="btn btn-gold" href="contact.html">前往聯絡我們 →</a>
           <a class="btn btn-outline" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
             追蹤金誠金香舖 Facebook
@@ -255,19 +249,18 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 
       <div class="social-grid">
         <!-- 左側：Facebook 即時動態牆 iframe 區塊 -->
-        <aside class="fb-wall-box reveal" aria-label="金誠金香舖 Facebook 即時動態牆">
+        <aside class="fb-wall-box reveal" aria-label="金誠金香舖社群動態牆">
           <div class="fb-wall-header">
-            <strong>金誠金香舖 FB 動態牆</strong>
-            <span>預留嵌入區</span>
+            <strong>金誠金香舖 社群動態牆</strong>
+            <span>FB / IG / Threads</span>
           </div>
-          <!-- 【請在此貼上 Facebook 官方 Page Plugin iframe 代碼】
-               範例（請將下方 src 替換為金誠金香舖粉絲專頁的官方 Page Plugin iframe 代碼）：
-               <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1E9mCSSkVZ%2F&tabs=timeline&width=380&height=460&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" width="100%" height="460" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-          -->
-          <div class="fb-embed-placeholder">
-            <b>請在此貼上 Facebook 官方 Page Plugin iframe 代碼</b>
-            <p>於此處貼上金誠金香舖粉絲專頁的 <code>&lt;iframe&gt;</code> 嵌入語法，即可顯示最新節慶與配紙公告。</p>
-            <code>&lt;!-- 請在此貼上 Facebook 官方 Page Plugin iframe 代碼 --&gt;</code>
+          <p class="embed-label" style="margin-top:0">FACEBOOK</p>
+          <div class="embed"><iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665361527&tabs=timeline&width=500&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" width="500" height="600" style="border:none;overflow:hidden;max-width:100%" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="金誠金香舖 Facebook 動態"></iframe></div>
+          <p class="embed-label">INSTAGRAM</p>
+          <div class="embed">
+<!-- SnapWidget -->
+<script src="https://snapwidget.com/js/snapwidget.js"></script>
+<iframe src="https://snapwidget.com/embed/6ed0a125-79fd-4a60-95df-100ffb240512" class="snapwidget-widget" allowtransparency="true" allow="autoplay; fullscreen" frameborder="0" scrolling="no" style="border:none; overflow:hidden;  width:100%; aspect-ratio:930/519" title="Posts from Instagram"></iframe>
           </div>
         </aside>
 
@@ -288,7 +281,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
             <div class="note-body">
               <span class="cat">節慶與日常敬拜</span>
               <h3>初一十五、清明中元金紙與環保香品挑選</h3>
-              <p>整理日常敬神祭祖與重要節慶常見品項與環保香品選擇方向，歡迎親臨台北市大同區延平北路四段69號或線上洽詢。</p>
+              <p>整理日常敬神祭祖與重要節慶常見品項與環保香品選擇方向，歡迎親臨台北市大同區延平北路四段69號，或透過官方 LINE 洽詢。</p>
               <a href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往金誠金香舖 Facebook →</a>
             </div>
           </article>
@@ -298,39 +291,13 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   </section>
 </main>
 
-<footer>
-  <div class="container">
-    <div class="fb">安誠生命禮儀</div>
-    <nav aria-label="頁尾導覽">
-      <a href="chinese.html">中式服務流程</a>
-      <a href="western.html">西式追思流程</a>
-      <a href="burial.html">火葬／土葬／環保葬</a>
-      <a href="memorial.html">百日・對年・三年與合爐</a>
-      <a href="incense.html">金誠金香舖</a>
-    </nav>
-    <div class="legal">
-      <div><span>安誠生命禮儀有限公司</span><i>｜</i><span>統一編號：62075429</span><i>｜</i><span>殯葬服務業許可字號：新北府民殯字第1155116134號</span></div>
-      <div><span>營業地址：台北市大同區延平北路四段69號</span><i>｜</i><span>24H 服務專線：0901-227-892 林先生 / 0905-121-292 林小姐</span></div>
-    </div>
-    <p>© 安誠生命禮儀有限公司 All Rights Reserved.</p>
-  </div>
-</footer>
+<div id="global-footer"></div>
+<div id="global-mobile-bar"></div>
 
-<nav class="float-bar" aria-label="快速聯絡">
-  <a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a>
-  <a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a>
-  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a>
-</nav>
+<script src="common.js"></script>
 
 <script>
 (function(){
-  const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
-  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
-  burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
-  subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
-  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
-  document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
-  window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
   const items=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
 })();
