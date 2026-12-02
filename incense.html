@@ -102,8 +102,13 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .soc-foot:hover{color:var(--gold)}
 
 /* 左：Facebook */
-.fb-embed{width:100%;height:500px;display:flex;justify-content:center;overflow:hidden;border-radius:10px;background:#fff}
-.fb-embed iframe{width:100%;height:500px;border:0;display:block}
+.fb-embed{width:100%;height:130px;display:flex;justify-content:center;overflow:hidden;border-radius:10px;background:#fff}
+.fb-embed iframe{width:100%;height:130px;border:0;display:block}
+.fb-info{flex:1 1 auto;margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;font-family:var(--sans);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.fb-info h4{color:var(--navy);font-size:1.05rem;letter-spacing:.1em;margin-bottom:10px}
+.fb-info dl div{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:.92rem}
+.fb-info dt{color:var(--muted)}.fb-info dd{color:var(--navy);font-weight:600}
+.fb-info .btn{width:100%}
 
 /* 右：IG + 祭祀知識卡 */
 .soc-right{height:100%;display:flex;flex-direction:column;gap:24px}
@@ -263,10 +268,21 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
       <div class="social-grid">
         <!-- 左：Facebook 動態牆 -->
         <aside class="soc-card fb-card reveal" aria-label="金誠金香舖 Facebook 動態牆">
-          <div>
+          <div style="display:flex;flex-direction:column;flex:1 1 auto">
             <div class="soc-head"><strong>金誠金香舖 Facebook 動態牆</strong><span>即時同步</span></div>
-            <div class="fb-embed" id="fbBox" data-href="https://www.facebook.com/profile.php?id=61593665361527" data-width="480" data-height="500">
-              <iframe id="fbFrame" title="金誠金香舖 Facebook 動態" width="480" height="500" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665361527&tabs=timeline&width=480&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"></iframe>
+            <div class="fb-embed" id="fbBox" data-href="https://www.facebook.com/profile.php?id=61593665361527" data-width="480" data-height="130">
+              <iframe id="fbFrame" title="金誠金香舖 Facebook 動態" width="480" height="130" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665361527&tabs=&width=480&height=130&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"></iframe>
+            </div>
+            <div class="fb-info">
+              <div>
+                <h4>門市小提醒</h4>
+                <dl>
+                  <div><dt>地址</dt><dd>台北市大同區延平北路四段69號</dd></div>
+                  <div><dt>門市服務</dt><dd>節慶金紙、環保香品、治喪做七・百日・對年・合爐代客配紙</dd></div>
+                  <div><dt>洽詢方式</dt><dd>歡迎親臨門市，或先透過官方 LINE 預約配紙與禮俗諮詢</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 預約配紙</a>
             </div>
           </div>
           <a class="soc-foot" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往金誠金香舖 Facebook →</a>
@@ -319,7 +335,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
       var w=Math.floor(box.clientWidth)||DW; w=Math.max(180,Math.min(500,w));
       if(Math.abs(w-last)<20)return; last=w;
       fr.width=w; fr.height=H;
-      fr.src='https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(box.dataset.href)+'&tabs=timeline&width='+w+'&height='+H+'&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true';
+      fr.src='https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(box.dataset.href)+'&tabs=&width='+w+'&height='+H+'&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true';
     }
     setFB();
     var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(setFB,300);});
