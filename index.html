@@ -67,6 +67,7 @@ section{padding:88px 0}
 .form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow);font-family:var(--sans)}
 .form-card h3{font-family:"Noto Serif TC",serif;color:var(--navy);letter-spacing:.08em;margin-bottom:4px}
 .form-card .hint{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.notice{font-size:.84rem;line-height:1.7;color:#8a3a28;background:#fbf3ef;border:1px solid #efd9d0;border-radius:10px;padding:9px 13px;margin-bottom:18px}.notice a{text-decoration:underline;font-weight:600}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .field{margin-bottom:14px}.field label{display:block;font-size:.88rem;color:var(--navy);margin-bottom:4px}.field em{color:#b0452f;font-style:normal;margin-left:2px}
 .field input,.field select,.field textarea{width:100%;font:inherit;font-size:.95rem;color:var(--text);padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--cream)}
@@ -130,11 +131,12 @@ section{padding:88px 0}
 <div class="book-actions"><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 諮詢</a><a class="btn btn-outline" href="contact.html">完整聯絡與交通資訊 →</a></div></div>
 
 <div class="form-card reveal"><h3>線上預約諮詢</h3><p class="hint">我們會依您留下的方式回覆，請放心填寫。</p>
+<p class="notice">※ 若有緊急接體與即時協助需求，請直接前往<a href="contact.html">聯絡我們</a>或加入<a href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">官方 LINE</a> 聯繫。</p>
 <form id="bookingForm" novalidate>
 <div class="hp" aria-hidden="true"><label for="website">請勿填寫此欄位</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
 <div class="two"><div class="field"><label for="name">您的稱呼<em>*</em></label><input type="text" id="name" name="name" placeholder="例如：林先生 / 王小姐" required></div>
 <div class="field"><label for="phone">聯絡電話<em>*</em></label><input type="tel" id="phone" name="phone" placeholder="方便回覆的手機號碼" required></div></div>
-<div class="two"><div class="field"><label for="topic">諮詢項目</label><select id="topic" name="topic"><option>緊急治喪協助</option><option>生前禮儀諮詢</option><option>百日・對年・三年・合爐</option><option>金誠金香舖代客配紙與祭祀</option><option>其他禮俗或服務諮詢</option></select></div>
+<div class="two"><div class="field"><label for="topic">諮詢項目</label><select id="topic" name="topic"><option>近期治喪流程與費用規劃</option><option>生前禮儀諮詢</option><option>百日・對年・三年・合爐</option><option>金誠金香舖代客配紙與祭祀</option><option>其他禮俗或服務諮詢</option></select></div>
 <div class="field"><label for="region">所在縣市</label><select id="region" name="region"><option>台北市</option><option>新北市</option><option>基隆市</option><option>新竹市</option><option>新竹縣</option></select></div></div>
 <div class="field"><label for="message">需求說明</label><textarea id="message" name="message" placeholder="可簡述信仰習俗、方便聯繫時段或想了解的內容"></textarea></div>
 <button type="submit" class="btn btn-gold">送出諮詢需求</button>
