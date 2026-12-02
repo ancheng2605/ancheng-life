@@ -177,6 +177,28 @@
     }).join('');
   }
 
+  /* 清除下拉選單外層容器、連結與切換按鈕在預設 / hover / active 狀態的底線與 ::after 偽元素 */
+  function cleanDropdownUnderlineRules() {
+    return [
+      [
+        '.has-sub,.has-sub:hover,.has-sub:focus-within,.has-sub.open,' +
+        '.sub-head,.sub-head:hover,.sub-head:focus-within,' +
+        '.sub-link,.sub-link:hover,.sub-link:focus,.sub-link:focus-visible,.sub-link.current,.sub-link.active,' +
+        '.sub-toggle,.sub-toggle:hover,.sub-toggle:focus,.sub-toggle:focus-visible,.sub-toggle.current,.sub-toggle.active,' +
+        '.nav-arrow,.nav-arrow:hover,.nav-arrow:focus,.nav-arrow.current,.nav-arrow.active',
+        'border-bottom:none !important;text-decoration:none !important;box-shadow:none !important'
+      ],
+      [
+        '.has-sub::after,.has-sub:hover::after,.has-sub:focus-within::after,.has-sub.open::after,' +
+        '.sub-head::after,.sub-head:hover::after,.sub-head:focus-within::after,' +
+        '.sub-link::after,.sub-link:hover::after,.sub-link:focus::after,.sub-link:focus-visible::after,.sub-link.current::after,.sub-link.active::after,' +
+        '.sub-toggle::after,.sub-toggle:hover::after,.sub-toggle:focus::after,.sub-toggle:focus-visible::after,.sub-toggle.current::after,.sub-toggle.active::after,' +
+        '.nav-arrow::after,.nav-arrow:hover::after,.nav-arrow:focus::after,.nav-arrow.current::after,.nav-arrow.active::after',
+        'content:none !important;display:none !important;border-bottom:none !important;background:none !important'
+      ]
+    ];
+  }
+
   /* 手機版（漢堡選單）規則：字級放大時，改在較寬的螢幕就切換成漢堡選單，避免導覽列擠爆 */
   function mobileHeaderRules() {
     return [
@@ -202,7 +224,7 @@
       ['.fs-label', 'display:inline-flex;flex:none;padding:0 12px 0 16px;font-size:.9rem'],
       ['.menu .fs-btn', 'flex:1;min-height:52px;font-size:1rem'],
       ['.menu a.nav-cta', 'width:100%;padding:12px 28px;justify-content:center;min-height:54px']
-    ];
+    ].concat(cleanDropdownUnderlineRules());
   }
 
   function buildCSS() {
@@ -266,7 +288,7 @@
       ['.burger.open span:nth-child(1)', 'top:23px;transform:rotate(45deg)'],
       ['.burger.open span:nth-child(2)', 'opacity:0'],
       ['.burger.open span:nth-child(3)', 'top:23px;transform:rotate(-45deg)']
-    ]);
+    ].concat(cleanDropdownUnderlineRules()));
 
     /* 中等寬度：收緊間距；字級切換的「字級」文字標籤先隱藏 */
     css += '@media (max-width:1240px){' + scope(H, [
