@@ -275,12 +275,6 @@ section.tight{padding:80px 0}
 .yes h5{color:var(--green-deep)}.no h5{color:#8a4330}
 .memo-foot{font-family:var(--sans);font-size:.86rem;color:var(--muted);text-align:center;margin-top:30px}
 .memo-tools{text-align:center;margin-top:26px}
-.cta{background:var(--navy);color:#fff;text-align:center;padding:84px 0;
-  background:linear-gradient(rgba(36,48,60,.94),rgba(26,35,45,.96)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2000&q=70") center/cover,var(--navy)}
-.cta h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:.12em;font-weight:600}
-.cta h2::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
-.cta p{font-family:var(--sans);color:#c9ccd0;max-width:560px;margin:18px auto 0}
-.cta .hero-actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:50px}
 .tab{font-family:var(--sans);font-size:1rem;letter-spacing:.08em;padding:13px 28px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--navy);cursor:pointer;transition:.3s}
 .tab:hover{background:rgba(181,152,101,.14)}
@@ -304,7 +298,7 @@ section.tight{padding:80px 0}
 @media (max-width:1024px){.mini-steps{grid-template-columns:1fr 1fr}.cards3{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
   .page-hero{padding:116px 0 64px}
-  .page-hero .hero-actions .btn,.cta .hero-actions .btn{width:100%;max-width:340px}
+  .page-hero .hero-actions .btn{width:100%;max-width:340px}
   section.tight{padding:60px 0}
   .flow{grid-template-columns:repeat(3,1fr);row-gap:26px;margin-top:40px}
   .flow::before{display:none}
@@ -321,11 +315,19 @@ section.tight{padding:80px 0}
   .tbl td:first-child{white-space:normal}
 }
 @media print{
-  header,footer,.float-bar,.page-hero,.flow-sec,.steps-sec,.cta,.memo-tools,.panel-sec{display:none!important}
+  header,footer,.float-bar,.page-hero,.flow-sec,.steps-sec,.memo-tools,.panel-sec{display:none!important}
   body{background:#fff;padding:0}
   .memo{padding:0}
   .memo-card{break-inside:avoid;border:1px solid #bbb}
 }
+
+/* ===== 無障礙與高對比優化 ===== */
+:root{--muted:#434b54;--text:#222831;--gold-text:#7a5f2c}
+.eyebrow,.step-card .time,.icard .tag,.tbl th{color:var(--gold-text)}
+.btn{min-height:48px}
+.tab{min-height:48px}
+.step-item .step-link{display:inline-flex;align-items:center;min-height:48px;color:#1f5b43}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold-text);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -360,7 +362,7 @@ section.tight{padding:80px 0}
     </div>
 
     <div class="panel active" id="panel-christian" role="tabpanel" aria-labelledby="tab-christian">
-      <div class="panel-intro"><b>基督教安息禮拜：</b>以「平安與盼望」為主軸，重視詩歌、讀經與信息。多數教會不燒香、不燒紙錢、不拜飯，也不做七，專業禮儀服務團隊會依教會規範配合佈置。</div>
+      <div class="panel-intro"><b>基督教安息禮拜：</b>以「平安與盼望」為主軸，重視詩歌、讀經與信息，專業禮儀服務團隊會依教會規範配合佈置。</div>
       <div class="steps"><article class="step-item reveal">
   <div class="step-num">1<small>STEP</small></div>
   <div class="step-card">
@@ -577,16 +579,6 @@ section.tight{padding:80px 0}
         <li><label><input type="checkbox"><span><b>分享人選</b>：預先邀請 2–3 位家屬或親友在追思時分享</span></label></li>
         <li><label><input type="checkbox"><span><b>死亡證明書、身分證等文件</b>：詳見<a class="step-link" style="margin:0" href="chinese.html#memo">家屬必看備忘錄</a>（死亡證明書建議申請 15 份）</span></label></li>
       </ul>
-    </div>
-  </div>
-</section>
-<section class="cta">
-  <div class="container reveal">
-    <h2>需要專人為您說明？</h2>
-    <p>無論是否已有規劃，歡迎隨時與我們聯繫。我們將由一對一專屬禮儀顧問，依您的信仰與習俗，耐心說明每一個步驟。</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="contact.html#booking">預約諮詢</a>
-      <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>加入官方 LINE</a>
     </div>
   </div>
 </section>
