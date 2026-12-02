@@ -116,7 +116,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .ig-fallback b{color:#fff;font-size:1rem;letter-spacing:.06em}
 .ig-fallback p{font-size:.9rem;max-width:320px;color:#e9e6de}
 .ig-frame.is-live .ig-fallback{opacity:0;pointer-events:none}
-.soc-right .news{flex:0 0 auto;display:grid;grid-template-columns:5fr 7fr;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.soc-right .news{flex:1 1 auto;display:grid;grid-template-columns:5fr 7fr;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
 .soc-right .news-img{min-height:170px;background:#3a4856 center/cover no-repeat}
 .soc-right .news-body{padding:22px 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .soc-right .news-body .cat{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;color:var(--navy);border:1px solid var(--gold);border-radius:999px;padding:2px 14px}
@@ -274,16 +274,13 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 
         <!-- 右：IG 精選 + 祭祀知識卡 -->
         <div class="soc-right">
-          <article class="soc-card ig-card reveal" aria-label="Instagram 精選動態">
-            <div style="display:flex;flex-direction:column;flex:1 1 auto">
-              <div class="soc-head"><strong>Instagram 精選動態</strong><span>IG</span></div>
-              <div class="ig-frame" id="igFrame" data-snap-id="6ed0a125-79fd-4a60-95df-100ffb240512">
-                <div class="ig-fallback">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-                  <b>金誠金香舖 Instagram 精選動態</b>
-                  <p>動態載入中；若長時間未顯示，可能是瀏覽器或網路暫時阻擋，請稍後重新整理。</p>
-                </div>
-              </div>
+          <article class="news reveal">
+            <div class="news-img" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80')" role="img" aria-label="初一十五與清明中元節慶祭祀指南"></div>
+            <div class="news-body">
+              <span class="cat">節慶與日常敬拜</span>
+              <h3>初一十五、清明中元金紙與環保香品挑選</h3>
+              <p>整理日常敬神祭祖與重要節慶常見品項與環保香品選擇方向，歡迎親臨門市，或透過官方 LINE 洽詢。</p>
+              <a href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">前往金誠金香舖 Facebook →</a>
             </div>
           </article>
 
