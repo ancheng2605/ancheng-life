@@ -76,6 +76,15 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .chips span{font-family:var(--sans);font-size:.82rem;color:var(--navy);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 13px}
 .shop-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
 
+.social-feeds{background:var(--cream)}.fb-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:44px}
+.social-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center}
+.social-box h3{font-size:1.2rem;color:var(--navy);letter-spacing:.08em;margin-bottom:16px;text-align:center}
+.fb-frame-wrap{width:100%;display:flex;justify-content:center;overflow-x:auto}
+.fb-frame-wrap iframe{max-width:100%!important;width:100%;border-radius:8px}
+.ig-box{margin-top:28px;width:100%}
+.ig-wrap{width:100%;margin-top:8px}
+.threads-bar{margin-top:22px;display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+
 .service-area{background:var(--navy);color:#fff}
 .service-area .section-title{color:#fff}
 .area-card{max-width:980px;margin:40px auto 0;text-align:center;border:1px solid rgba(181,152,101,.55);border-radius:var(--radius);padding:38px 32px;background:rgba(255,255,255,.04)}
@@ -98,7 +107,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
  .sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;max-height:0;overflow:hidden;padding:0;border:0;border-radius:0;box-shadow:none;background:rgba(0,0,0,.18);transition:max-height .35s}
  .has-sub.open .sub{max-height:300px;padding:6px 0}.sub a{padding:12px 0;font-size:.96rem;color:#d6d2c6}
  .menu>li:last-child{padding:12px 0 0}.menu a.nav-cta{padding:12px 28px;justify-content:center}
- .hero{min-height:82vh;padding:110px 0 80px}.hero-actions .btn{width:100%;max-width:340px}.scroll-hint{display:none}.promises,.service-grid{grid-template-columns:1fr}.service-card{min-height:310px}.shop-card{grid-template-columns:1fr}.shop-visual{min-height:230px}.shop-body{padding:30px 24px}.shop-actions .btn{width:100%}
+ .hero{min-height:82vh;padding:110px 0 80px}.hero-actions .btn{width:100%;max-width:340px}.scroll-hint{display:none}.promises,.service-grid,.fb-grid{grid-template-columns:1fr}.service-card{min-height:310px}.shop-card{grid-template-columns:1fr}.shop-visual{min-height:230px}.shop-body{padding:30px 24px}.shop-actions .btn{width:100%}.social-box{padding:20px 14px}
  .area-card{padding:30px 20px}.area-actions .btn{width:100%;max-width:360px}
  .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
@@ -136,6 +145,40 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 
 <section class="shop"><div class="container"><article class="shop-card reveal"><div class="shop-visual" role="img" aria-label="晨光溫暖意境"><div class="seal"><b>金誠金香舖</b><span>JINCHENG INCENSE SHOP</span></div></div>
 <div class="shop-body"><p class="eyebrow">SAME-ADDRESS STORE</p><h3>同址門市｜金誠金香舖</h3><p>位於台北市大同區延平北路四段69號，提供初一十五、清明、中元節慶金紙、環保香品，以及治喪做七、百日、對年、合爐代客配紙與免費禮俗諮詢。無論日常祭祀或治喪準備，都歡迎先來詢問。</p><div class="chips"><span>初一十五</span><span>清明</span><span>中元</span><span>環保香品</span><span>做七百日</span><span>對年合爐</span></div><div class="shop-actions"><a class="btn btn-gold" href="incense.html">進入金誠金香舖專頁 →</a><a class="btn btn-line" href="https://www.facebook.com/share/1E9mCSSkVZ/" target="_blank" rel="noopener noreferrer">Facebook 專頁</a></div></div></article></div></section>
+
+<section id="social-feeds" class="social-feeds"><div class="container">
+<p class="eyebrow">LATEST UPDATES</p>
+<h2 class="section-title reveal">最新動態與社群分享</h2>
+<p class="section-desc reveal">同步呈現安誠生命禮儀、金誠金香舖與 @ancheng2605 的最新消息與日常分享。</p>
+
+<div class="fb-grid">
+  <div class="social-box reveal">
+    <h3>安誠生命禮儀 Facebook</h3>
+    <div class="fb-frame-wrap">
+      <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593696770227&tabs=timeline&width=500&height=520&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" width="500" height="520" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="安誠生命禮儀 Facebook 動態"></iframe>
+    </div>
+  </div>
+
+  <div class="social-box reveal">
+    <h3>金誠金香舖 Facebook</h3>
+    <div class="fb-frame-wrap">
+      <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665361527&tabs=timeline&width=500&height=520&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" width="500" height="520" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" title="金誠金香舖 Facebook 動態"></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="social-box ig-box reveal">
+  <h3>Instagram @ancheng2605</h3>
+  <div class="ig-wrap">
+    <!-- SnapWidget -->
+    <div class="snapwidget-embed" data-widget-id="6ed0a125-79fd-4a60-95df-100ffb240512" style="aspect-ratio:930/519; padding-bottom:22px"></div>
+    <script src="https://snapwidget.com/js/snapwidget-embed.js"></script>
+  </div>
+  <div class="threads-bar">
+    <a class="btn btn-outline" href="https://www.threads.net/@ancheng2605" target="_blank" rel="noopener noreferrer">前往 Threads @ancheng2605 追蹤最新貼文 →</a>
+  </div>
+</div>
+</div></section>
 
 <section class="service-area" id="contact"><div class="container">
 <p class="eyebrow">SERVICE AREA</p>
