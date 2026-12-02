@@ -275,12 +275,6 @@ section.tight{padding:80px 0}
 .yes h5{color:var(--green-deep)}.no h5{color:#8a4330}
 .memo-foot{font-family:var(--sans);font-size:.86rem;color:var(--muted);text-align:center;margin-top:30px}
 .memo-tools{text-align:center;margin-top:26px}
-.cta{background:var(--navy);color:#fff;text-align:center;padding:84px 0;
-  background:linear-gradient(rgba(36,48,60,.94),rgba(26,35,45,.96)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2000&q=70") center/cover,var(--navy)}
-.cta h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:.12em;font-weight:600}
-.cta h2::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
-.cta p{font-family:var(--sans);color:#c9ccd0;max-width:560px;margin:18px auto 0}
-.cta .hero-actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:50px}
 .tab{font-family:var(--sans);font-size:1rem;letter-spacing:.08em;padding:13px 28px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--navy);cursor:pointer;transition:.3s}
 .tab:hover{background:rgba(181,152,101,.14)}
@@ -304,7 +298,7 @@ section.tight{padding:80px 0}
 @media (max-width:1024px){.mini-steps{grid-template-columns:1fr 1fr}.cards3{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
   .page-hero{padding:116px 0 64px}
-  .page-hero .hero-actions .btn,.cta .hero-actions .btn{width:100%;max-width:340px}
+  .page-hero .hero-actions .btn{width:100%;max-width:340px}
   section.tight{padding:60px 0}
   .flow{grid-template-columns:repeat(3,1fr);row-gap:26px;margin-top:40px}
   .flow::before{display:none}
@@ -321,11 +315,19 @@ section.tight{padding:80px 0}
   .tbl td:first-child{white-space:normal}
 }
 @media print{
-  header,footer,.float-bar,.page-hero,.flow-sec,.steps-sec,.cta,.memo-tools,.panel-sec{display:none!important}
+  header,footer,.float-bar,.page-hero,.flow-sec,.steps-sec,.memo-tools,.panel-sec{display:none!important}
   body{background:#fff;padding:0}
   .memo{padding:0}
   .memo-card{break-inside:avoid;border:1px solid #bbb}
 }
+
+/* ===== 無障礙與高對比優化 ===== */
+:root{--muted:#434b54;--text:#222831;--gold-text:#7a5f2c}
+.eyebrow,.step-card .time,.icard .tag,.tbl th{color:var(--gold-text)}
+.btn{min-height:48px}
+.tab{min-height:48px}
+.step-item .step-link{display:inline-flex;align-items:center;min-height:48px;color:#1f5b43}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold-text);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -366,7 +368,7 @@ section.tight{padding:80px 0}
     <span class="time">24H 隨時出勤</span>
     <p class="d">親人臨終或離世，無論在醫院、安養機構或家中，來電後專屬禮儀顧問立即與您聯繫，並派員到場，先協助家屬穩定情緒、再逐步處理接運。</p>
     <h4>我們協助</h4>
-    <ul class="ticks"><li>電話中先說明當下該做與不該做的事，不讓家屬慌亂</li><li>派車前往醫院、安養機構或住家，莊重接運大體</li><li>協助向院方取得「死亡證明書」，並說明份數與用途</li><li>在家離世且死因不明時，說明報警與檢察官相驗流程</li><li>依宗教習慣安排助念或禱告，陪伴家屬度過第一時間</li></ul>
+    <ul class="ticks"><li>先說明當下該做與不該做的事</li><li>派車前往醫院、安養機構或住家，莊重接運大體</li><li>協助向院方取得「死亡證明書」，並說明份數與用途</li><li>在家離世且死因不明時，說明報警與檢察官相驗流程</li><li>依宗教習慣安排助念或禱告，陪伴家屬度過第一時間</li></ul>
     <div class="note"><b>家屬須知：</b>在家中自然病逝且有固定就醫紀錄者，通常可由醫師開立死亡證明；死因不明或屬意外者須報警相驗，請勿移動現場。</div>
     
   </div>
@@ -400,9 +402,9 @@ section.tight{padding:80px 0}
   <div class="step-card">
     <h3>治喪協調</h3>
     <span class="time">與家屬討論後確定</span>
-    <p class="d">這是整個流程中最需要溝通的一步。我們會協助家族確認主事者、儀式規模與預算，並逐項寫入契約，讓每一筆費用都清楚透明。</p>
+    <p class="d">這是整個流程中最需要溝通的一步，我們協助家族確認主事者、儀式規模與預算。</p>
     <h4>我們協助</h4>
-    <ul class="ticks"><li>召開家族治喪協調，確認主事者、宗教信仰與儀式規模</li><li>協助擇日擇時：入殮、告別奠禮與火化／安葬時段</li><li>契約逐項說明「項目、數量、單價、總價」，絕無隱藏費用</li><li>製作訃聞、通知親友，並協助規劃治喪期間的接待與人力</li><li>申請火化或埋葬許可，並提醒戶政除戶與後續文件</li></ul>
+    <ul class="ticks"><li>召開家族治喪協調，確認主事者、宗教信仰與儀式規模</li><li>協助擇日擇時：入殮、告別奠禮與火化／安葬時段</li><li>契約逐項載明「項目、數量、單價、總價」</li><li>製作訃聞、通知親友，並協助規劃治喪期間的接待與人力</li><li>申請火化或埋葬許可，並提醒戶政除戶與後續文件</li></ul>
     <div class="note"><b>家屬須知：</b>簽約前請確認每個項目都已載明於契約，如有不明白之處，請當場詢問，不必不好意思。</div>
     
   </div>
@@ -414,7 +416,7 @@ section.tight{padding:80px 0}
     <span class="time">往生後 49 日內</span>
     <p class="d">依佛教與道教傳統，從往生當日起每七天為一期，共七期（七七四十九日），透過誦經、拜懺為逝者超度祈福。現代多依家庭習慣簡化辦理。</p>
     <h4>我們協助</h4>
-    <ul class="ticks"><li>邀請法師或道長，依宗教儀軌誦經、拜懺</li><li>依需求安排「逐七」、「首七＋滿七」或「合併做七」等不同方式</li><li>協助準備供品、牌位與法會用品</li><li>說明家屬參與方式與每一場的重點，不讓您手足無措</li></ul>
+    <ul class="ticks"><li>邀請法師或道長，依宗教儀軌誦經、拜懺</li><li>依需求安排「逐七」、「首七＋滿七」或「合併做七」等不同方式</li><li>協助準備供品、牌位與法會用品</li><li>說明家屬參與方式與每一場的重點</li></ul>
     <div class="note"><b>家屬須知：</b>是否做七、做幾次，沒有標準答案，應以宗教信仰與家庭意願為主。若選擇不做七，也可以其他形式追思。</div>
     
   </div>
@@ -424,7 +426,7 @@ section.tight{padding:80px 0}
   <div class="step-card">
     <h3>告別奠禮（家奠・公祭）</h3>
     <span class="time">告別式當日</span>
-    <p class="d">告別奠禮是家屬、親友向逝者做最後致意的儀式。我們規劃莊重而不冗長的流程，並由司儀與禮生全程引導，讓家屬專注於道別。</p>
+    <p class="d">告別奠禮是家屬、親友向逝者做最後致意的儀式，流程莊重而不冗長。</p>
     <h4>我們協助</h4>
     <ul class="ticks"><li>儀程規劃：奏樂、家奠、公祭、親友致意與瞻仰遺容</li><li>司儀、禮生與場務人員全程協助，家屬只要跟著引導即可</li><li>封棺（蓋棺）儀式說明與時辰安排</li><li>奠儀收受、答禮與謝卡等事務協助</li><li>可依需求加入生平簡介、影像回顧與家屬致詞</li></ul>
     <div class="note"><b>常見流程：</b>奏樂 → 家屬就位 → 家奠 → 公祭 → 瞻仰遺容 → 封棺 → 發引（出殯）。實際順序依地方習俗與場地規定調整。</div>
@@ -460,7 +462,7 @@ section.tight{padding:80px 0}
   <div class="step-card">
     <h3>後續關懷</h3>
     <span class="time">百日・對年・三年</span>
-    <p class="d">喪禮結束，並不代表我們的服務結束。後續還有許多禮俗與文件需要家屬處理，我們會主動提醒，並陪伴家屬一步步完成。</p>
+    <p class="d">喪禮結束後，仍有許多禮俗與文件需要處理，我們會主動提醒並陪伴完成。</p>
     <h4>我們協助</h4>
     <ul class="ticks"><li>百日、對年、三年等重要日期的提醒與儀式協助</li><li>合爐（將逝者牌位併入祖先牌位）的時機與流程說明</li><li>除戶、喪葬津貼、保險與遺產等後續文件事項提醒</li><li>定期關心家屬狀況，必要時提供諮詢與陪伴</li></ul>
     
@@ -507,18 +509,7 @@ section.tight{padding:80px 0}
         <div class="note"><b>溫馨說明：</b>水果禁忌因宗教、地區與家族習慣不同，說法不一，並非絕對。若家中長輩有特別交代，請以長輩與專屬禮儀顧問的說明為準。</div>
       </div>
     </div>
-    <p class="memo-foot">以上為一般常見做法，實際依宗教、地區與家庭習俗為準，專屬禮儀顧問會逐項為您說明。</p>
     <div class="memo-tools"><button class="btn btn-outline" id="printMemo" type="button">列印這份備忘錄</button></div>
-  </div>
-</section>
-<section class="cta">
-  <div class="container reveal">
-    <h2>需要專人為您說明？</h2>
-    <p>無論是否已有規劃，歡迎隨時與我們聯繫。我們將由一對一專屬禮儀顧問，依您的信仰與習俗，耐心說明每一個步驟。</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="contact.html#booking">預約諮詢</a>
-      <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>加入官方 LINE</a>
-    </div>
   </div>
 </section>
 </main>
