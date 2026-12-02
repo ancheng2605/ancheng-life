@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>治喪安心手札｜安誠生命禮儀</title>
-<meta name="description" content="安誠治喪安心手札：四階段互動待辦檢核表（可記憶進度）、頭七・滿七・百日・對年日期推算器，以及內政部殯葬定型化契約查驗入口。">
+<meta name="description" content="安誠治喪安心手札：四階段互動待辦檢核表（可記憶進度）、頭七・滿七・百日・對年日期推算器、政府喪葬補助與保險理賠對照表、常見禁忌與穿著禮儀 Q&A，以及內政部殯葬定型化契約查驗入口。">
 <style>
 :root{--navy:#1B365D;--navy-deep:#14284a;--cream:#F9F8F5;--gold:#B89558;--gold-soft:#dccaa4;--green:#2D6A4F;--green-deep:#25583f;--text:#2a3441;--muted:#6b7580;--line:#e6e1d6;--radius:14px;--shadow:0 12px 36px rgba(27,54,93,.10);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -86,11 +86,38 @@ section{padding:80px 0}
 .pledge{margin:20px auto 0;max-width:620px;background:var(--cream);border:1px solid var(--gold-soft);border-radius:10px;padding:14px 18px;color:var(--navy);letter-spacing:.06em;font-weight:600;font-family:var(--sans);font-size:.95rem}
 .contract-in .btn{margin-top:24px}
 .bottom-print{text-align:center;margin-top:44px}
+.action-pair{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:stretch}
+.action-pair .btn{min-height:48px;font-weight:700}
+.btn-share{background:#058a3c;color:#fff;border-color:#046b2e;box-shadow:0 4px 14px rgba(5,138,60,.28)}.btn-share:hover{background:#046b2e;transform:translateY(-2px)}
+.btn-share svg{width:26px;height:23px}
 
-.cta{background:var(--navy);color:#fff;text-align:center}
-.cta .section-title{color:#fff}
-.cta p{font-family:var(--sans);color:#d7dce0;max-width:620px;margin:18px auto 0}
-.cta-actions{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+/* 補助對照表（高對比） */
+.gov-wrap{max-width:1040px;margin:44px auto 0;border:2px solid #2b2f33;border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.gov-table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:1.1rem;line-height:1.9;color:#222}
+.gov-table th{background:#2b2f33;color:#fff;font-size:1.08rem;font-weight:700;letter-spacing:.1em;text-align:left;padding:16px 20px}
+.gov-table td{padding:22px 20px;border-top:2px solid #cfd2d6;vertical-align:top;color:#222}
+.gov-table tbody tr:nth-child(even) td{background:#f4f5f6}
+.gov-table td:first-child{width:22%;font-size:1.2rem;font-weight:700}
+.gov-table td:first-child small{display:block;font-size:.95rem;font-weight:600;color:#444;margin-top:4px}
+.gov-table td:nth-child(2){width:38%}
+.gov-table b{color:#111}
+.gov-table ul{padding-left:1.2em}.gov-table li{margin:4px 0}
+.gov-warn{margin-top:12px;background:#fff3cd;border:2px solid #2b2f33;border-radius:10px;padding:12px 16px;font-weight:700;color:#111}
+.gov-tip{max-width:1040px;margin:22px auto 0;background:#fff;border:2px solid #2b2f33;border-left:8px solid var(--gold);border-radius:10px;padding:18px 22px;font-family:var(--sans);font-size:1.05rem;line-height:1.9;color:#222}
+
+/* 禁忌與穿著 Q&A */
+.qa-list{max-width:860px;margin:44px auto 0;display:grid;gap:16px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 24px rgba(27,54,93,.06);overflow:hidden}
+.alt .qa{background:var(--cream)}
+.qa summary{list-style:none;cursor:pointer;padding:20px 56px 20px 24px;position:relative;font-family:var(--sans);font-size:1.08rem;font-weight:700;color:var(--navy);line-height:1.7}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"＋";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--gold);font-weight:400}
+.qa[open] summary:after{content:"－"}
+.qa summary b{color:var(--gold);margin-right:8px}
+.qa-body{padding:2px 24px 22px;font-family:var(--sans);font-size:1rem;line-height:1.95;color:var(--text)}
+.qa-body ul{padding-left:1.2em;margin-top:8px}.qa-body li{margin:5px 0}
+.qa-body b{color:var(--navy)}
+
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -99,16 +126,22 @@ section{padding:80px 0}
  .print-top{position:static;margin-top:22px}
  .stage{padding:24px 18px}.stage .sub-d{margin-left:0}
  .calc-card{padding:24px 18px}.contract-in{padding:28px 18px}
- .cta-actions .btn{width:100%;max-width:340px}.calc-row .btn{width:100%}
+ .calc-row .btn{width:100%}
  .tbl td:first-child,.tbl td:nth-child(2){white-space:normal}
+ .gov-table,.gov-table tbody,.gov-table tr,.gov-table td{display:block;width:100%!important}
+ .gov-table thead{display:none}
+ .gov-table tr{border-top:2px solid #2b2f33}.gov-table tr:first-child{border-top:0}
+ .gov-table td{border-top:0;padding:12px 18px}
+ .gov-table td:before{content:attr(data-label);display:inline-block;background:#2b2f33;color:#fff;font-size:.9rem;font-weight:700;letter-spacing:.08em;padding:2px 12px;border-radius:6px;margin-bottom:6px}
+ .action-pair .btn{width:100%;max-width:360px}
 }
 @media print{
- #global-header,#global-footer,#global-mobile-bar,#ac-top,.print-top,.bottom-print,.jump,.cta,.tools-row,.calc-row .btn,.contract-in .btn{display:none!important}
+ #global-header,#global-footer,#global-mobile-bar,#ac-top,.print-top,.bottom-print,.jump,.action-pair,.tools-row,.calc-row .btn,.contract-in .btn{display:none!important}
  body{background:#fff;padding:0!important}.reveal{opacity:1!important;transform:none!important}
  section{padding:14px 0!important}.alt{background:#fff}
  .page-hero{padding:10px 0!important;background:#fff!important;color:#000!important}
  .page-hero h1,.page-hero .lead,.page-hero .eyebrow,.crumb,.crumb a{color:#000!important}
- .stage,.calc-card,.contract,.progress{box-shadow:none;break-inside:avoid}
+ .stage,.calc-card,.contract,.progress,.qa,.gov-wrap{box-shadow:none;break-inside:avoid}
  .tbl{min-width:0}
 }
 </style>
@@ -126,14 +159,14 @@ section{padding:80px 0}
 <nav class="crumb" aria-label="麵包屑導覽"><a href="index.html">安誠生命禮儀</a><span>&gt;</span><a href="services.html">禮儀服務</a><span>&gt;</span>治喪安心手札</nav>
 <div class="eyebrow">PEACE OF MIND HANDBOOK</div>
 <h1>治喪安心手札</h1>
-<p class="lead">待辦清單、重要日期、契約查驗，三個小工具陪您一步一步安心完成。</p>
+<p class="lead">待辦清單、重要日期、補助對照、禮俗問答與契約查驗，陪您一步一步安心完成。</p>
 </div></section>
 
 <section id="checklist"><div class="container">
 <div class="eyebrow">INTERACTIVE CHECKLIST</div>
 <h2 class="section-title reveal">四階段待辦檢核表</h2>
 <p class="section-desc reveal">點選項目即可打勾，進度會自動記在這台裝置的瀏覽器中，下次回來可接續查看。</p>
-<div class="jump"><a href="#checklist">待辦檢核表</a><a href="#dates">日期推算器</a><a href="#contract">契約查驗</a></div>
+<div class="jump"><a href="#checklist">待辦檢核表</a><a href="#dates">日期推算器</a><a href="#subsidy">補助與理賠對照</a><a href="#etiquette">禁忌與穿著 Q&amp;A</a><a href="#contract">契約查驗</a></div>
 
 <div class="progress reveal"><div class="progress-top"><span>整體完成進度</span><span><b id="pDone">0</b> / <span id="pTotal">0</span> 項（<span id="pPct">0</span>%）</span></div><div class="bar"><i id="pBar"></i></div></div>
 <div class="tools-row"><button type="button" class="btn btn-out" id="resetBtn">一鍵清除重設</button></div>
@@ -208,6 +241,66 @@ section{padding:80px 0}
 </div>
 </div></section>
 
+<section id="subsidy"><div class="container">
+<div class="eyebrow">SUBSIDY &amp; INSURANCE</div>
+<h2 class="section-title reveal">政府喪葬補助與保險理賠對照表</h2>
+<p class="section-desc reveal">先找到逝者與您自己的投保身分，就能知道可以申請哪些給付、要留意什麼。</p>
+<div class="gov-wrap reveal"><table class="gov-table">
+<thead><tr><th>身分別</th><th>可請領的給付項目</th><th>重點提醒</th></tr></thead>
+<tbody>
+<tr><td data-label="身分別">勞保<small>逝者本人有勞保</small></td>
+<td data-label="可請領的給付項目"><ul><li><b>喪葬津貼</b>（5 個月平均月投保薪資）</li><li><b>遺屬津貼</b>或<b>遺屬年金</b></li></ul></td>
+<td data-label="重點提醒">喪葬津貼由<b>支出殯葬費之人</b>申請；遺屬津貼或遺屬年金由<b>符合資格的遺屬</b>申請。</td></tr>
+<tr><td data-label="身分別">家屬自身有勞保<small>重要權益提醒</small></td>
+<td data-label="可請領的給付項目">若逝者為父母、配偶或子女，家屬本人可用自己的勞保請領<b>家屬死亡喪葬津貼</b>：<ul><li>父母或配偶：<b>3 個月</b></li><li>子女：視年齡 <b>1.5～2.5 個月</b></li></ul></td>
+<td data-label="重點提醒">每位家屬以自己的勞保身分申請。<div class="gov-warn">※ 重要提醒：同一事故若逝者與家屬皆有勞保，只能「擇一請領」，不可重複領。建議先比較雙方投保薪資，選擇金額較高者申請。</div></td></tr>
+<tr><td data-label="身分別">國民年金（國保）</td>
+<td data-label="可請領的給付項目"><ul><li><b>喪葬給付</b>（5 個月月投保金額）</li><li>符合條件之遺屬可請領<b>遺屬年金</b></li></ul></td>
+<td data-label="重點提醒">須<b>於國保加保期間死亡</b>；喪葬給付由支出殯葬費之人申請。</td></tr>
+<tr><td data-label="身分別">農保／公保</td>
+<td data-label="可請領的給付項目"><ul><li><b>農保</b>：被保險人死亡，可請領喪葬津貼（15 個月）</li><li><b>公教人員保險</b>：依規定請領眷屬喪葬津貼或死亡給付</li></ul></td>
+<td data-label="重點提醒">各類保險的請領資格與金額不同，請依各主管機關最新規定辦理。</td></tr>
+</tbody></table></div>
+<div class="gov-tip reveal"><b>溫馨提醒：</b>以上給付多數為事故發生日起 5 年內可申請，安誠專屬禮儀顧問可協助提醒所需除戶謄本與單據清單（最終核定金額以勞保局／各主管機關審核為準）。</div>
+</div></section>
+
+<section id="etiquette" class="alt"><div class="container">
+<div class="eyebrow">ETIQUETTE Q&amp;A</div>
+<h2 class="section-title reveal">常見禁忌與穿著禮儀白話 Q&amp;A</h2>
+<p class="section-desc reveal">點選問題即可展開，用最白話的方式說明，長輩與年輕一輩都看得懂。</p>
+<div class="qa-list">
+
+<details class="qa reveal"><summary><b>Q1</b>白包（奠儀）行情怎麼包？封口與寫法有什麼講究？</summary>
+<div class="qa-body">
+<p><b>金額：</b>一般以<b>單數</b>為習慣，常見行情有 1,100、1,500、2,100、3,100 元以上，可依與逝者及家屬的關係親疏調整。</p>
+<ul>
+<li><b>封口：</b>白包袋<b>不封口</b>，將袋口往下折即可，代表不願再有第二次。</li>
+<li><b>寫法：</b>袋面左下角寫「<b>敬輓</b>」或「<b>敬悼</b>」，並署上自己的姓名。</li>
+</ul>
+</div></details>
+
+<details class="qa reveal"><summary><b>Q2</b>前往靈堂或告別式，穿著顏色與儀容要注意什麼？</summary>
+<div class="qa-body">
+<ul>
+<li><b>適合：</b>以黑、深藍、深灰、白色等素色、端莊的服裝為主。</li>
+<li><b>避免：</b>大紅、亮黃、鮮豔花色，以及露趾拖鞋、短褲等過於隨興的穿著。</li>
+<li><b>行為：</b>手機請調成靜音，避免大聲喧嘩，也請不要隨意拍攝靈堂內部。</li>
+</ul>
+</div></details>
+
+<details class="qa reveal"><summary><b>Q3</b>孕婦、嬰幼兒或身體較虛弱者可以參加喪禮嗎？如何安心化解？</summary>
+<div class="qa-body">
+<p>首先請<b>尊重家屬與長輩的意願</b>，身體狀況不適合時，也可以用心意代替出席。以下為民間常見的做法，供您參考：</p>
+<ul>
+<li><b>孕婦：</b>若需參與，傳統習俗會在肚子綁上「<b>紅布或紅線</b>」，區隔喜氣與喪氣，並避免直接觀看入殮、封釘或進塔過程。</li>
+<li><b>返家前：</b>可先到人多熱鬧處走動。</li>
+<li><b>淨身：</b>用艾草、芙蓉、抹草水擦拭淨身即可安心。</li>
+</ul>
+</div></details>
+
+</div>
+</div></section>
+
 <section id="contract"><div class="container">
 <div class="eyebrow">CONTRACT CHECK</div>
 <h2 class="section-title reveal">內政部殯葬定型化契約查驗</h2>
@@ -218,15 +311,12 @@ section{padding:80px 0}
 <div class="pledge">契約公開透明・尊重多元信仰・一對一專責陪伴</div>
 <a class="btn btn-navy" href="https://mort.moi.gov.tw/" target="_blank" rel="noopener noreferrer">前往內政部全國殯葬資訊入口網 ↗</a>
 </div></div>
-<div class="bottom-print"><button type="button" class="btn btn-navy" data-print>🖨 列印安心手札</button></div>
+<div class="bottom-print"><div class="action-pair">
+<button type="button" class="btn btn-navy" data-print>🖨 列印本頁</button>
+<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
+</div></div>
 </div></section>
 
-<section class="cta"><div class="container">
-<div class="eyebrow" style="color:var(--gold-soft)">NEED HELP?</div>
-<h2 class="section-title">需要有人陪您一起處理？</h2>
-<p>不論是臨時需要協助，或想提早了解生前禮儀諮詢，歡迎與我們聯繫，專屬禮儀顧問會耐心說明。</p>
-<div class="cta-actions"><a class="btn btn-gold" href="contact.html">前往聯絡我們</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 諮詢</a></div>
-</div></section>
 </main>
 
 <div id="global-footer"></div>
@@ -267,7 +357,9 @@ section{padding:80px 0}
   if(!armed){armed=true;rb.textContent='再按一次確認清除';setTimeout(function(){armed=false;rb.textContent='一鍵清除重設';},4000);return;}
   armed=false;rb.textContent='一鍵清除重設';state={};save(state);boxes.forEach(function(b){b.checked=false;});refresh();
  });
- window.addEventListener('beforeprint',function(){});
+ var qs=document.querySelectorAll('.qa'),was=[];
+ window.addEventListener('beforeprint',function(){was=[];qs.forEach(function(q){was.push(q.open);q.open=true;});});
+ window.addEventListener('afterprint',function(){qs.forEach(function(q,i){q.open=!!was[i];});});
  refresh();
 })();
 
