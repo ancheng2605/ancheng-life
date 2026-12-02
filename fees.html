@@ -61,7 +61,6 @@ tbody tr:nth-child(even){background:var(--cream)}
 td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 .card-note{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin-top:14px}
 .card-note b{color:var(--navy)}
-.table-actions{margin-top:24px}
 
 .city-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
 .city-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px}
@@ -78,7 +77,6 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 .must-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
 .must-item h3{font-size:1.05rem;color:var(--navy);letter-spacing:.06em;margin-bottom:6px}
 .must-item p{font-family:var(--sans);color:var(--muted);font-size:.92rem}
-.bottom-print{text-align:center;margin-top:40px}
 
 @media(max-width:960px){
  section{padding:60px 0}.page-hero{padding:104px 0 52px}
@@ -87,7 +85,7 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
  .hero-actions .btn,.action-pair .btn{width:100%;max-width:340px}
 }
 @media print{
- #global-header,#global-footer,#global-mobile-bar,.hero-actions,.action-pair,.bottom-print,.jump,.swipe-tip,.city-card .btn,#ac-top,.ac-top{display:none!important}
+ #global-header,#global-footer,#global-mobile-bar,.hero-actions,.action-pair,.jump,.swipe-tip,.city-card .btn,#ac-top,.ac-top{display:none!important}
  body{background:#fff}
  section{padding:18px 0!important}.page-hero{padding:10px 0!important;background:#fff!important;color:#000!important}
  .page-hero h1,.page-hero .lead,.crumb,.crumb a{color:#000!important}
@@ -122,7 +120,7 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 </div></section>
 
 <section class="block" id="general"><div class="container"><div class="card">
-<div class="card-head"><div><h2>北北基＋新竹縣市｜全區通用公立殯儀館規費項目與查驗重點總表</h2></div></div>
+<div class="card-head"><div><span class="block-tag">區塊 A</span><h2>北北基＋新竹縣市｜全區通用公立殯儀館規費項目與查驗重點總表</h2></div></div>
 <p class="facility">適用範圍：臺北市、新北市、基隆市、新竹市、新竹縣之公立殯儀館、火化場與納骨／環保葬設施</p>
 <p class="swipe-tip">← 表格可左右滑動查看完整內容 →</p>
 <div class="tbl-wrap"><table><thead><tr><th>規費項目</th><th>計費單位</th><th>實報實銷與單據說明</th><th>市民減免與跨縣市費率提醒</th><th>查驗重點</th></tr></thead><tbody>
@@ -133,15 +131,11 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 <tr><td>納骨塔／環保葬規費</td><td>納骨位依塔位型式與使用年限；樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>以設施管理單位開立的收據為準，並確認是否含管理費與使用年限</td><td>設籍市民常有免費或減免，名額與期程依官方公告；非設籍者可能不適用或需另行收費</td><td>確認申請資格、受理期間，以及是否須先完成火化與預約</td></tr>
 </tbody></table></div>
 <p class="card-note"><b>設籍優惠通則：</b>須符合官方設籍規定（逝者或家屬之一方，依各地規定），並以戶籍謄本或戶口名簿等文件認定；辦理前請先向官方確認認定標準與應備文件。本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
-<div class="action-pair table-actions">
-<button type="button" class="btn btn-navy" onclick="safePrintPage()">🖨 列印本頁</button>
-<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
-</div>
 </div></div></section>
 
 <section class="block" id="cities"><div class="container">
 <div class="eyebrow">LOCAL NOTES</div>
-<h2 class="section-title">區塊 B｜5 縣市專屬提醒與官方規費公告</h2>
+<h2 class="section-title">5 縣市專屬提醒與官方規費公告</h2>
 <p class="section-desc">各縣市設施與做法略有差異，以下整理各自的查驗提醒，並附上官方殯葬管理單位的規費查詢連結。</p>
 <div class="city-grid">
 
@@ -202,10 +196,6 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 <div class="must-item"><h3>代辦與規費分開列示</h3><p>專業禮儀服務團隊如協助代辦申請，政府規費與服務費用應分別載明，並以收據或繳費憑證為依據。</p></div>
 <div class="must-item"><h3>文件先備齊</h3><p>設籍優惠通常需戶籍相關證明，請事先確認應備文件，避免因缺件而改按一般費率計算。</p></div>
 <div class="must-item"><h3>公告可能調整</h3><p>規費與優惠辦法會隨法規修正更新。建議於預約或繳費前，再次到官方網站確認現行版本。</p></div>
-</div>
-<div class="bottom-print action-pair">
-<button type="button" class="btn btn-navy" onclick="safePrintPage()">🖨 列印本頁</button>
-<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
 </div>
 </div></section>
 </main>
