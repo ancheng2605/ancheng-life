@@ -7,8 +7,8 @@
 <meta name="description" content="安誠生命禮儀火葬、土葬與環保自然葬（樹葬、花葬、灑葬、海葬）辦理流程，協助比較各種方式、申請文件與儀式。">
 <style>
 :root{
-  --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;
-  --green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;
+  --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;--gold-text:#7a5f2f;
+  --green:#2D6A4F;--green-deep:#25583f;--text:#222b33;--muted:#3f4954;--line:#e6e1d6;
   --radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);
   --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
 }
@@ -17,22 +17,26 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .container{width:min(1160px,92%);margin:0 auto}
 section{padding:96px 0}
-.eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
+section.tight{padding:80px 0}
+.alt{background:#fff}
+.eyebrow{font-family:var(--sans);color:var(--gold-text);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px;font-weight:500}
 .section-title{text-align:center;font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
 .section-title::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
-.section-desc{text-align:center;color:var(--muted);max-width:640px;margin:18px auto 0;font-family:var(--sans);font-size:.98rem}
+.section-desc{text-align:center;color:var(--muted);max-width:640px;margin:18px auto 0;font-family:var(--sans);font-size:1rem}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
+/* Buttons（高度至少 48px） */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:13px 32px;border-radius:999px;font-family:var(--sans);font-size:1rem;font-weight:500;letter-spacing:.06em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
 .btn svg{width:20px;height:20px;flex:none}
-.btn-gold{background:var(--gold);color:#fff}
-.btn-gold:hover{background:#a3864f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(181,152,101,.4)}
+.btn-gold{background:#8f6f35;color:#fff}
+.btn-gold:hover{background:#7a5f2f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,95,47,.4)}
 .btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
 .btn-line:hover{background:var(--green-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 0 0 3px rgba(181,152,101,.2),0 8px 24px rgba(45,106,79,.45)}
 .btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
 .btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:40px}
 
 /* Header (shared nav) */
 header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rgba(36,48,60,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(181,152,101,.25)}
@@ -41,142 +45,137 @@ header{position:fixed;top:0;left:0;right:0;z-index:100;height:72px;background:rg
 .brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .menu{display:flex;align-items:center;gap:30px;list-style:none;font-family:var(--sans)}
 .menu>li{position:relative}
-.menu a,.menu .sub-toggle{color:#e8e4da;font-size:.96rem;letter-spacing:.1em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
+.menu a,.menu .sub-toggle{color:#f0ece2;font-size:.96rem;letter-spacing:.1em;position:relative;padding:4px 0;transition:.3s;background:none;border:0;cursor:pointer;font-family:inherit}
 .menu>li>a:not(.nav-cta)::after,.menu .sub-toggle::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--gold);transition:.3s}
 .menu>li>a:not(.nav-cta):hover,.menu .sub-toggle:hover,.menu>li:focus-within>.sub-toggle{color:var(--gold-soft)}
 .menu>li>a:not(.nav-cta):hover::after,.menu .sub-toggle:hover::after{width:100%}
 .sub-toggle .caret{display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px;transition:.3s}
 .sub{list-style:none;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:240px;background:var(--navy);border:1px solid rgba(181,152,101,.4);border-radius:12px;padding:10px 0;opacity:0;visibility:hidden;transition:.3s;box-shadow:0 16px 36px rgba(0,0,0,.28)}
 .sub::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
-.sub a{display:block;padding:11px 24px;font-size:.93rem;white-space:nowrap}
+.sub a{display:block;padding:13px 24px;font-size:.95rem;white-space:nowrap}
 .sub a:hover{background:rgba(181,152,101,.14);color:var(--gold-soft)}
 .has-sub:hover .sub,.has-sub.open .sub,.has-sub:focus-within .sub{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .has-sub:hover .caret,.has-sub.open .caret{transform:rotate(225deg) translateY(-2px)}
-.menu a.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 22px;border-radius:999px;font-size:.9rem;letter-spacing:.05em;line-height:1.4}
+.menu a.nav-cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;background:var(--green);color:#fff!important;border:1px solid var(--gold);padding:10px 22px;border-radius:999px;font-size:.92rem;letter-spacing:.05em;line-height:1.4}
 .menu a.nav-cta svg{width:18px;height:18px;flex:none}
 .menu a.nav-cta:hover{background:var(--green-deep);border-color:#c9ad7c;box-shadow:0 0 0 3px rgba(181,152,101,.2),0 6px 18px rgba(45,106,79,.5)}
-.burger{display:none;width:44px;height:44px;background:none;border:0;cursor:pointer;position:relative}
-.burger span{position:absolute;left:10px;right:10px;height:2px;background:#fff;transition:.3s}
-.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
-.burger.open span:nth-child(1){top:21px;transform:rotate(45deg)}
+.menu a.current,.sub a.current,.menu .sub-toggle.current{color:var(--gold-soft)}
+.menu .sub-toggle.current::after{width:100%}
+.burger{display:none;width:48px;height:48px;background:none;border:0;cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;transition:.3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:30px}
+.burger.open span:nth-child(1){top:23px;transform:rotate(45deg)}
 .burger.open span:nth-child(2){opacity:0}
-.burger.open span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.burger.open span:nth-child(3){top:23px;transform:rotate(-45deg)}
 
-/* Hero */
-.hero{min-height:100vh;padding:130px 0 90px;display:flex;align-items:center;position:relative;color:#fff;text-align:center;
-  background:linear-gradient(180deg,rgba(26,35,45,.55),rgba(36,48,60,.62)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
-.hero h1{font-size:clamp(2rem,5.4vw,3.6rem);letter-spacing:.14em;font-weight:600;line-height:1.5;text-shadow:0 2px 20px rgba(0,0,0,.25)}
-.hero .sub-line{margin-top:22px;font-family:var(--sans);font-size:clamp(1rem,2vw,1.2rem);letter-spacing:.14em;color:var(--gold-soft)}
-.hero .line-gold{width:60px;height:2px;background:var(--gold);margin:0 auto 28px}
-.hero-actions{margin-top:44px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
-.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:sans-serif;font-size:.72rem;letter-spacing:.3em;color:rgba(255,255,255,.6)}
-.scroll-hint::after{content:"";display:block;width:1px;height:34px;background:rgba(255,255,255,.5);margin:8px auto 0;animation:drop 2s infinite}
-@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
-/* About */
-.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
-.promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 32px;text-align:center;transition:.4s;position:relative;overflow:hidden}
-.promise::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);transform:scaleX(0);transition:.4s}
-.promise:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
-.promise:hover::before{transform:scaleX(1)}
-.promise .num{font-size:2.8rem;color:var(--gold-soft);font-weight:300;line-height:1;margin-bottom:14px}
-.promise h3{font-size:1.28rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
-.promise .tag{font-family:var(--sans);color:var(--gold);font-size:.92rem;letter-spacing:.08em;margin-bottom:16px}
-.promise p{font-family:var(--sans);color:var(--muted);font-size:.94rem}
-
-/* Services overview */
-.services{background:#fff}
-.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:60px}
-.service-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:400px;color:#fff;display:flex;align-items:flex-end;box-shadow:var(--shadow)}
-.service-card .bg{position:absolute;inset:0;transition:transform .8s ease;background-size:cover;background-position:center;background-color:#3a4856}
-.service-card:hover .bg{transform:scale(1.07)}
-.service-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,35,45,.05) 25%,rgba(26,35,45,.88) 100%)}
-.service-body{position:relative;z-index:2;padding:36px;width:100%}
-.service-body .idx{font-family:sans-serif;color:var(--gold-soft);letter-spacing:.3em;font-size:.8rem}
-.service-body h3{font-size:1.5rem;letter-spacing:.08em;margin:6px 0 10px;line-height:1.5}
-.service-body p{font-family:var(--sans);font-size:.96rem;color:#e9e6de;max-width:440px}
-.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--sans);font-size:.92rem;letter-spacing:.12em;color:var(--gold-soft);border-bottom:1px solid var(--gold);padding-bottom:2px;transition:.3s}
-.service-card:hover .more{color:#fff;gap:14px}
-.bg1{background-image:url("https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#5b6b7a,#24303C)}
-.bg2{background-image:url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#8a8068,#3a4856)}
-.bg3{background-image:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#4d6359,#24303C)}
-.bg4{background-image:url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80"),linear-gradient(135deg,#5f6f80,#24303C)}
-
-/* Shop banner */
-.shop{background:#efebe2}
-.shop-card{display:grid;grid-template-columns:5fr 6fr;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-.shop-visual{position:relative;min-height:380px;color:#fff;display:flex;align-items:flex-end;
-  background:linear-gradient(180deg,rgba(26,35,45,.1),rgba(26,35,45,.78)),url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat,linear-gradient(135deg,#8a7650,#24303C)}
-.shop-visual::before{content:"";position:absolute;inset:18px;border:1px solid rgba(217,201,166,.6);border-radius:8px;pointer-events:none}
-.shop-visual .seal{position:relative;padding:40px 38px}
-.shop-visual .seal b{display:block;font-size:2.2rem;letter-spacing:.3em;font-weight:600}
-.shop-visual .seal span{font-family:var(--sans);color:var(--gold-soft);letter-spacing:.2em;font-size:.9rem}
-.shop-body{padding:52px 48px;display:flex;flex-direction:column;justify-content:center}
-.shop-body .eyebrow{text-align:left;letter-spacing:.25em}
-.shop-body h3{font-size:clamp(1.4rem,2.6vw,1.85rem);color:var(--navy);letter-spacing:.06em;line-height:1.55;margin-bottom:20px}
-.shop-body h3::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin-top:16px}
-.shop-body p{font-family:var(--sans);color:var(--muted);font-size:.98rem;line-height:1.95}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
-.chips span{font-family:var(--sans);font-size:.84rem;letter-spacing:.06em;color:var(--navy);background:var(--cream);border:1px solid var(--gold-soft);border-radius:999px;padding:4px 14px}
-.shop-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-
-/* Booking + Contact */
-.booking{background:var(--cream)}
-.book-grid{display:grid;grid-template-columns:6fr 5fr;gap:36px;margin-top:60px;align-items:start}
-.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:44px 40px;box-shadow:var(--shadow)}
-.form-card h3{font-size:1.3rem;color:var(--navy);letter-spacing:.1em;margin-bottom:6px}
-.form-card .hint{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:26px}
-.field{margin-bottom:18px;font-family:var(--sans)}
-.field label{display:block;font-size:.88rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
-.field label em{color:#a8553d;font-style:normal;margin-left:3px}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.96rem;color:var(--text);background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:.3s}
-.field textarea{min-height:110px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(181,152,101,.2);background:#fff}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
-.form-card .btn{width:100%;margin-top:6px}
-.form-status{margin-top:16px;font-family:var(--sans);font-size:.93rem;display:none;padding:12px 16px;border-radius:10px;line-height:1.7}
-.form-status.ok{display:block;background:#e7f1ec;color:var(--green-deep);border:1px solid #b9d6c7}
-.form-status.err{display:block;background:#f7e9e4;color:#8a4330;border:1px solid #e5c3b8}
-.privacy{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
-
-.info-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:44px 38px;box-shadow:var(--shadow);border:1px solid rgba(181,152,101,.45)}
-.info-card h3{font-size:1.3rem;letter-spacing:.1em;color:var(--gold-soft);margin-bottom:24px}
-.info-row{font-family:var(--sans);margin-bottom:22px}
-.info-row small{display:block;color:var(--gold);letter-spacing:.22em;font-size:.76rem;margin-bottom:4px}
-.info-row strong{font-weight:500;font-size:1.02rem;color:#fff;letter-spacing:.04em}
-.tel{display:flex;justify-content:space-between;align-items:center;font-family:var(--sans);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:13px 18px;margin-bottom:10px;transition:.3s}
-.tel:hover{background:var(--gold);border-color:var(--gold)}
-.tel small{font-size:.86rem;letter-spacing:.14em;color:#cfd2d6}
-.tel:hover small{color:#fff}
-.tel b{font-size:1.25rem;letter-spacing:.05em;font-weight:600}
-.badge{font-family:var(--sans);display:inline-block;margin-top:8px;padding:4px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.08em}
-.map-frame{margin-top:36px;position:relative;min-height:380px;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#e6e1d6}
-.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map-link{text-align:center;margin-top:18px}
+/* Page hero */
+.page-hero{padding:150px 0 84px;color:#fff;text-align:center;position:relative;
+  background:linear-gradient(180deg,rgba(26,35,45,.78),rgba(36,48,60,.88)),var(--hero-img) center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
+.crumb{font-family:var(--sans);font-size:.88rem;letter-spacing:.12em;color:var(--gold-soft);margin-bottom:18px}
+.crumb a:hover{color:#fff}
+.page-hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.14em;font-weight:600;line-height:1.5}
+.page-hero .line-gold{width:60px;height:2px;background:var(--gold);margin:22px auto}
+.page-hero .lead{font-family:var(--sans);max-width:680px;margin:0 auto;color:#f1eee5;font-size:1.04rem;letter-spacing:.06em}
+.page-hero .hero-actions{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 
 /* Footer */
-footer{background:var(--navy-deep);color:#98a1ab;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.88rem;letter-spacing:.04em}
-footer .fb{color:#e8e4da;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
+footer{background:var(--navy-deep);color:#c3cad1;text-align:center;padding:34px 0;font-family:var(--sans);font-size:.9rem;letter-spacing:.04em}
+footer .fb{color:#f0ece2;font-family:"Noto Serif TC",serif;font-size:1.1rem;letter-spacing:.2em;margin-bottom:6px}
 footer nav{margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center}
+footer nav a{display:inline-flex;align-items:center;min-height:48px}
 footer nav a:hover{color:var(--gold-soft)}
-footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding-top:18px;margin-bottom:14px;color:#e8e4da;line-height:2}
+footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding-top:18px;margin-bottom:14px;color:#f0ece2;line-height:2}
 
 .float-bar{display:none}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
 .reveal.show{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-@media (max-width:1100px){.menu{gap:20px}.menu a,.menu .sub-toggle{font-size:.9rem;letter-spacing:.06em}}
-@media (max-width:1024px){
-  .promises{gap:18px}.promise{padding:36px 22px}
-  .book-grid{grid-template-columns:1fr}
-}
+/* Steps */
+.steps{margin-top:60px;position:relative}
+.step-item{display:grid;grid-template-columns:84px 1fr;gap:0 24px;position:relative;padding-bottom:36px}
+.step-item::before{content:"";position:absolute;left:41px;top:84px;bottom:0;width:1px;background:repeating-linear-gradient(180deg,var(--gold) 0 6px,transparent 6px 12px)}
+.step-item:last-child{padding-bottom:0}
+.step-item:last-child::before{display:none}
+.step-num{width:84px;height:84px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;border:5px solid var(--cream);box-shadow:0 0 0 1px var(--gold);font-size:1.9rem;line-height:1;position:relative;z-index:1}
+.alt .step-num{border-color:#fff}
+.step-num small{font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;margin-top:5px;color:var(--gold)}
+.step-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 36px;box-shadow:0 6px 24px rgba(36,48,60,.06);transition:.4s}
+.step-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step-card h3{font-size:1.4rem;color:var(--navy);letter-spacing:.08em;line-height:1.5}
+.step-card .time{display:inline-block;margin:6px 0 12px;font-family:var(--sans);font-size:.86rem;letter-spacing:.12em;color:var(--gold-text);border:1px solid var(--gold);border-radius:999px;padding:1px 14px}
+.step-card p.d{font-family:var(--sans);color:var(--muted);font-size:1rem}
+.step-card h4{font-family:var(--sans);font-size:.88rem;letter-spacing:.2em;color:var(--navy);margin:20px 0 8px}
+.ticks{list-style:none;font-family:var(--sans);font-size:.98rem;color:var(--text)}
+.ticks li{position:relative;padding-left:22px;margin-bottom:6px}
+.ticks li::before{content:"";position:absolute;left:3px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.note{font-family:var(--sans);font-size:.94rem;background:#f4efe3;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#2f3841;margin-top:16px;line-height:1.8}
+.note b{color:var(--navy)}
+.step-link{display:inline-flex;align-items:center;min-height:48px;margin-top:8px;font-family:var(--sans);font-size:.96rem;letter-spacing:.1em;color:var(--green-deep);border-bottom:1px solid var(--gold);font-weight:500}
+.step-link:hover{color:var(--gold-text)}
 
-/* Mobile */
+/* Tables / FAQ / cards */
+.tbl{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.96rem;margin:6px 0 4px}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top;color:var(--text)}
+.tbl th{color:var(--gold-text);letter-spacing:.14em;font-size:.84rem;font-weight:600}
+.tbl td:first-child{white-space:nowrap;color:var(--navy);font-weight:600}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 22px;margin-top:50px}
+.tbl-wrap .tbl{min-width:640px}
+.faq{max-width:860px;margin:50px auto 0}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;transition:.3s}
+.faq details[open]{border-color:var(--gold);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;list-style:none;min-height:48px;padding:16px 22px;font-family:var(--sans);font-size:1.02rem;color:var(--navy);letter-spacing:.04em;display:flex;justify-content:space-between;gap:16px;align-items:center;font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold-text);font-size:1.5rem;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 22px 20px;font-family:var(--sans);font-size:.98rem;color:var(--muted);line-height:1.9}
+.flow{display:grid;margin-top:56px;position:relative}
+.flow.four{grid-template-columns:repeat(4,1fr)}
+.flow::before{content:"";position:absolute;top:32px;left:12.5%;right:12.5%;height:1px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.flow a{text-align:center;padding:0 4px;position:relative;display:block}
+.flow .dot{width:64px;height:64px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:1rem;letter-spacing:.04em;border:4px solid var(--cream);box-shadow:0 0 0 1px var(--gold);transition:.4s;position:relative;z-index:1}
+.flow a:hover .dot{background:var(--gold);color:#fff;transform:scale(1.08)}
+.flow .t{display:block;font-family:var(--sans);font-size:.9rem;letter-spacing:.04em;color:var(--navy);line-height:1.55}
+.memo-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:36px 34px}
+.check{list-style:none;font-family:var(--sans);font-size:1rem}
+.check li{margin-bottom:10px}
+.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.7;min-height:48px;padding:6px 0}
+.check input{margin-top:.4em;width:20px;height:20px;accent-color:var(--green);flex:none}
+.check input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold)}
+.check b{color:var(--navy);font-weight:600}
+.panel-sec{background:var(--cream)}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:50px}
+.tab{min-height:48px;font-family:var(--sans);font-size:1rem;letter-spacing:.08em;padding:12px 28px;border-radius:999px;border:1px solid var(--gold-text);background:transparent;color:var(--navy);cursor:pointer;transition:.3s}
+.tab:hover{background:rgba(181,152,101,.14)}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{display:none;margin-top:44px}
+.panel.active{display:block}
+.panel-intro{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 32px;font-family:var(--sans);color:var(--muted);font-size:1rem;margin-bottom:50px}
+.panel-intro b{color:var(--navy)}
+.cards3{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:56px}
+.icard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:34px 30px;transition:.4s}
+.icard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.icard h3{font-size:1.2rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.icard .tag{font-family:var(--sans);font-size:.88rem;color:var(--gold-text);letter-spacing:.1em;margin-bottom:14px}
+.icard p{font-family:var(--sans);font-size:.98rem;color:var(--muted)}
+.calc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);max-width:800px;margin:50px auto 0}
+.calc-row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+.calc-row .field{flex:1;min-width:200px;margin:0}
+.field{font-family:var(--sans)}
+.field label{display:block;font-size:.94rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px;font-weight:500}
+.field input{width:100%;min-height:48px;font:inherit;font-size:1rem;color:var(--text);background:var(--cream);border:1px solid #9aa3ab;border-radius:10px;padding:12px 14px;transition:.3s}
+.field input:focus{outline:0;border-color:var(--gold-text);box-shadow:0 0 0 3px rgba(181,152,101,.3);background:#fff}
+.res{margin-top:26px;display:none}
+.res.show{display:block}
+.res .lun{font-family:var(--sans);font-size:.96rem;color:var(--muted);margin-bottom:8px}
+.res .lun b{color:var(--navy)}
+
+@media (max-width:1100px){.menu{gap:20px}.menu a,.menu .sub-toggle{font-size:.9rem;letter-spacing:.06em}}
+@media (max-width:1024px){.cards3{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
   body{padding-bottom:68px}
   section{padding:68px 0}
+  section.tight{padding:60px 0}
   .burger{display:block}
   .menu{position:fixed;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:6px 0 22px;max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:.4s ease;border-bottom:1px solid rgba(181,152,101,.3)}
   .menu.open{max-height:calc(100vh - 72px);overflow-y:auto;opacity:1;visibility:visible}
@@ -187,126 +186,17 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   .sub::before{display:none}
   .has-sub:hover .sub,.has-sub:focus-within .sub{transform:none}
   .has-sub.open .sub{max-height:300px;padding:6px 0;transform:none}
-  .sub a{padding:13px 0;font-size:.98rem;color:#d6d2c6}
+  .sub a{padding:14px 0;font-size:.98rem;color:#e6e2d6}
   .menu li:last-child{padding:12px 0 0;text-align:center}
   .menu a.nav-cta{padding:12px 28px;justify-content:center}
-  .hero{padding:110px 0 80px}
-  .hero-actions .btn{width:100%;max-width:340px}
-  .scroll-hint{display:none}
-  .promises,.service-grid{grid-template-columns:1fr}
-  .service-card{min-height:340px}
-  .service-body{padding:26px}
-  .shop-card{grid-template-columns:1fr}
-  .shop-visual{min-height:240px}
-  .shop-visual .seal{padding:30px 28px}
-  .shop-body{padding:34px 24px}
-  .shop-actions .btn{width:100%}
-  .form-card{padding:32px 22px}
-  .two{grid-template-columns:1fr}
-  .info-card{padding:34px 24px}
-  .map-frame{min-height:300px}
   .float-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:99;background:var(--navy-deep);border-top:1px solid rgba(181,152,101,.5);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 24px rgba(0,0,0,.2)}
-  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.82rem;letter-spacing:.04em;font-weight:500}
+  .float-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:48px;padding:8px 4px;border-radius:10px;color:#fff;font-family:var(--sans);font-size:.86rem;letter-spacing:.04em;font-weight:500}
   .float-bar a svg{width:20px;height:20px}
-  .float-bar .f1,.float-bar .f2{background:var(--gold)}
+  .float-bar .f1,.float-bar .f2{background:#8f6f35}
   .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
-}
-
-/* ===== 分頁專用樣式 ===== */
-.menu a.current,.sub a.current,.menu .sub-toggle.current{color:var(--gold-soft)}
-.menu .sub-toggle.current::after{width:100%}
-.page-hero{padding:150px 0 84px;color:#fff;text-align:center;position:relative;
-  background:linear-gradient(180deg,rgba(26,35,45,.74),rgba(36,48,60,.84)),var(--hero-img) center/cover no-repeat,linear-gradient(135deg,#3a4856,#24303C)}
-.crumb{font-family:var(--sans);font-size:.84rem;letter-spacing:.12em;color:var(--gold-soft);margin-bottom:18px}
-.crumb a:hover{color:#fff}
-.page-hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.14em;font-weight:600;line-height:1.5}
-.page-hero .line-gold{width:60px;height:2px;background:var(--gold);margin:22px auto}
-.page-hero .lead{font-family:var(--sans);max-width:680px;margin:0 auto;color:#e6e2d6;font-size:1.02rem;letter-spacing:.06em}
-.page-hero .hero-actions{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-section.tight{padding:80px 0}
-.flow{display:grid;grid-template-columns:repeat(9,1fr);margin-top:56px;position:relative}
-.flow::before{content:"";position:absolute;top:28px;left:5.5%;right:5.5%;height:1px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
-.flow a{text-align:center;padding:0 4px;position:relative;display:block}
-.flow .dot{width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:1.2rem;border:4px solid var(--cream);box-shadow:0 0 0 1px var(--gold);transition:.4s;position:relative;z-index:1}
-.flow a:hover .dot{background:var(--gold);color:#fff;transform:scale(1.08)}
-.flow .t{display:block;font-family:var(--sans);font-size:.84rem;letter-spacing:.04em;color:var(--navy);line-height:1.55}
-.steps{margin-top:60px;position:relative}
-.step-item{display:grid;grid-template-columns:84px 1fr;gap:0 24px;position:relative;padding-bottom:36px}
-.step-item::before{content:"";position:absolute;left:41px;top:84px;bottom:0;width:1px;background:repeating-linear-gradient(180deg,var(--gold) 0 6px,transparent 6px 12px)}
-.step-item:last-child{padding-bottom:0}
-.step-item:last-child::before{display:none}
-.step-num{width:84px;height:84px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;border:5px solid var(--cream);box-shadow:0 0 0 1px var(--gold);font-size:1.9rem;line-height:1;position:relative;z-index:1}
-.step-num small{font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;margin-top:5px;color:var(--gold)}
-.step-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 36px;box-shadow:0 6px 24px rgba(36,48,60,.06);transition:.4s}
-.step-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
-.step-card h3{font-size:1.4rem;color:var(--navy);letter-spacing:.08em;line-height:1.5}
-.step-card .time{display:inline-block;margin:6px 0 12px;font-family:var(--sans);font-size:.8rem;letter-spacing:.12em;color:var(--gold);border:1px solid var(--gold-soft);border-radius:999px;padding:1px 14px}
-.step-card p.d{font-family:var(--sans);color:var(--muted);font-size:.96rem}
-.step-card h4{font-family:var(--sans);font-size:.84rem;letter-spacing:.2em;color:var(--navy);margin:20px 0 8px}
-.ticks{list-style:none;font-family:var(--sans);font-size:.94rem;color:var(--text)}
-.ticks li{position:relative;padding-left:22px;margin-bottom:6px}
-.ticks li::before{content:"";position:absolute;left:3px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
-.note{font-family:var(--sans);font-size:.9rem;background:#f4efe3;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#5a5446;margin-top:16px;line-height:1.8}
-.note b{color:var(--navy)}
-.step-link{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:.9rem;letter-spacing:.1em;color:var(--green);border-bottom:1px solid var(--gold)}
-.step-link:hover{color:var(--gold)}
-.memo{background:#fff}
-.memo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:56px}
-.memo-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:36px 34px}
-.memo-card.wide{grid-column:1/-1}
-.memo-card h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;display:flex;align-items:center;gap:12px;margin-bottom:6px}
-.memo-card h3 i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;font-family:var(--sans)}
-.memo-card .sub-d{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-bottom:18px}
-.check{list-style:none;font-family:var(--sans);font-size:.95rem}
-.check li{margin-bottom:10px}
-.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.7}
-.check input{margin-top:.4em;width:18px;height:18px;accent-color:var(--green);flex:none}
-.check input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold)}
-.check b{color:var(--navy);font-weight:600}
-.tbl{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.93rem;margin:6px 0 4px}
-.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
-.tbl th{color:var(--gold);letter-spacing:.14em;font-size:.8rem;font-weight:500}
-.tbl td:first-child{white-space:nowrap;color:var(--navy);font-weight:600}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
-.yes,.no{font-family:var(--sans);font-size:.93rem;border-radius:12px;padding:18px 20px;line-height:1.85}
-.yes{background:#e9f1ec;border:1px solid #c5ddcf}
-.no{background:#f7ece7;border:1px solid #e8cdc2}
-.yes h5,.no h5{letter-spacing:.14em;font-size:.84rem;margin-bottom:6px;font-weight:600}
-.yes h5{color:var(--green-deep)}.no h5{color:#8a4330}
-.memo-foot{font-family:var(--sans);font-size:.86rem;color:var(--muted);text-align:center;margin-top:30px}
-.memo-tools{text-align:center;margin-top:26px}
-.cta{background:var(--navy);color:#fff;text-align:center;padding:84px 0;
-  background:linear-gradient(rgba(36,48,60,.94),rgba(26,35,45,.96)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2000&q=70") center/cover,var(--navy)}
-.cta h2{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:.12em;font-weight:600}
-.cta h2::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
-.cta p{font-family:var(--sans);color:#c9ccd0;max-width:560px;margin:18px auto 0}
-.cta .hero-actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:50px}
-.tab{font-family:var(--sans);font-size:1rem;letter-spacing:.08em;padding:13px 28px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--navy);cursor:pointer;transition:.3s}
-.tab:hover{background:rgba(181,152,101,.14)}
-.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.panel{display:none;margin-top:44px}
-.panel.active{display:block}
-.panel-intro{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 34px;font-family:var(--sans);color:var(--muted);font-size:.96rem;margin-bottom:50px}
-.panel-intro b{color:var(--navy)}
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
-.icard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:34px 30px;transition:.4s}
-.icard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.icard h3{font-size:1.2rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
-.icard .tag{font-family:var(--sans);font-size:.85rem;color:var(--gold);letter-spacing:.1em;margin-bottom:14px}
-.icard p{font-family:var(--sans);font-size:.93rem;color:var(--muted);margin-bottom:12px}
-.mini-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:50px;counter-reset:ms}
-.mini{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;text-align:center;counter-increment:ms}
-.mini::before{content:counter(ms);display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--gold-soft);margin:0 auto 14px;box-shadow:0 0 0 1px var(--gold),0 0 0 5px #fff;font-size:1.1rem}
-.mini h3{font-size:1.08rem;color:var(--navy);letter-spacing:.08em;margin-bottom:8px}
-.mini p{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
-.alt{background:#fff}
-@media (max-width:1024px){.mini-steps{grid-template-columns:1fr 1fr}.cards3{grid-template-columns:1fr 1fr}}
-@media (max-width:900px){
   .page-hero{padding:116px 0 64px}
-  .page-hero .hero-actions .btn,.cta .hero-actions .btn{width:100%;max-width:340px}
-  section.tight{padding:60px 0}
-  .flow{grid-template-columns:repeat(3,1fr);row-gap:26px;margin-top:40px}
+  .page-hero .hero-actions .btn,.actions .btn{width:100%;max-width:340px}
+  .flow.four{grid-template-columns:repeat(2,1fr);row-gap:26px;margin-top:40px}
   .flow::before{display:none}
   .step-item{grid-template-columns:56px 1fr;gap:0 14px}
   .step-item::before{left:27px;top:56px}
@@ -314,53 +204,20 @@ section.tight{padding:80px 0}
   .step-num small{display:none}
   .step-card{padding:22px 20px}
   .step-card h3{font-size:1.2rem}
-  .memo-grid,.two-col,.cards3,.mini-steps{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
   .memo-card{padding:26px 20px}
   .panel-intro{padding:22px 20px}
-  .tab{padding:11px 20px;font-size:.94rem}
+  .tab{padding:11px 20px;font-size:.96rem}
   .tbl td:first-child{white-space:normal}
+  .tbl-wrap{padding:6px 14px}
+  .calc-card{padding:24px 20px}
+  .calc-row .btn{width:100%}
 }
 @media print{
-  header,footer,.float-bar,.page-hero,.flow-sec,.steps-sec,.cta,.memo-tools,.panel-sec{display:none!important}
+  header,footer,.float-bar,.page-hero,.actions{display:none!important}
   body{background:#fff;padding:0}
-  .memo{padding:0}
-  .memo-card{break-inside:avoid;border:1px solid #bbb}
 }
 
-/* ===== 第二批分頁追加樣式 ===== */
-.faq{max-width:860px;margin:50px auto 0}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;transition:.3s}
-.faq details[open]{border-color:var(--gold);box-shadow:var(--shadow)}
-.faq summary{cursor:pointer;list-style:none;padding:18px 22px;font-family:var(--sans);font-size:1rem;color:var(--navy);letter-spacing:.04em;display:flex;justify-content:space-between;gap:16px;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;flex:none}
-.faq details[open] summary::after{content:"−"}
-.faq .ans{padding:0 22px 20px;font-family:var(--sans);font-size:.94rem;color:var(--muted);line-height:1.9}
-.flow.four{grid-template-columns:repeat(4,1fr)}
-.flow.four::before{left:12.5%;right:12.5%}
-.flow.four .dot{width:64px;height:64px;font-size:1rem;letter-spacing:.04em}
-.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 22px;margin-top:50px}
-.tbl-wrap .tbl{min-width:640px}
-.calc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);max-width:800px;margin:50px auto 0}
-.calc-row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
-.calc-row .field{flex:1;min-width:200px;margin:0}
-.calc-row .btn{padding:13px 28px}
-.res{margin-top:26px;display:none}
-.res.show{display:block}
-.res .lun{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin-bottom:8px}
-.res .lun b{color:var(--navy)}
-.shop-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
-.meta-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;text-align:center;font-family:var(--sans)}
-.meta-box small{display:block;color:var(--gold);letter-spacing:.2em;font-size:.76rem;margin-bottom:6px}
-.meta-box strong{display:block;color:var(--navy);font-weight:500;font-size:1.02rem;line-height:1.7}
-.meta-box a.t{display:block;color:var(--navy);font-weight:500}
-.meta-box a.t:hover{color:var(--gold)}
-@media (max-width:900px){
-  .flow.four{grid-template-columns:repeat(2,1fr)}
-  .shop-meta{grid-template-columns:1fr}
-  .calc-card{padding:24px 20px}
-  .tbl-wrap{padding:6px 14px}
-}
 </style>
 </head>
 <body>
@@ -375,18 +232,19 @@ section.tight{padding:80px 0}
     <div class="crumb"><a href="index.html">安誠生命禮儀</a> &gt; <a href="services.html">禮儀服務</a> &gt; 火葬與環保葬</div>
     <h1>火葬／土葬／環保葬</h1>
     <div class="line-gold"></div>
-    <p class="lead">從火化、土葬到樹葬、花葬、海葬，安葬方式有許多選擇。我們協助您了解各種方式，辦理申請與儀式，選出最適合逝者與家人的那一種。</p>
+    <p class="lead">從火化、土葬到樹葬、花葬、海葬，我們協助您比較方式、辦理申請與儀式，選出最適合逝者與家人的那一種。</p>
     <div class="hero-actions">
       <a class="btn btn-gold" href="contact.html">前往聯絡我們</a>
       <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>LINE 線上諮詢</a>
     </div>
   </div>
 </section>
+
 <section id="overview" class="tight">
   <div class="container">
     <p class="eyebrow">BURIAL OPTIONS</p>
     <h2 class="section-title reveal">安葬方式比較</h2>
-    <p class="section-desc reveal">每個家庭的想法與條件不同，沒有「唯一正確」的選擇。以下為最常見的方式與考量重點。</p>
+    <p class="section-desc reveal">沒有「唯一正確」的選擇，以下為最常見的方式與考量重點。</p>
     <div class="tbl-wrap reveal"><table class="tbl">
 <thead><tr><th>方式</th><th>特色</th><th>需要事先考量</th></tr></thead>
 <tbody>
@@ -397,17 +255,20 @@ section.tight{padding:80px 0}
 </tbody></table></div>
   </div>
 </section>
+
 <section id="tabs" class="panel-sec tight">
   <div class="container">
     <p class="eyebrow">STEP BY STEP</p>
     <h2 class="section-title reveal">三種安葬方式的辦理流程</h2>
-    <p class="section-desc reveal">點選分頁，查看各種方式的完整步驟。實際規定依各縣市與設施而異，我們會協助確認最新資訊。</p>
+    <p class="section-desc reveal">點選分頁查看完整步驟；實際規定依各縣市與設施而異，我們會協助確認最新資訊。</p>
     <div class="tabs" role="tablist"><button class="tab" role="tab" id="tab-cremation" data-p="cremation" aria-controls="panel-cremation" aria-selected="true">火葬與安奉</button><button class="tab" role="tab" id="tab-earth" data-p="earth" aria-controls="panel-earth" aria-selected="false" tabindex="-1">土葬</button><button class="tab" role="tab" id="tab-eco" data-p="eco" aria-controls="panel-eco" aria-selected="false" tabindex="-1">環保自然葬</button></div>
-    <div class="panel active" id="panel-cremation" role="tabpanel" aria-labelledby="tab-cremation"><div class="panel-intro"><b>火葬＋安奉：</b>目前最普遍的方式。火化後可進納骨塔位、安奉於寺廟，或接續環保自然葬。</div><div class="steps"><article class="step-item reveal">
+
+    <div class="panel active" id="panel-cremation" role="tabpanel" aria-labelledby="tab-cremation"><div class="panel-intro"><b>火葬＋安奉：</b>目前最普遍的方式。火化後可進納骨塔位、安奉於寺廟，或接續環保自然葬。</div><div class="steps">
+<article class="step-item reveal">
   <div class="step-num">1<small>STEP</small></div>
   <div class="step-card">
     <h3>預約火化時段</h3>
-    <p class="d">火化時段與殯儀館禮廳常需排隊，建議在確認告別日期前，就先請專屬禮儀顧問查詢可用的時段。</p>
+    <p class="d">火化時段與殯儀館禮廳常需排隊，建議在確認告別日期前，先請專屬禮儀顧問查詢可用時段。</p>
     <ul class="ticks" style="margin-top:12px"><li>協助向公立或私立火化場預約時段</li><li>說明公立與私立場地在費用、時間與環境上的差異</li><li>協助申請火化許可與相關文件</li></ul>
   </div>
 </article>
@@ -423,7 +284,7 @@ section.tight{padding:80px 0}
   <div class="step-num">3<small>STEP</small></div>
   <div class="step-card">
     <h3>火化</h3>
-    <p class="d">家屬可選擇陪同至火化場，在現場靜靜陪伴到最後。火化所需時間依場地與作業情形而定。</p>
+    <p class="d">家屬可陪同至火化場，在現場靜靜陪伴到最後。所需時間依場地與作業情形而定。</p>
     <ul class="ticks" style="margin-top:12px"><li>專屬禮儀顧問全程在場協助與引導</li><li>說明家屬在現場的流程與等候方式</li><li>可依宗教習慣安排簡單誦經或禱告</li></ul>
   </div>
 </article>
@@ -432,21 +293,24 @@ section.tight{padding:80px 0}
   <div class="step-card">
     <h3>撿骨（拾骨）</h3>
     <p class="d">火化完成後，由家屬與專屬禮儀顧問共同完成撿骨，將骨灰與骨骸放入骨灰罐。</p>
-    <ul class="ticks" style="margin-top:12px"><li>由專屬禮儀顧問說明撿骨順序與方式，並從旁協助</li><li>預先準備合適尺寸的骨灰罐</li><li>說明骨灰罐的攜帶與暫放方式</li></ul>
+    <ul class="ticks" style="margin-top:12px"><li>說明撿骨順序與方式，並從旁協助</li><li>預先準備合適尺寸的骨灰罐</li><li>說明骨灰罐的攜帶與暫放方式</li></ul>
   </div>
 </article>
 <article class="step-item reveal">
   <div class="step-num">5<small>STEP</small></div>
   <div class="step-card">
     <h3>骨灰安奉</h3>
-    <p class="d">火化後的安奉方式很多，可擇日進納骨塔、安奉於寺廟，或選擇環保自然葬。</p>
+    <p class="d">可擇日進納骨塔、安奉於寺廟，或選擇環保自然葬。</p>
     <ul class="ticks" style="margin-top:12px"><li>合法納骨塔位諮詢與參觀安排</li><li>選塔位前，請確認是否為合法立案設施，並問清楚管理費、使用年限與契約條款</li><li>晉塔儀式與牌位安奉協助</li></ul>
   </div>
-</article></div></div><div class="panel" id="panel-earth" role="tabpanel" aria-labelledby="tab-earth"><div class="panel-intro"><b>土葬：</b>須在公墓或經許可的墓地辦理。北部許多公墓使用受限，<b>務必先向當地主管機關或公所查詢是否可申請</b>，再進行後續規劃。</div><div class="steps"><article class="step-item reveal">
+</article></div></div>
+
+    <div class="panel" id="panel-earth" role="tabpanel" aria-labelledby="tab-earth"><div class="panel-intro"><b>土葬：</b>須在公墓或經許可的墓地辦理。北部許多公墓使用受限，<b>務必先向當地主管機關或公所查詢是否可申請</b>。</div><div class="steps">
+<article class="step-item reveal">
   <div class="step-num">1<small>STEP</small></div>
   <div class="step-card">
     <h3>確認資格與墓地</h3>
-    <p class="d">土葬須在公墓或經許可的墓地辦理。北部許多公墓已飽和或限制新葬，須先向當地殯葬主管機關或公所查詢是否開放申請。</p>
+    <p class="d">北部許多公墓已飽和或限制新葬，須先向當地殯葬主管機關或公所查詢是否開放申請。</p>
     <ul class="ticks" style="margin-top:12px"><li>協助查詢目標公墓是否開放，以及申請資格</li><li>了解墓地使用費、維護與年限規定</li><li>若考慮私人墓地，說明所需許可</li></ul>
   </div>
 </article>
@@ -462,7 +326,7 @@ section.tight{padding:80px 0}
   <div class="step-num">3<small>STEP</small></div>
   <div class="step-card">
     <h3>棺木與喪禮安排</h3>
-    <p class="d">土葬須選擇適合的棺木，並依宗教習俗安排入殮、告別與出殯。</p>
+    <p class="d">選擇適合的棺木，並依宗教習俗安排入殮、告別與出殯。</p>
     <ul class="ticks" style="margin-top:12px"><li>說明各種棺木材質與預算差異</li><li>入殮、告別奠禮與出殯流程</li><li>協助安排靈車與下葬現場人力</li></ul>
   </div>
 </article>
@@ -481,11 +345,14 @@ section.tight{padding:80px 0}
     <p class="d">傳統土葬經過數年後，常會依規定與習俗撿骨，再將骨骸另行安奉，稱為二次葬。</p>
     <ul class="ticks" style="margin-top:12px"><li>說明常見的撿骨時機與流程</li><li>協助申請撿骨許可與安奉規劃</li><li>提醒各墓地的使用期限</li></ul>
   </div>
-</article></div></div><div class="panel" id="panel-eco" role="tabpanel" aria-labelledby="tab-eco"><div class="panel-intro"><b>環保自然葬：</b>包含樹葬、花葬、灑葬與海葬，以火化後骨灰為對象，須在合法設施辦理。</div><div class="steps"><article class="step-item reveal">
+</article></div></div>
+
+    <div class="panel" id="panel-eco" role="tabpanel" aria-labelledby="tab-eco"><div class="panel-intro"><b>環保自然葬：</b>包含樹葬、花葬、灑葬與海葬，以火化後骨灰為對象，須在合法設施辦理。</div><div class="steps">
+<article class="step-item reveal">
   <div class="step-num">1<small>STEP</small></div>
   <div class="step-card">
     <h3>家庭共識與逝者遺願</h3>
-    <p class="d">環保葬回歸自然，但每個家庭看法不同。事前與家人好好討論，並尊重逝者生前的想法，能減少日後的遺憾。</p>
+    <p class="d">事前與家人好好討論，並尊重逝者生前的想法，能減少日後的遺憾。</p>
     <ul class="ticks" style="margin-top:12px"><li>協助說明環保葬的意義與各種方式</li><li>必要時協助與長輩或親戚溝通</li><li>提供公立設施的實際案例供參考</li></ul>
   </div>
 </article>
@@ -493,7 +360,7 @@ section.tight{padding:80px 0}
   <div class="step-num">2<small>STEP</small></div>
   <div class="step-card">
     <h3>選擇葬式與地點</h3>
-    <p class="d">常見有樹葬、花葬、灑葬與海葬，各有不同的環境與儀式氛圍，詳見下方介紹。</p>
+    <p class="d">樹葬、花葬、灑葬與海葬，各有不同的環境與儀式氛圍，介紹見下方卡片。</p>
     <ul class="ticks" style="margin-top:12px"><li>依預算、距離與家屬意願比較各項選擇</li><li>說明各縣市公立與民間設施的差異</li><li>實地參觀與時間規劃</li></ul>
   </div>
 </article>
@@ -509,7 +376,7 @@ section.tight{padding:80px 0}
   <div class="step-num">4<small>STEP</small></div>
   <div class="step-card">
     <h3>準備文件與骨灰</h3>
-    <p class="d">環保葬以火化後的骨灰為主，並須符合設施的容器與處理規定。</p>
+    <p class="d">以火化後的骨灰為主，並須符合設施的容器與處理規定。</p>
     <ul class="ticks" style="margin-top:12px"><li>協助備齊死亡證明書、身分證件、火化證明與申請書</li><li>說明骨灰處理與可分解容器的規定</li><li>提醒申請時效</li></ul>
   </div>
 </article>
@@ -517,7 +384,7 @@ section.tight{padding:80px 0}
   <div class="step-num">5<small>STEP</small></div>
   <div class="step-card">
     <h3>舉行簡約儀式</h3>
-    <p class="d">儀式可簡單而有意義：獻花、默哀、分享回憶，由專屬禮儀顧問協助現場流程。</p>
+    <p class="d">獻花、默哀、分享回憶，簡單而有意義，由專屬禮儀顧問協助現場流程。</p>
     <ul class="ticks" style="margin-top:12px"><li>簡約追思與獻花儀式</li><li>專屬禮儀顧問全程協助與引導</li><li>可依宗教安排誦經或禱告</li></ul>
   </div>
 </article>
@@ -525,41 +392,38 @@ section.tight{padding:80px 0}
   <div class="step-num">6<small>STEP</small></div>
   <div class="step-card">
     <h3>留存紀念</h3>
-    <p class="d">環保葬沒有傳統墓碑，但可透過其他方式留下追思的場所。</p>
+    <p class="d">環保葬沒有傳統墓碑，但仍可透過其他方式留下追思的場所。</p>
     <ul class="ticks" style="margin-top:12px"><li>詢問設施是否提供紀念牆、追思區或紀念登記</li><li>在家設置相片或牌位追思</li><li>定期於特定日子前往紀念</li></ul>
   </div>
-</article><div class="cards3" style="grid-template-columns:repeat(2,1fr)">
+</article></div>
+<div class="cards3">
   <article class="icard reveal"><h3>樹葬</h3><div class="tag">TREE BURIAL</div><p>將骨灰（多以可分解容器）安放於指定的樹木區，以一棵樹作為紀念，讓生命隨著樹木持續成長。</p></article>
   <article class="icard reveal"><h3>花葬</h3><div class="tag">FLOWER BURIAL</div><p>於花園或花區安放骨灰，與花草共處。園區環境多半明亮優美，適合偏好溫柔氛圍的家庭。</p></article>
   <article class="icard reveal"><h3>灑葬</h3><div class="tag">SCATTERING</div><p>於主管機關核可的草坪或園區，將骨灰以規定方式撒放，並融入土地。須在指定地點辦理。</p></article>
   <article class="icard reveal"><h3>海葬</h3><div class="tag">SEA BURIAL</div><p>搭乘船隻至指定海域灑放骨灰，常見為公立辦理的聯合海葬或民間海葬服務，受天候影響較大。</p></article>
-</div></div></div>
+</div></div>
   </div>
 </section>
+
 <section id="faq" class="alt tight">
   <div class="container">
     <p class="eyebrow">FAQ</p>
     <h2 class="section-title reveal">常見疑問</h2>
-    <div class="faq reveal"><details><summary>環保葬之後，就沒有地方可以祭拜了嗎？</summary><div class="ans">不一定。許多設施設有紀念牆、追思區或紀念登記；家屬也可以在家設置相片或牌位追思，不一定要有傳統墓碑。實際依各設施而定。</div></details><details><summary>可以自己把骨灰撒在喜歡的地方嗎？</summary><div class="ans">骨灰灑葬須在主管機關許可的地點辦理，未經許可自行撒放可能違規，也可能造成環境問題。建議透過合法設施，我們可以協助您比較。</div></details><details><summary>骨灰可以只拿一部分做環保葬嗎？</summary><div class="ans">部分設施允許，規定不一。若家人想一部分安奉、一部分環保葬，請先與專屬禮儀顧問討論，我們會先向設施確認。</div></details><details><summary>一定要先決定塔位嗎？</summary><div class="ans">不必。在尚未決定前，可先與專屬禮儀顧問討論暫厝或安奉方式，等家人充分討論後再決定。</div></details><details><summary>環保葬的費用比較便宜嗎？</summary><div class="ans">公立環保葬設施費用通常相對低廉，部分縣市對設籍市民另有優惠，但仍依各縣市與設施規定。民間設施費用差異較大，請先確認契約內容。</div></details></div>
+    <div class="faq reveal"><details><summary>環保葬之後，就沒有地方可以祭拜了嗎？</summary><div class="ans">不一定。許多設施設有紀念牆、追思區或紀念登記；家屬也可以在家設置相片或牌位追思。實際依各設施而定。</div></details><details><summary>可以自己把骨灰撒在喜歡的地方嗎？</summary><div class="ans">骨灰灑葬須在主管機關許可的地點辦理，未經許可自行撒放可能違規，也可能造成環境問題。建議透過合法設施，我們可以協助您比較。</div></details><details><summary>骨灰可以只拿一部分做環保葬嗎？</summary><div class="ans">部分設施允許，規定不一。若想一部分安奉、一部分環保葬，請先與專屬禮儀顧問討論，我們會先向設施確認。</div></details><details><summary>一定要先決定塔位嗎？</summary><div class="ans">不必。尚未決定前，可先與專屬禮儀顧問討論暫厝或安奉方式，待家人充分討論後再決定。</div></details><details><summary>環保葬的費用比較便宜嗎？</summary><div class="ans">公立設施費用通常相對低廉，部分縣市對設籍市民另有優惠；民間設施費用差異較大，請先確認契約內容。</div></details></div>
   </div>
 </section>
+
 <section id="prepare" class="tight">
   <div class="container" style="max-width:900px">
     <p class="eyebrow">DOCUMENTS</p>
     <h2 class="section-title reveal">辦理前建議準備</h2>
     <div class="memo-card reveal" style="margin-top:50px">
-      <ul class="check"><li><label><input type="checkbox"><span><b>死亡證明書</b>（建議申請 15 份，詳見<a class="step-link" style="margin:0" href="chinese.html#memo">家屬必看備忘錄</a>）</span></label></li><li><label><input type="checkbox"><span><b>逝者身分證件與戶籍資料</b></span></label></li><li><label><input type="checkbox"><span><b>申請人（家屬）身分證與印章</b></span></label></li><li><label><input type="checkbox"><span><b>火化許可或埋葬許可</b>（可由專屬禮儀顧問協助申請）</span></label></li><li><label><input type="checkbox"><span><b>環保葬設施所要求的文件</b>（如設籍證明、申請書等，視設施而定）</span></label></li></ul>
-      <div class="note"><b>貼心提醒：</b>各縣市與設施規定不盡相同，專屬禮儀顧問會依您的選擇，列出具體文件並協助申請。</div>
+      <ul class="check"><li><label><input type="checkbox"><span><b>死亡證明書</b>（建議申請 15 份，詳見<a class="step-link" style="margin:0;min-height:0" href="chinese.html#memo">家屬必看備忘錄</a>）</span></label></li><li><label><input type="checkbox"><span><b>逝者身分證件與戶籍資料</b></span></label></li><li><label><input type="checkbox"><span><b>申請人（家屬）身分證與印章</b></span></label></li><li><label><input type="checkbox"><span><b>火化許可或埋葬許可</b>（可由專屬禮儀顧問協助申請）</span></label></li><li><label><input type="checkbox"><span><b>環保葬設施所要求的文件</b>（如設籍證明、申請書等，視設施而定）</span></label></li></ul>
+      <div class="note"><b>貼心提醒：</b>各縣市與設施規定不盡相同，專屬禮儀顧問會依您的選擇列出具體文件並協助申請。</div>
     </div>
-  </div>
-</section>
-<section class="cta">
-  <div class="container reveal">
-    <h2>需要專人為您說明？</h2>
-    <p>無論是否已有規劃，歡迎隨時與我們聯繫。我們將由一對一專屬禮儀顧問，依您的信仰與習俗，耐心說明每一個步驟。</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="contact.html#booking">預約諮詢</a>
-      <a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>加入官方 LINE</a>
+    <div class="actions reveal">
+      <a class="btn btn-gold" href="calculator.html">費用試算</a>
+      <a class="btn btn-outline" href="contact.html#booking">預約諮詢</a>
     </div>
   </div>
 </section>
@@ -572,14 +436,11 @@ section.tight{padding:80px 0}
 
 <script>
 (function(){
-    var items=document.querySelectorAll('.reveal');
+  var items=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});
     items.forEach(function(el,i){el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);});
   }else{items.forEach(function(el){el.classList.add('show');});}
-
-  var pb=document.getElementById('printMemo');
-  if(pb){pb.addEventListener('click',function(){window.safePrintPage();});}
 
   var tabs=document.querySelectorAll('.tab');
   if(tabs.length){
