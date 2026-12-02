@@ -153,41 +153,34 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
 }
 @media (max-width:360px){.pill{padding:12px 16px}.pill b{font-size:1.1rem}.pill span{letter-spacing:.04em}}
+.notice{font-family:var(--sans);font-size:.9rem;line-height:1.7;color:#8a3a28;background:#fbf3ef;border:1px solid #efd9d0;border-left:4px solid #c0583c;border-radius:10px;padding:12px 16px;margin-bottom:22px;font-weight:500}
+.info-row .tel{display:flex;align-items:baseline;gap:14px;color:#fff;margin-top:6px}
+.info-row .tel span{font-size:.82rem;letter-spacing:.14em;color:var(--gold-soft);min-width:3.6em}
+.info-row .tel b{font-size:1.28rem;letter-spacing:.05em;font-weight:600;white-space:nowrap}
+.info-row .tel:hover b{color:var(--gold-soft)}
+.badge{display:inline-block;margin-top:10px;font-size:.8rem;letter-spacing:.08em;color:var(--gold-soft);border:1px solid rgba(181,152,101,.55);border-radius:999px;padding:2px 14px}
+.act{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:auto;padding-top:8px;font-family:var(--sans)}
+.act a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:74px;padding:12px 6px;border-radius:14px;color:#fff;font-size:.92rem;letter-spacing:.06em;border:1px solid rgba(181,152,101,.55);transition:.3s;text-align:center}
+.act a span{font-size:1.1rem;line-height:1}
+.act a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.3);border-color:var(--gold-soft)}
+.act-dark{background:#121920}.act-line{background:var(--green)}
+.ac-line-logo{width:22px;height:19px;flex:none}
+@media (max-width:960px){.act{grid-template-columns:1fr;margin-top:8px}.act a{flex-direction:row;min-height:0;padding:14px 20px;gap:10px}}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
-<header>
-  <div class="container nav">
-    <a href="index.html" class="brand">安誠生命禮儀</a>
-    <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
-    <ul class="menu" id="menu">
-      <li><a href="about.html">關於安誠</a></li>
-      <li class="has-sub">
-        <button class="sub-toggle" type="button" aria-expanded="false" aria-haspopup="true">禮儀服務<i class="caret"></i></button>
-        <ul class="sub">
-          <li><a href="chinese.html">中式服務流程</a></li>
-          <li><a href="western.html">西式追思流程</a></li>
-          <li><a href="burial.html">火葬／土葬／環保葬</a></li>
-          <li><a href="memorial.html">百日・對年・三年與合爐</a></li>
-        </ul>
-      </li>
-      <li><a href="incense.html">金誠金香舖</a></li>
-      <li><a href="contact.html">聯絡我們</a></li>
-      <li><a class="nav-cta" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
-        LINE 線上諮詢</a></li>
-    </ul>
-  </div>
-</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ln" viewBox="0 0 32 28"><ellipse cx="16" cy="12.5" rx="14.5" ry="11" fill="#fff"/><path d="M9.5 20.5 L8 27 L16.5 22.5 Z" fill="#fff"/><text x="16" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.6" font-weight="900" letter-spacing="-.2" fill="#1f4d39">LINE</text></symbol></svg>
+
+<div id="global-header"></div>
 
 <main id="top">
   <section class="page-hero">
     <div class="container">
       <p class="eyebrow">CONTACT &amp; BOOKING</p>
       <h1>預約諮詢與聯絡我們</h1>
-      <p class="lead">24 小時全年無休守護。無論緊急治喪、生前規劃、禮俗疑問或金誠金香舖配紙洽詢，皆可隨時聯繫。</p>
+      <p class="lead">24 小時全年無休守護。無論近期治喪、生前禮儀諮詢、禮俗疑問或金誠金香舖配紙洽詢，皆可隨時聯繫。</p>
     </div>
   </section>
 
@@ -196,7 +189,8 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
       <div class="book-grid">
         <div class="form-card reveal">
           <h3>線上預約諮詢</h3>
-          <p class="hint">填寫基本聯絡方式與需求方向，專責人員將儘速與您聯繫。</p>
+          <p class="hint">填寫基本聯絡方式與需求方向，專屬禮儀顧問將儘速與您聯繫。</p>
+          <p class="notice">※ 若有緊急接體與即時協助需求，請直接撥打右側 24H 專線或加入官方 LINE 聯繫。</p>
           <form id="bookingForm" novalidate>
             <div class="hp" aria-hidden="true">
               <label for="website">請勿填寫此欄位</label>
@@ -216,8 +210,8 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
               <div class="field">
                 <label for="topic">諮詢項目</label>
                 <select id="topic" name="topic">
-                  <option value="緊急治喪協助">緊急治喪協助</option>
-                  <option value="生前契約與禮儀規劃">生前契約與禮儀規劃</option>
+                  <option value="近期治喪流程與費用規劃">近期治喪流程與費用規劃</option>
+                  <option value="生前禮儀諮詢">生前禮儀諮詢</option>
                   <option value="百日・對年・三年・合爐">百日・對年・三年・合爐</option>
                   <option value="金誠金香舖代客配紙與祭祀">金誠金香舖代客配紙與祭祀</option>
                   <option value="其他禮俗或服務諮詢">其他禮俗或服務諮詢</option>
@@ -248,13 +242,9 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
           <h3>24 小時專線與據點資訊</h3>
           <div class="info-row">
             <small>24H EMERGENCY HOTLINE</small>
-            <a class="tel" href="tel:0901227892"><small>林先生</small><b>0901-227-892</b></a>
-            <a class="tel" href="tel:0905121292"><small>林小姐</small><b>0905-121-292</b></a>
+            <a class="tel" href="tel:0901227892"><span>林先生</span><b>0901-227-892</b></a>
+            <a class="tel" href="tel:0905121292"><span>林小姐</span><b>0905-121-292</b></a>
             <span class="badge">24 小時全年無休・即時回應</span>
-          </div>
-          <div class="info-row">
-            <small>REGISTERED ADDRESS</small>
-            <strong>安誠生命禮儀有限公司｜新北市板橋區海山路31號</strong>
           </div>
           <div class="info-row">
             <small>TAIPEI OFFICE &amp; INCENSE SHOP</small>
@@ -264,8 +254,11 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
             <small>SERVICE AREAS</small>
             <strong>台北市、新北市、基隆市、新竹市、新竹縣</strong>
           </div>
-          <a class="pill pill-dark" href="tel:0901227892"><span>直撥林先生</span><b>0901-227-892</b></a>
-          <a class="pill pill-gold" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><span>官方 LINE</span><b>線上諮詢</b></a>
+          <div class="act">
+            <a class="act-dark" href="tel:0901227892"><span>☎</span>直撥林先生</a>
+            <a class="act-dark" href="tel:0905121292"><span>☎</span>直撥林小姐</a>
+            <a class="act-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE</a>
+          </div>
         </aside>
       </div>
     </div>
@@ -286,60 +279,40 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   </section>
 </main>
 
-<footer>
-  <div class="container">
-    <div class="fb">安誠生命禮儀</div>
-    <nav aria-label="頁尾導覽">
-      <a href="chinese.html">中式服務流程</a>
-      <a href="western.html">西式追思流程</a>
-      <a href="burial.html">火葬／土葬／環保葬</a>
-      <a href="memorial.html">百日・對年・三年與合爐</a>
-      <a href="incense.html">金誠金香舖</a>
-    </nav>
-    <div class="legal">
-      <div><span>安誠生命禮儀有限公司</span><i>｜</i><span>統一編號：62075429</span><i>｜</i><span>殯葬服務業許可字號：新北府民殯字第1155116134號</span></div>
-      <div><span>營業地址：台北市大同區延平北路四段69號</span><i>｜</i><span>24H 服務專線：0901-227-892 林先生 / 0905-121-292 林小姐</span></div>
-    </div>
-    <p>© 安誠生命禮儀有限公司 All Rights Reserved.</p>
-  </div>
-</footer>
+<div id="global-footer"></div>
+<div id="global-mobile-bar"></div>
 
-<nav class="float-bar" aria-label="快速聯絡">
-  <a class="f1" href="tel:0901227892">☎<span>撥打林先生</span></a>
-  <a class="f2" href="tel:0905121292">☎<span>撥打林小姐</span></a>
-  <a class="f3" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">LINE<span>線上諮詢</span></a>
-</nav>
+<script src="common.js"></script>
 
 <script>
 (function(){
-  const burger=document.getElementById('burger'),menu=document.getElementById('menu'),sub=document.querySelector('.has-sub'),subBtn=document.querySelector('.sub-toggle');
-  function closeAll(){burger.classList.remove('open');menu.classList.remove('open');burger.setAttribute('aria-expanded','false');sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}
-  burger.addEventListener('click',()=>{const opened=menu.classList.toggle('open');burger.classList.toggle('open',opened);burger.setAttribute('aria-expanded',String(opened))});
-  subBtn.addEventListener('click',e=>{e.stopPropagation();const opened=sub.classList.toggle('open');subBtn.setAttribute('aria-expanded',String(opened))});
-  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
-  document.addEventListener('click',e=>{if(!sub.contains(e.target)){sub.classList.remove('open');subBtn.setAttribute('aria-expanded','false')}});
-  window.addEventListener('resize',()=>{if(innerWidth>960)closeAll()});
   const items=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
 
   const form=document.getElementById('bookingForm'),status=document.getElementById('formStatus');
   if(form&&status){
-    form.addEventListener('submit',function(e){
+    const btn=form.querySelector('button[type=submit]');
+    const KEY='fda3da67-a233-4a42-882f-44713c7fd9ba',W3='https://api.web3forms.com/submit',FS='https://formsubmit.co/ajax/3d8c2fa2a644129e28d49f85a2c90f3f';
+    const say=(h,c)=>{status.className='form-status '+c;status.innerHTML=h};
+    async function post(url,data,ms){const ac=new AbortController(),t=setTimeout(()=>ac.abort(),ms);
+      try{const r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data),signal:ac.signal});
+        const j=await r.json().catch(()=>({}));return r.ok&&(j.success===true||j.success==='true')}catch(e){return false}finally{clearTimeout(t)}}
+    form.addEventListener('submit',async function(e){
       e.preventDefault();
       if(form.website&&form.website.value.trim()!=='')return;
       const name=form.name.value.trim(),phone=form.phone.value.trim();
-      if(!name||!phone){
-        status.className='form-status err';
-        status.textContent='請填寫您的稱呼與聯絡電話，或直接撥打 24H 專線 0901-227-892 / 0905-121-292。';
-        return;
+      if(!name||!phone){say('請填寫您的稱呼與聯絡電話，或直接撥打 24H 專線 0901-227-892 / 0905-121-292。','err');return}
+      const d={name,phone,topic:form.topic.value,region:form.region.value,message:form.message.value.trim()||'（未填寫）'};
+      btn.disabled=true;
+      say('正在送出，請稍候…（約需 10～30 秒，請勿重複點擊或關閉頁面）','info');
+      let ok=await post(W3,Object.assign({access_key:KEY,subject:'【安誠官網】線上預約諮詢',from_name:'安誠生命禮儀官網',botcheck:''},d),20000);
+      if(!ok){
+        say('主要通道暫時無法使用，已自動切換備援通道，請再稍候 10～30 秒…','info');
+        ok=await post(FS,Object.assign({_subject:'【安誠官網】線上預約諮詢（備援通道）',_template:'table',_captcha:'false'},d),30000);
       }
-      const topic=form.topic.value,region=form.region.value,msg=form.message.value.trim();
-      const summary=`【安誠生命禮儀線上諮詢】稱呼：${name}｜電話：${phone}｜縣市：${region}｜項目：${topic}${msg?`｜說明：${msg}`:''}`;
-      if(navigator.clipboard&&navigator.clipboard.writeText){
-        navigator.clipboard.writeText(summary).catch(()=>{});
-      }
-      status.className='form-status ok';
-      status.innerHTML='已為您整理諮詢摘要（並嘗試複製至剪貼簿）。若需立即聯繫，請直接撥打 24H 專線或點擊下方加入官方 LINE 傳送需求：<br><a href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:600">前往安誠官方 LINE 傳送諮詢 →</a>';
+      btn.disabled=false;
+      if(ok){form.reset();say('已收到您的諮詢需求，專屬禮儀顧問將儘速與您聯繫，謝謝您。','ok')}
+      else say('很抱歉，目前無法送出。請直接撥打 24H 專線 0901-227-892 / 0905-121-292，或<a href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:600">加入官方 LINE</a> 傳送需求。','err');
     });
   }
 })();
