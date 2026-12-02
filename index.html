@@ -13,6 +13,7 @@ body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:
 a{color:inherit;text-decoration:none}
 .container{width:min(1160px,92%);margin:0 auto}
 section{padding:88px 0}
+.btn{min-height:50px}
 .eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
 .section-title{text-align:center;font-size:clamp(1.7rem,3.2vw,2.3rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
 .section-title:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
@@ -23,11 +24,30 @@ section{padding:88px 0}
 .btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}.btn-outline:hover{background:var(--navy);color:#fff}
 .btn:disabled{opacity:.6;cursor:wait;transform:none}
 
-.hero{min-height:92vh;padding:130px 0 90px;display:flex;align-items:center;color:#fff;text-align:center;background:linear-gradient(180deg,rgba(26,35,45,.55),rgba(36,48,60,.68)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat,#24303C}
+.hero{min-height:72vh;padding:130px 0 90px;display:flex;align-items:center;color:#fff;text-align:center;background:linear-gradient(180deg,rgba(26,35,45,.55),rgba(36,48,60,.68)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat,#24303C}
 .hero .line-gold{width:60px;height:2px;background:var(--gold);margin:0 auto 28px}
 .hero h1{font-size:clamp(2rem,5.4vw,3.6rem);letter-spacing:.14em;font-weight:600;line-height:1.5;text-shadow:0 2px 20px rgba(0,0,0,.25)}
 .hero .sub-line{margin-top:22px;font-family:var(--sans);font-size:clamp(1rem,2vw,1.2rem);letter-spacing:.1em;color:var(--gold-soft)}
 .hero-actions{margin-top:40px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+
+/* 急救安心卡 */
+.emergency{background:#f6e7c8;padding:64px 0 72px;border-bottom:4px solid var(--gold)}
+.emg-eyebrow{font-family:var(--sans);text-align:center;color:#7a4a14;font-weight:700;letter-spacing:.2em;font-size:1rem;margin-bottom:8px}
+.emg-title{text-align:center;color:#1f2937;font-size:clamp(1.9rem,5vw,2.9rem);font-weight:700;letter-spacing:.08em;line-height:1.4}
+.emg-sub{text-align:center;color:#1f2937;font-family:var(--sans);font-size:1.15rem;margin:14px auto 0;max-width:720px;font-weight:500}
+.emg-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:38px;align-items:stretch}
+.emg-step{background:#fffdf7;border:2px solid #d9b873;border-radius:16px;padding:30px 26px 28px;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(122,74,20,.12);color:#1f2937}
+.emg-step .n{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:#1f2937;color:#fff;font-family:var(--sans);font-size:2.2rem;font-weight:800;line-height:1;margin-bottom:16px}
+.emg-step .k{font-family:var(--sans);font-size:1rem;font-weight:700;color:#7a4a14;letter-spacing:.12em;margin-bottom:4px}
+.emg-step h3{font-size:1.5rem;line-height:1.45;color:#1f2937;font-weight:700;margin-bottom:12px;letter-spacing:.03em}
+.emg-step p{font-family:var(--sans);font-size:1.15rem;line-height:1.9;color:#1f2937}
+.emg-step .emg-btns{margin-top:auto;padding-top:22px;display:flex;flex-direction:column;gap:14px}
+.emg-step .btn{min-height:56px;padding:14px 20px;font-size:1.1rem;font-weight:700;width:100%;text-align:center;line-height:1.4}
+.emg-step .btn-urgent{background:#1f2937;color:#fff;border-color:#1f2937}
+.emg-step .btn-urgent:hover{background:#111827;transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,41,55,.35)}
+.emg-step.s3{border-color:#1f2937;border-width:3px}
+@media(max-width:960px){.emergency{padding:48px 0 56px}.emg-steps{grid-template-columns:1fr;gap:18px}.emg-step{padding:26px 20px 24px}.emg-step h3{font-size:1.4rem}}
 
 .promises{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
 .promise{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:38px 28px;text-align:center;transition:.35s}
@@ -66,18 +86,25 @@ section{padding:88px 0}
 .book-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow);font-family:var(--sans)}
 .form-card h3{font-family:"Noto Serif TC",serif;color:var(--navy);letter-spacing:.08em;margin-bottom:4px}
-.form-card .hint{color:var(--muted);font-size:.9rem;margin-bottom:18px}
-.notice{font-size:.84rem;line-height:1.7;color:#8a3a28;background:#fbf3ef;border:1px solid #efd9d0;border-radius:10px;padding:9px 13px;margin-bottom:18px}.notice a{text-decoration:underline;font-weight:600}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.field{margin-bottom:14px}.field label{display:block;font-size:.88rem;color:var(--navy);margin-bottom:4px}.field em{color:#b0452f;font-style:normal;margin-left:2px}
-.field input,.field select,.field textarea{width:100%;font:inherit;font-size:.95rem;color:var(--text);padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--cream)}
-.field textarea{min-height:96px;resize:vertical}
+.form-card .hint{color:#4b5563;font-size:1rem;margin-bottom:18px}
+.notice{font-size:1rem;line-height:1.75;color:#8a3a28;background:#fbf3ef;border:1px solid #efd9d0;border-radius:10px;padding:9px 13px;margin-bottom:18px}.notice a{text-decoration:underline;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{margin-bottom:22px}.field label{display:block;font-size:1.05rem;font-weight:600;color:#1f2937;margin-bottom:8px}.field em{color:#b0452f;font-style:normal;margin-left:2px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:1.1rem;color:#1f2937;min-height:52px;padding:12px 15px;border:2px solid #cfc8b8;border-radius:10px;background:#fff}
+.field select{padding-right:10px}
+.field textarea{min-height:130px;line-height:1.7;resize:vertical}
 .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold-soft);border-color:var(--gold)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.form-card .btn{width:100%}
-.form-status{margin-top:14px;font-size:.92rem;line-height:1.8;border-radius:10px;padding:0}
+.form-card .btn{width:100%;min-height:54px;font-size:1.1rem;font-weight:600}
+.form-status{margin-top:14px;font-size:1.05rem;line-height:1.8;border-radius:10px;padding:0}
 .form-status.show{padding:12px 14px}.form-status.wait{background:#f4efe3;color:var(--navy)}.form-status.ok{background:#e6f1ea;color:#1f4d39}.form-status.err{background:#f8e9e5;color:#8a3a28}
-.privacy{margin-top:12px;font-size:.8rem;color:var(--muted)}
+.privacy{margin-top:14px;font-size:.9rem;color:#4b5563}
+/* 長輩友善：暖心提示框 */
+.care-box{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#fff4dc;border:2px solid #e3c27a;border-left:8px solid var(--gold);border-radius:12px;padding:16px 18px;margin:0 0 22px;font-family:var(--sans)}
+.care-box p{flex:1 1 240px;margin:0;font-size:1.08rem;line-height:1.75;color:#1f2937;font-weight:600}
+.care-box .care-line{flex:0 0 auto;min-height:52px;padding:12px 24px;font-size:1.05rem;width:auto}
+@media(max-width:960px){.care-box .care-line{width:100%}}
+
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
@@ -99,6 +126,17 @@ section{padding:88px 0}
 <h1>真誠相伴，<br>圓滿人生最後的溫柔</h1>
 <p class="sub-line">安誠生命禮儀｜24小時全年無休，守護每一個需要陪伴的家庭</p>
 <div class="hero-actions"><a class="btn btn-gold" href="#booking">預約諮詢</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>加入官方 LINE</a></div></div></section>
+
+<section id="emergency" class="emergency" aria-labelledby="emgTitle"><div class="container">
+<p class="emg-eyebrow">EMERGENCY GUIDE</p>
+<h2 class="emg-title" id="emgTitle">親人剛臨終，現在怎麼辦？</h2>
+<p class="emg-sub">別慌，只要照著這 3 個步驟，一步一步來就好。</p>
+<div class="emg-steps">
+<article class="emg-step s1"><span class="n" aria-hidden="true">1</span><div class="k">步驟 1</div><h3>先深呼吸，安心陪伴道別</h3><p>剛往生時，遺體可原地停留 1～2 小時，讓至親好好道別，不必慌張急著推走。</p></article>
+<article class="emg-step s2"><span class="n" aria-hidden="true">2</span><div class="k">步驟 2</div><h3>禮貌婉拒醫院駐點陌生推銷</h3><p>醫院太平間或病房周邊常有駐點業務主動搭訕，請先禮貌婉拒，避免被層層轉手抽成或強迫消費。</p></article>
+<article class="emg-step s3"><span class="n" aria-hidden="true">3</span><div class="k">步驟 3</div><h3>一鍵聯繫安誠專人接手</h3><p>由安誠「專屬禮儀顧問」全程透明協助接體與後續安排，您只要按下按鈕，其餘交給我們。</p>
+<div class="emg-btns"><a class="btn btn-urgent" href="contact.html">前往 24H 緊急聯繫專區</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>加入官方 LINE 立即諮詢</a></div></article>
+</div></div></section>
 
 <section id="about"><div class="container"><p class="eyebrow">OUR PROMISES</p><h2 class="section-title reveal">以誠相伴・三大核心承諾</h2>
 <p class="section-desc reveal">面對至親離世，家屬最需要的是安心。我們以誠信為本，用專業與溫度，陪您走過每一個重要時刻。</p>
@@ -130,7 +168,7 @@ section{padding:88px 0}
 <p class="addr">登記地址：新北市板橋區海山路31號<br>台北服務處暨金誠金香舖：台北市大同區延平北路四段69號</p>
 <div class="book-actions"><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 諮詢</a><a class="btn btn-outline" href="contact.html">完整聯絡與交通資訊 →</a></div></div>
 
-<div class="form-card reveal"><h3>線上預約諮詢</h3><p class="hint">我們會依您留下的方式回覆，請放心填寫。</p>
+<div class="form-card reveal"><h3>線上預約諮詢</h3><div class="care-box" role="note"><p>※ 不方便打字沒關係，直接點擊加入官方 LINE 傳送語音訊息或來電，專人為您說明。</p><a class="btn btn-line care-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>加入官方 LINE</a></div><p class="hint">我們會依您留下的方式回覆，請放心填寫。</p>
 <p class="notice">※ 若有緊急接體與即時協助需求，請直接前往<a href="contact.html">聯絡我們</a>或加入<a href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer">官方 LINE</a> 聯繫。</p>
 <form id="bookingForm" novalidate>
 <div class="hp" aria-hidden="true"><label for="website">請勿填寫此欄位</label><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
