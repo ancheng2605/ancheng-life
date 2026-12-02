@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>公立殯葬規費基準｜安誠生命禮儀</title>
-<meta name="description" content="整理台北市、新北市、基隆市、新竹市、新竹縣公立殯儀館與火化場的收費項目、計價方式與設籍市民優惠查驗重點，並提供各地官方規費公告連結與家屬實支實付須知。">
+<meta name="description" content="整理台北市、新北市、基隆市、新竹市、新竹縣公立殯儀館與火化場的規費項目總表、計價方式、設籍市民優惠查驗重點，並提供各地官方規費公告連結與家屬實報實銷須知。">
 <style>
 :root{--navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;--green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;--radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -17,44 +17,62 @@ section{padding:80px 0}
 .section-title{text-align:center;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
 .section-title:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
 .section-desc{text-align:center;color:var(--muted);max-width:660px;margin:18px auto 0;font-family:var(--sans);font-size:.96rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-family:var(--sans);font-size:.95rem;font-weight:500;letter-spacing:.05em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;min-height:48px;border-radius:999px;font-family:var(--sans);font-size:.95rem;font-weight:500;letter-spacing:.05em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
 .btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#a3864f;transform:translateY(-2px)}
 .btn-line{background:var(--green);color:#fff;border-color:var(--gold)}.btn-line:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-share{background:var(--green);color:#fff;border-color:var(--gold);min-height:48px;font-weight:600}
+.btn-share:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-share .ac-line-logo{width:24px;height:21px;flex:none;display:block}
 
-.page-hero{padding:118px 0 64px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.78),rgba(36,48,60,.9)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover,#24303C}
+.page-hero{padding:118px 0 64px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.78),rgba(36,48,60,.9)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover,#24303C;position:relative}
 .crumb{font-family:var(--sans);font-size:.86rem;letter-spacing:.06em;color:#c9cfd5;margin-bottom:26px}
 .crumb a{color:var(--gold-soft)}.crumb a:hover{text-decoration:underline}.crumb span{margin:0 8px;color:#8c97a1}
 .page-hero .eyebrow{color:var(--gold-soft)}
 .page-hero h1{font-size:clamp(1.9rem,4.4vw,2.8rem);letter-spacing:.14em;font-weight:600}
 .page-hero h1:after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
 .page-hero .lead{font-family:var(--sans);color:#e9e6de;max-width:620px;margin:16px auto 0;letter-spacing:.06em}
-.print-top{position:absolute;top:84px;right:4%}
+.hero-actions,.action-pair{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-actions{margin-top:30px}
 .btn-ghost{background:transparent;color:#fff;border-color:var(--gold-soft)}.btn-ghost:hover{background:var(--gold);border-color:var(--gold)}
 .btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}.btn-navy:hover{background:var(--navy-deep);transform:translateY(-2px)}
 .btn-out{background:#fff;color:var(--navy);border-color:var(--gold)}.btn-out:hover{background:var(--gold);color:#fff;transform:translateY(-2px)}
-.page-hero{position:relative}
+
 .intro{background:#fff}
 .notice{max-width:860px;margin:34px auto 0;background:var(--cream);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:22px 26px;font-family:var(--sans);font-size:.94rem;color:var(--text)}
 .notice b{color:var(--navy)}
-.jump{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px}
-.jump a{font-family:var(--sans);font-size:.9rem;padding:8px 20px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);background:#fff;transition:.3s}
+.notice a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.jump{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.jump a{display:inline-flex;align-items:center;min-height:48px;font-family:var(--sans);font-size:.9rem;padding:8px 20px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);background:#fff;transition:.3s}
 .jump a:hover{background:var(--gold);color:#fff}
-.city{padding:56px 0 0}
-.city:last-of-type{padding-bottom:80px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px;margin-top:0}
+
+.block{padding:64px 0 0}
+.block:last-of-type{padding-bottom:80px}
+.block-tag{font-family:var(--sans);display:inline-block;background:var(--navy);color:var(--gold-soft);font-size:.8rem;letter-spacing:.2em;padding:4px 14px;border-radius:999px;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px}
 .card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin-bottom:6px}
 .card-head h2{font-size:1.4rem;color:var(--navy);letter-spacing:.08em}
-.card-head .idx{font-family:var(--sans);color:var(--gold);letter-spacing:.3em;font-size:.78rem}
 .facility{font-family:var(--sans);color:var(--muted);font-size:.92rem;margin-bottom:18px}
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.93rem;min-width:640px}
+.swipe-tip{display:none;font-family:var(--sans);font-size:.82rem;color:var(--muted);margin-bottom:8px}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.93rem;min-width:900px}
 th,td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
 th{background:var(--navy);color:#fff;font-weight:500;letter-spacing:.06em;white-space:nowrap}
 tbody tr:nth-child(even){background:var(--cream)}
 td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 .card-note{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin-top:14px}
-.card-act{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.card-act small{font-family:var(--sans);color:var(--muted);font-size:.82rem}
+.card-note b{color:var(--navy)}
+.table-actions{margin-top:24px}
+
+.city-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.city-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px}
+.city-card .idx{font-family:var(--sans);color:var(--gold);letter-spacing:.3em;font-size:.78rem}
+.city-card h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;margin:2px 0 4px}
+.city-card .facility{margin-bottom:12px;font-size:.88rem}
+.city-card .tip-label{font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;color:var(--gold);margin-bottom:4px}
+.city-card .tip{font-family:var(--sans);font-size:.92rem;color:var(--text);flex:1}
+.city-card .src{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:14px 0 14px}
+.city-card .btn{width:100%}
+
 .must{background:var(--cream)}
 .must-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:44px}
 .must-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
@@ -62,29 +80,21 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 .must-item p{font-family:var(--sans);color:var(--muted);font-size:.92rem}
 .bottom-print{text-align:center;margin-top:40px}
 
-.cta{background:var(--navy);color:#fff;text-align:center}
-.cta .container{display:flex;flex-direction:column;align-items:center;text-align:center}
-.cta .eyebrow,.cta .section-title,.cta .section-desc{width:100%;text-align:center}
-.cta .section-title{color:#fff}
-.cta .section-title:after{margin-left:auto;margin-right:auto}
-.cta p{font-family:var(--sans);color:#d7dce0;max-width:620px;margin:18px auto 0;text-align:center}
-.cta-actions{margin-top:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;width:100%}
-.cta-actions .btn{width:100%;max-width:340px;height:52px;padding:0 20px;margin:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;line-height:1}
-.cta-actions .btn .ac-line-logo{width:24px;height:21px;flex:none;display:block}
-@media(min-width:640px){.cta-actions{flex-direction:row}.cta-actions .btn{width:208px}}
 @media(max-width:960px){
- .print-top{position:static;margin-top:22px}
- .card{padding:24px 18px}.must-grid{grid-template-columns:1fr}
- .card-act .btn{width:100%}
+ section{padding:60px 0}.page-hero{padding:104px 0 52px}
+ .card{padding:24px 18px}.must-grid,.city-grid{grid-template-columns:1fr}
+ .swipe-tip{display:block}
+ .hero-actions .btn,.action-pair .btn{width:100%;max-width:340px}
 }
 @media print{
- #global-header,#global-footer,#global-mobile-bar,.print-top,.bottom-print,.jump,.cta,.card-act .btn,.ac-top,#ac-top{display:none!important}
- body{background:#fff}.reveal{opacity:1!important;transform:none!important}
+ #global-header,#global-footer,#global-mobile-bar,.hero-actions,.action-pair,.bottom-print,.jump,.swipe-tip,.city-card .btn,#ac-top,.ac-top{display:none!important}
+ body{background:#fff}
  section{padding:18px 0!important}.page-hero{padding:10px 0!important;background:#fff!important;color:#000!important}
  .page-hero h1,.page-hero .lead,.crumb,.crumb a{color:#000!important}
- .card{box-shadow:none;break-inside:avoid;padding:14px}
+ .card,.city-card{box-shadow:none;break-inside:avoid;padding:14px}
+ .city-grid{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
  th{background:#eee!important;color:#000!important;-webkit-print-color-adjust:exact}
- table{min-width:0;font-size:.8rem}
+ table{min-width:0;font-size:.78rem}
 }
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ln" viewBox="0 0 32 28"><ellipse cx="16" cy="12.5" rx="14.5" ry="11" fill="#fff"/><path d="M9.5 20.5 L8 27 L16.5 22.5 Z" fill="#fff"/><text x="16" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.6" font-weight="900" letter-spacing="-.2" fill="#1f4d39">LINE</text></symbol></svg>
@@ -93,105 +103,110 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 
 <main>
 <section class="page-hero"><div class="container">
-<button type="button" class="btn btn-ghost print-top" data-print>🖨 列印規費基準表</button>
 <nav class="crumb" aria-label="麵包屑導覽"><a href="index.html">安誠生命禮儀</a><span>&gt;</span><a href="services.html">禮儀服務</a><span>&gt;</span>公立殯葬規費</nav>
 <div class="eyebrow">PUBLIC FEES</div>
 <h1>公立殯葬規費基準</h1>
 <p class="lead">台北市、新北市、基隆市、新竹市、新竹縣｜公立殯儀館與火化場收費項目整理</p>
+<div class="hero-actions">
+<button type="button" class="btn btn-ghost" onclick="safePrintPage()">🖨 列印本頁</button>
+<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
+</div>
 </div></section>
 
 <section class="intro"><div class="container">
 <div class="eyebrow">HOW TO READ</div>
 <h2 class="section-title">先看懂規費，再安心做決定</h2>
-<p class="section-desc">公立設施的規費由各地政府公告，並會依法規修正調整。以下依五個服務地區整理收費項目、計價方式與設籍優惠的查驗重點，協助家屬事先掌握預算脈絡。</p>
-<div class="notice reveal"><b>重要提醒：</b>本頁不列示固定金額，避免因公告調整而造成誤差。各項實際金額、優惠對象與受理期程，請點選各地「官方規費公告查驗按鈕」確認最新版本；如需協助比對，歡迎由專屬禮儀顧問為您說明。</div>
-<div class="jump" aria-label="快速前往"><a href="#tpe">台北市</a><a href="#ntpc">新北市</a><a href="#kl">基隆市</a><a href="#hc">新竹市</a><a href="#hsz">新竹縣</a></div>
+<p class="section-desc">公立設施的規費由各地政府公告，並會依法規修正調整。以下先以一張總表說明核心規費項目與查驗重點，再提供五個地區的專屬提醒與官方公告連結，協助家屬事先掌握預算脈絡。</p>
+<div class="notice"><b>重要提醒：</b>本頁不列示固定金額，避免因公告調整而造成誤差。各項實際金額、優惠對象與受理期程，請點選各地「官方規費公告查驗按鈕」確認最新版本；如需協助比對，歡迎<a href="contact.html">聯絡我們</a>，由專屬禮儀顧問為您說明。</div>
+<div class="jump" aria-label="快速前往"><a href="#general">全區通用總表</a><a href="#tpe">台北市</a><a href="#ntpc">新北市</a><a href="#kl">基隆市</a><a href="#hc">新竹市</a><a href="#hsz">新竹縣</a></div>
 </div></section>
 
-<section class="city" id="tpe"><div class="container"><div class="card reveal">
-<div class="card-head"><div><div class="idx">01</div><h2>臺北市</h2></div></div>
-<p class="facility">適用設施：臺北市立殯儀館及火化場</p>
-<div class="tbl-wrap"><table><thead><tr><th>收費項目</th><th>計價方式</th><th>設籍市民優惠說明</th><th>查驗重點</th></tr></thead><tbody>
-<tr><td>遺體冷藏費</td><td>依各館公告計價單位（通常按日或時段計）；超過一定天數可能有不同費率</td><td>多數公立館設有設籍市民與非設籍者的差別費率</td><td>核對起算時間、是否含入殮前後使用，以及逾期計費方式</td></tr>
-<tr><td>告別式禮廳費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>常見設籍市民費率較低，須檢附戶籍證明</td><td>核對禮廳等級、使用時數與時段加減價，並先確認可預約場次</td></tr>
-<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>設籍市民通常適用較低費率</td><td>確認所需火化類別，並確認排程與當日須備文件</td></tr>
-<tr><td>環保葬費用</td><td>樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>設籍市民常有免費或減免，名額與期程依官方公告</td><td>確認申請資格、受理期間與是否需先完成火化與預約</td></tr>
-<tr><td>設籍市民優惠</td><td>須符合官方設籍規定（逝者或家屬之一方，依各地規定）</td><td>以戶籍謄本或戶口名簿等文件認定</td><td>辦理前先向官方確認設籍認定標準與應備文件</td></tr>
+<section class="block" id="general"><div class="container"><div class="card">
+<div class="card-head"><div><span class="block-tag">區塊 A</span><h2>北北基＋新竹縣市｜全區通用公立殯儀館規費項目與查驗重點總表</h2></div></div>
+<p class="facility">適用範圍：臺北市、新北市、基隆市、新竹市、新竹縣之公立殯儀館、火化場與納骨／環保葬設施</p>
+<p class="swipe-tip">← 表格可左右滑動查看完整內容 →</p>
+<div class="tbl-wrap"><table><thead><tr><th>規費項目</th><th>計費單位</th><th>實報實銷與單據說明</th><th>市民減免與跨縣市費率提醒</th><th>查驗重點</th></tr></thead><tbody>
+<tr><td>遺體冷藏費</td><td>依各館公告計價單位，通常按日或時段計；超過一定天數可能改採不同費率</td><td>依實際冷藏日數核實計收；繳費後請留存收據，並記下使用起訖時間</td><td>多數公立館對設籍市民（縣民）與非設籍者訂有差別費率；跨縣市使用時，以使用設施所在地的公告為準</td><td>核對起算時間、入殮前後是否計入，以及逾期計費方式</td></tr>
+<tr><td>禮廳租借費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>依實際使用的等級與時數開立收據，時段加減價應可在單據上核對</td><td>設籍者常適用較低費率，須檢附戶籍證明；非設籍者可能適用較高費率</td><td>先確認可預約場次、禮廳等級、使用時數與時段加減價</td></tr>
+<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>以火化場開立的規費收據為憑，與業者另行收取的服務費分開列示</td><td>設籍者通常適用較低費率；跨縣市火化的費率差異，請以該火化場公告為準</td><td>確認火化類別、排程，以及當日應備的許可與證明文件</td></tr>
+<tr><td>靈車／淨身化妝</td><td>靈車多依趟次或里程由業者報價；淨身、化妝依服務項目計價（公立館部分項目另有洗身等規費）</td><td>屬業者服務項目者，應載明於書面契約或報價單，並與政府規費分開列示；實際支出以收據或明細為準</td><td>多屬業者報價項目，通常無市民減免；使用公立館提供的項目時，才依該館公告計費</td><td>比對報價內容（里程、時數、化妝項目），並確認與公立館規費沒有重複計收</td></tr>
+<tr><td>納骨塔／環保葬規費</td><td>納骨位依塔位型式與使用年限；樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>以設施管理單位開立的收據為準，並確認是否含管理費與使用年限</td><td>設籍市民常有免費或減免，名額與期程依官方公告；非設籍者可能不適用或需另行收費</td><td>確認申請資格、受理期間，以及是否須先完成火化與預約</td></tr>
 </tbody></table></div>
-<p class="card-note">禮廳依等級以小時計價，並有原價日、減價日、加價日之區分；實際金額請以公告為準。 本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
-<div class="card-act"><a class="btn btn-out" href="https://mso.gov.taipei/Content_List.aspx?n=33A1F4DB0C99861D" target="_blank" rel="noopener noreferrer">查驗臺北市官方規費公告 ↗</a><small>前往：臺北市殯葬管理處（官方「收費基準」頁）</small></div>
+<p class="card-note"><b>設籍優惠通則：</b>須符合官方設籍規定（逝者或家屬之一方，依各地規定），並以戶籍謄本或戶口名簿等文件認定；辦理前請先向官方確認認定標準與應備文件。本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
+<div class="action-pair table-actions">
+<button type="button" class="btn btn-navy" onclick="safePrintPage()">🖨 列印本頁</button>
+<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
+</div>
 </div></div></section>
-<section class="city" id="ntpc"><div class="container"><div class="card reveal">
-<div class="card-head"><div><div class="idx">02</div><h2>新北市</h2></div></div>
-<p class="facility">適用設施：新北市公立殯儀館及火化場</p>
-<div class="tbl-wrap"><table><thead><tr><th>收費項目</th><th>計價方式</th><th>設籍市民優惠說明</th><th>查驗重點</th></tr></thead><tbody>
-<tr><td>遺體冷藏費</td><td>依各館公告計價單位（通常按日或時段計）；超過一定天數可能有不同費率</td><td>多數公立館設有設籍市民與非設籍者的差別費率</td><td>核對起算時間、是否含入殮前後使用，以及逾期計費方式</td></tr>
-<tr><td>告別式禮廳費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>常見設籍市民費率較低，須檢附戶籍證明</td><td>核對禮廳等級、使用時數與時段加減價，並先確認可預約場次</td></tr>
-<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>設籍市民通常適用較低費率</td><td>確認所需火化類別，並確認排程與當日須備文件</td></tr>
-<tr><td>環保葬費用</td><td>樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>設籍市民常有免費或減免，名額與期程依官方公告</td><td>確認申請資格、受理期間與是否需先完成火化與預約</td></tr>
-<tr><td>設籍市民優惠</td><td>須符合官方設籍規定（逝者或家屬之一方，依各地規定）</td><td>以戶籍謄本或戶口名簿等文件認定</td><td>辦理前先向官方確認設籍認定標準與應備文件</td></tr>
-</tbody></table></div>
-<p class="card-note">新北市另訂有公立殯儀館設施及服務收費標準，請於官網查詢現行版本。 本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
-<div class="card-act"><a class="btn btn-out" href="https://www.mso.ntpc.gov.tw/index.jsp" target="_blank" rel="noopener noreferrer">查驗新北市官方規費公告 ↗</a><small>前往：新北市政府殯葬管理處（官方網站首頁）</small></div>
-</div></div></section>
-<section class="city" id="kl"><div class="container"><div class="card reveal">
-<div class="card-head"><div><div class="idx">03</div><h2>基隆市</h2></div></div>
-<p class="facility">適用設施：基隆市立殯儀館及火化場</p>
-<div class="tbl-wrap"><table><thead><tr><th>收費項目</th><th>計價方式</th><th>設籍市民優惠說明</th><th>查驗重點</th></tr></thead><tbody>
-<tr><td>遺體冷藏費</td><td>依各館公告計價單位（通常按日或時段計）；超過一定天數可能有不同費率</td><td>多數公立館設有設籍市民與非設籍者的差別費率</td><td>核對起算時間、是否含入殮前後使用，以及逾期計費方式</td></tr>
-<tr><td>告別式禮廳費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>常見設籍市民費率較低，須檢附戶籍證明</td><td>核對禮廳等級、使用時數與時段加減價，並先確認可預約場次</td></tr>
-<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>設籍市民通常適用較低費率</td><td>確認所需火化類別，並確認排程與當日須備文件</td></tr>
-<tr><td>環保葬費用</td><td>樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>設籍市民常有免費或減免，名額與期程依官方公告</td><td>確認申請資格、受理期間與是否需先完成火化與預約</td></tr>
-<tr><td>設籍市民優惠</td><td>須符合官方設籍規定（逝者或家屬之一方，依各地規定）</td><td>以戶籍謄本或戶口名簿等文件認定</td><td>辦理前先向官方確認設籍認定標準與應備文件</td></tr>
-</tbody></table></div>
-<p class="card-note">請由官網「快速查詢」或「訊息公告」取得最新收費資訊。 本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
-<div class="card-act"><a class="btn btn-out" href="https://www.klms.klcg.gov.tw/" target="_blank" rel="noopener noreferrer">查驗基隆市官方規費公告 ↗</a><small>前往：基隆市立殯葬管理所（官方網站首頁）</small></div>
-</div></div></section>
-<section class="city" id="hc"><div class="container"><div class="card reveal">
-<div class="card-head"><div><div class="idx">04</div><h2>新竹市</h2></div></div>
-<p class="facility">適用設施：新竹市殯儀館及火化場（羽化館）</p>
-<div class="tbl-wrap"><table><thead><tr><th>收費項目</th><th>計價方式</th><th>設籍市民優惠說明</th><th>查驗重點</th></tr></thead><tbody>
-<tr><td>遺體冷藏費</td><td>依各館公告計價單位（通常按日或時段計）；超過一定天數可能有不同費率</td><td>多數公立館設有設籍市民與非設籍者的差別費率</td><td>核對起算時間、是否含入殮前後使用，以及逾期計費方式</td></tr>
-<tr><td>告別式禮廳費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>常見設籍市民費率較低，須檢附戶籍證明</td><td>核對禮廳等級、使用時數與時段加減價，並先確認可預約場次</td></tr>
-<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>設籍市民通常適用較低費率</td><td>確認所需火化類別，並確認排程與當日須備文件</td></tr>
-<tr><td>環保葬費用</td><td>樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>設籍市民常有免費或減免，名額與期程依官方公告</td><td>確認申請資格、受理期間與是否需先完成火化與預約</td></tr>
-<tr><td>設籍市民優惠</td><td>須符合官方設籍規定（逝者或家屬之一方，依各地規定）</td><td>以戶籍謄本或戶口名簿等文件認定</td><td>辦理前先向官方確認設籍認定標準與應備文件</td></tr>
-</tbody></table></div>
-<p class="card-note">火化場稱為羽化館；規費標準表由市府殯葬管理所公布。 本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
-<div class="card-act"><a class="btn btn-out" href="https://dep-hcfaa.hccg.gov.tw/ch/home.jsp?id=218&parentpath=0%2C22" target="_blank" rel="noopener noreferrer">查驗新竹市官方規費公告 ↗</a><small>前往：新竹市殯葬管理所（官方「規費標準表」頁）</small></div>
-</div></div></section>
-<section class="city" id="hsz"><div class="container"><div class="card reveal">
-<div class="card-head"><div><div class="idx">05</div><h2>新竹縣</h2></div></div>
-<p class="facility">適用設施：新竹縣各鄉鎮市公所所屬殯儀館及火化設施</p>
-<div class="tbl-wrap"><table><thead><tr><th>收費項目</th><th>計價方式</th><th>設籍市民優惠說明</th><th>查驗重點</th></tr></thead><tbody>
-<tr><td>遺體冷藏費</td><td>依各館公告計價單位（通常按日或時段計）；超過一定天數可能有不同費率</td><td>多數公立館設有設籍縣民與非設籍者的差別費率</td><td>核對起算時間、是否含入殮前後使用，以及逾期計費方式</td></tr>
-<tr><td>告別式禮廳費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>常見設籍縣民費率較低，須檢附戶籍證明</td><td>核對禮廳等級、使用時數與時段加減價，並先確認可預約場次</td></tr>
-<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>設籍縣民通常適用較低費率</td><td>確認所需火化類別，並確認排程與當日須備文件</td></tr>
-<tr><td>環保葬費用</td><td>樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>設籍縣民常有免費或減免，名額與期程依官方公告</td><td>確認申請資格、受理期間與是否需先完成火化與預約</td></tr>
-<tr><td>設籍縣民優惠</td><td>須符合官方設籍規定（逝者或家屬之一方，依各地規定）</td><td>以戶籍謄本或戶口名簿等文件認定</td><td>辦理前先向官方確認設籍認定標準與應備文件</td></tr>
-</tbody></table></div>
-<p class="card-note">新竹縣殯葬設施多由各鄉鎮市公所管理，收費與設籍優惠可能因鄉鎮而異，請向民政處或該公所確認。 本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
-<div class="card-act"><a class="btn btn-out" href="https://www.hchg.gov.tw/" target="_blank" rel="noopener noreferrer">查驗新竹縣官方規費公告 ↗</a><small>前往：新竹縣政府民政處（官方網站首頁）</small></div>
-</div></div></section>
+
+<section class="block" id="cities"><div class="container">
+<div class="eyebrow">LOCAL NOTES</div>
+<h2 class="section-title">區塊 B｜5 縣市專屬提醒與官方規費公告</h2>
+<p class="section-desc">各縣市設施與做法略有差異，以下整理各自的查驗提醒，並附上官方殯葬管理單位的規費查詢連結。</p>
+<div class="city-grid">
+
+<article class="city-card" id="tpe">
+<div class="idx">01</div><h3>臺北市</h3>
+<p class="facility">臺北市立殯儀館及火化場</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">禮廳依等級以小時計價，並有原價日、減價日、加價日之分，建議先確認可預約場次與使用時段；火化亦須確認排程與當日備文。</p>
+<p class="src">前往：臺北市殯葬管理處（官方「收費基準」頁）</p>
+<a class="btn btn-out" href="https://mso.gov.taipei/Content_List.aspx?n=33A1F4DB0C99861D" target="_blank" rel="noopener noreferrer">查驗臺北市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="ntpc">
+<div class="idx">02</div><h3>新北市</h3>
+<p class="facility">新北市公立殯儀館及火化場</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">新北市推廣環保葬，樹葬、花葬、海葬的名額與受理期程請留意官方公告；另訂有公立殯儀館設施及服務收費標準，請查詢現行版本。</p>
+<p class="src">前往：新北市政府殯葬管理處（官方網站首頁）</p>
+<a class="btn btn-out" href="https://www.mso.ntpc.gov.tw/index.jsp" target="_blank" rel="noopener noreferrer">查驗新北市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="kl">
+<div class="idx">03</div><h3>基隆市</h3>
+<p class="facility">基隆市立殯儀館及火化場</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">外縣市（非設籍）使用時，火化與冷藏等規費可能與設籍市民有費率差異，請先確認戶籍認定標準；最新收費請由官網「快速查詢」或「訊息公告」取得。</p>
+<p class="src">前往：基隆市立殯葬管理所（官方網站首頁）</p>
+<a class="btn btn-out" href="https://www.klms.klcg.gov.tw/" target="_blank" rel="noopener noreferrer">查驗基隆市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="hc">
+<div class="idx">04</div><h3>新竹市</h3>
+<p class="facility">新竹市殯儀館及火化場（羽化館）</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">火化場稱為羽化館；規費標準表由市府殯葬管理所公布，設籍優惠與使用規定請以公告為準，辦理前先備齊戶籍相關文件。</p>
+<p class="src">前往：新竹市殯葬管理所（官方「規費標準表」頁）</p>
+<a class="btn btn-out" href="https://dep-hcfaa.hccg.gov.tw/ch/home.jsp?id=218&amp;parentpath=0%2C22" target="_blank" rel="noopener noreferrer">查驗新竹市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="hsz">
+<div class="idx">05</div><h3>新竹縣</h3>
+<p class="facility">新竹縣各鄉鎮市公所所屬殯儀館及火化設施</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">殯葬設施多由各鄉鎮市公所管理，收費與設籍縣民優惠可能因鄉鎮而異，請向縣府民政處或該公所確認適用的公立設施規定。</p>
+<p class="src">前往：新竹縣政府民政處（官方網站首頁）</p>
+<a class="btn btn-out" href="https://www.hchg.gov.tw/" target="_blank" rel="noopener noreferrer">查驗新竹縣官方規費公告 ↗</a>
+</article>
+
+</div>
+</div></section>
 
 <section class="must"><div class="container">
 <div class="eyebrow">BEFORE YOU PAY</div>
-<h2 class="section-title">家屬實支實付須知</h2>
+<h2 class="section-title">家屬實報實銷須知</h2>
 <p class="section-desc">公立設施規費屬政府公告收費，費用應依實際使用項目與數量核實計算。</p>
 <div class="must-grid">
-<div class="must-item reveal"><h3>公立規費照實收取</h3><p>規費依官方公告基準收取，並以實際使用的項目、日數與時段為準，家屬可要求核對明細。</p></div>
-<div class="must-item reveal"><h3>代辦與規費分開列示</h3><p>專業禮儀服務團隊如協助代辦申請，政府規費與服務費用應分別載明，並以收據或繳費憑證為依據。</p></div>
-<div class="must-item reveal"><h3>文件先備齊</h3><p>設籍優惠通常需戶籍相關證明，請事先確認應備文件，避免因缺件而改按一般費率計算。</p></div>
-<div class="must-item reveal"><h3>公告可能調整</h3><p>規費與優惠辦法會隨法規修正更新。建議於預約或繳費前，再次到官方網站確認現行版本。</p></div>
+<div class="must-item"><h3>公立規費照實收取</h3><p>規費依官方公告基準收取，並以實際使用的項目、日數與時段為準，家屬可要求核對明細。</p></div>
+<div class="must-item"><h3>代辦與規費分開列示</h3><p>專業禮儀服務團隊如協助代辦申請，政府規費與服務費用應分別載明，並以收據或繳費憑證為依據。</p></div>
+<div class="must-item"><h3>文件先備齊</h3><p>設籍優惠通常需戶籍相關證明，請事先確認應備文件，避免因缺件而改按一般費率計算。</p></div>
+<div class="must-item"><h3>公告可能調整</h3><p>規費與優惠辦法會隨法規修正更新。建議於預約或繳費前，再次到官方網站確認現行版本。</p></div>
 </div>
-<div class="bottom-print"><button type="button" class="btn btn-navy" data-print>🖨 列印規費基準表</button></div>
-</div></section>
-
-<section class="cta"><div class="container">
-<div class="eyebrow" style="color:var(--gold-soft)">CONTACT</div>
-<h2 class="section-title">需要有人陪您一起核對？</h2>
-<p>我們的專屬禮儀顧問，可依您的地區與需求，協助說明公立設施的使用流程與費用項目，並提供生前禮儀諮詢。</p>
-<div class="cta-actions"><a class="btn btn-gold" href="contact.html">前往聯絡我們</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 諮詢</a></div>
+<div class="bottom-print action-pair">
+<button type="button" class="btn btn-navy" onclick="safePrintPage()">🖨 列印本頁</button>
+<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
+</div>
 </div></section>
 </main>
 
@@ -199,11 +214,4 @@ td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
 <div id="global-mobile-bar"></div>
 
 <script src="common.js"></script>
-<script>
-(function(){
- document.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.safePrintPage();});});
- const items=document.querySelectorAll('.reveal');
- if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});items.forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}else{items.forEach(el=>el.classList.add('show'))}
-})();
-</script>
 </body></html>
