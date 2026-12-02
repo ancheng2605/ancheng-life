@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>治喪費用試算｜安誠生命禮儀</title>
-<meta name="description" content="安誠生命禮儀治喪費用試算：依縣市、設籍、宗教、靈位安置與告別式規模即時概算預算區間，並提供業者報價比對與政府規費加總。">
+<title>公立殯葬規費基準｜安誠生命禮儀</title>
+<meta name="description" content="整理台北市、新北市、基隆市、新竹市、新竹縣公立殯儀館與火化場的規費項目總表、計價方式、設籍市民優惠查驗重點，並提供各地官方規費公告連結與家屬實報實銷須知。">
 <style>
 :root{--navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;--green:#2D6A4F;--green-deep:#25583f;--text:#2c3640;--muted:#6b7580;--line:#e6e1d6;--radius:14px;--shadow:0 12px 36px rgba(36,48,60,.10);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -17,191 +17,186 @@ section{padding:80px 0}
 .section-title{text-align:center;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
 .section-title:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
 .section-desc{text-align:center;color:var(--muted);max-width:660px;margin:18px auto 0;font-family:var(--sans);font-size:.96rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-family:var(--sans);font-size:.95rem;font-weight:500;letter-spacing:.05em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;min-height:48px;border-radius:999px;font-family:var(--sans);font-size:.95rem;font-weight:500;letter-spacing:.05em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
 .btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#a3864f;transform:translateY(-2px)}
 .btn-line{background:var(--green);color:#fff;border-color:var(--gold)}.btn-line:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-share{background:var(--green);color:#fff;border-color:var(--gold);min-height:48px;font-weight:600}
+.btn-share:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-share .ac-line-logo{width:24px;height:21px;flex:none;display:block}
 
-.page-hero{padding:118px 0 64px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.78),rgba(36,48,60,.9)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover,#24303C}
+.page-hero{padding:118px 0 64px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(26,35,45,.78),rgba(36,48,60,.9)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover,#24303C;position:relative}
 .crumb{font-family:var(--sans);font-size:.86rem;letter-spacing:.06em;color:#c9cfd5;margin-bottom:26px}
 .crumb a{color:var(--gold-soft)}.crumb a:hover{text-decoration:underline}.crumb span{margin:0 8px;color:#8c97a1}
 .page-hero .eyebrow{color:var(--gold-soft)}
 .page-hero h1{font-size:clamp(1.9rem,4.4vw,2.8rem);letter-spacing:.14em;font-weight:600}
 .page-hero h1:after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
 .page-hero .lead{font-family:var(--sans);color:#e9e6de;max-width:620px;margin:16px auto 0;letter-spacing:.06em}
-#calc .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:22px}
-#calc .tab{font:inherit;font-weight:500;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:10px 16px;cursor:pointer;margin-bottom:-1px}
-#calc .tab[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
-#calc :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#calc h2{font-family:var(--serif);font-size:20px;margin:0 0 6px}
-#calc .lead{color:var(--muted);margin:0 0 20px;max-width:62ch}
-#calc .est{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:32px;align-items:start}
-#calc .q{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px 20px;padding:18px 0;border-top:1px solid var(--line)}
-#calc .q:first-child{border-top:0;padding-top:0}
-#calc .q>label,#calc .q>.ql{font-weight:700}
-#calc .q .note{grid-column:2;color:var(--muted);font-size:13px;margin:0}
-#calc .opts{display:flex;flex-wrap:wrap;gap:8px}
-#calc .opt{position:relative}
-#calc .opt input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
-#calc .opt span{display:block;padding:7px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);cursor:pointer}
-#calc .opt input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
-#calc .opt input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
-#calc .opt input:disabled+span{opacity:.4;cursor:not-allowed}
-#calc .stepper{display:inline-flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
-#calc .stepper button{font:inherit;border:0;background:none;color:var(--fg);width:36px;height:36px;cursor:pointer;font-size:18px}
-#calc .stepper output{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
-#calc .linkbtn{font:inherit;background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:0;justify-self:start}
-#calc .result{position:sticky;top:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
-#calc .result .cap{font-size:13px;color:var(--muted)}
-#calc .range{font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.4vw,34px);line-height:1.2;font-variant-numeric:tabular-nums;margin:4px 0 2px;color:var(--accent)}
-#calc .range small{font-size:.5em;font-weight:500;color:var(--muted)}
-#calc .split{display:flex;gap:16px;font-size:13px;color:var(--muted);margin:10px 0 16px;flex-wrap:wrap}
-#calc .split b{color:var(--fg);font-variant-numeric:tabular-nums}
-#calc .bars{display:grid;gap:10px;margin:0;padding:0;list-style:none}
-#calc .bars li{display:grid;gap:3px}
-#calc .bars .t{display:flex;justify-content:space-between;gap:8px;font-size:13px}
-#calc .bars .t span:last-child{font-variant-numeric:tabular-nums;color:var(--muted)}
-#calc .track{height:8px;background:var(--accent-soft);border-radius:4px;position:relative;overflow:hidden}
-#calc .track i{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:4px 0 0 4px}
-#calc .track b{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--accent) 35%,var(--accent-soft))}
-#calc details.more{margin-top:14px;font-size:13px}
-#calc details.more summary{cursor:pointer;color:var(--accent)}
-#calc .lines{width:100%;border-collapse:collapse;margin-top:8px}
-#calc .lines td{padding:4px 0;border-bottom:1px solid var(--line);vertical-align:top}
-#calc .lines td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-#calc .lines td:nth-child(2){padding:4px 8px;color:var(--muted);font-size:12px}
-#calc .hint{font-size:13px;color:var(--muted);margin:14px 0 0}
-#calc .cmpbox{grid-column:1/-1;margin-top:8px}
-#calc .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
-#calc table.grid{border-collapse:collapse;width:100%;font-size:14px}
-#calc table.grid th,#calc table.grid td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-#calc table.grid th{font-size:12px;letter-spacing:.06em;color:var(--muted);background:var(--bg);white-space:nowrap}
-#calc table.grid td.n,#calc table.grid th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-#calc tr.sel td{background:var(--accent-soft)}
-#calc .sumbar{display:none}
-#calc .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:20px}
-#calc .kpi{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
-#calc .kpi .cap{font-size:12px;color:var(--muted)}
-#calc .kpi .v{font-family:var(--serif);font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
-#calc .kpi.main{border-color:var(--accent);background:var(--accent-soft)}
-#calc .toolbar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:18px}
-#calc .toolbar label{display:flex;gap:8px;align-items:center;font-weight:500}
-#calc select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg)}
-#calc .btn{font:inherit;padding:7px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);cursor:pointer}
-#calc .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
-#calc .btn.warn{border-color:var(--bad);color:var(--bad)}
-#calc .sec{margin-bottom:14px}
-#calc .sec>summary{cursor:pointer;display:flex;justify-content:space-between;gap:12px;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-weight:700}
-#calc .sec[open]>summary{border-bottom-left-radius:0;border-bottom-right-radius:0}
-#calc .sec>summary span:last-child{font-variant-numeric:tabular-nums;font-weight:500;color:var(--muted)}
-#calc .sec .tblwrap{border-top:0;border-radius:0 0 8px 8px}
-#calc .sec table.grid{min-width:880px}
-#calc .sec table.grid td:first-child{min-width:210px}
-#calc input.in{font:inherit;width:84px;padding:4px 6px;text-align:right;border:1px solid var(--line);border-radius:4px;background:var(--field);color:var(--field-fg);font-variant-numeric:tabular-nums}
-#calc input.in.w{width:110px}
-#calc .sub{display:block;font-size:12px;color:var(--muted);line-height:1.45;max-width:34ch}
-#calc .badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;white-space:nowrap}
-#calc .b-hi{background:var(--bad-bg);color:var(--bad)}
-#calc .b-in{background:var(--good-bg);color:var(--good)}
-#calc .b-lo{background:var(--info-bg);color:var(--info)}
-#calc .b-na{background:var(--warn-bg);color:var(--warn)}
-#calc .tot td{font-weight:700;background:var(--bg)}
-#calc .notes{margin:28px 0 0;padding:16px 18px;background:var(--warn-bg);color:var(--fg);border-radius:8px;font-size:13px}
-#calc .notes ul{margin:6px 0 0;padding-left:1.2em}
-#calc .copyarea{width:100%;height:120px;margin-top:8px;font:12px/1.4 monospace;background:var(--surface);color:var(--fg);border:1px solid var(--line)}
-@media (max-width:900px){#calc .est{grid-template-columns:minmax(0,1fr)}
-#calc .result{position:static}
-#calc .q{grid-template-columns:minmax(0,1fr)}
-#calc .q .note{grid-column:1}
-body.on-est{padding-bottom:160px}
-#calc .sumbar{display:none}body.on-est #calc .sumbar{display:flex}
-#calc .sumbar{position:fixed;left:0;right:0;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:20;background:var(--accent);color:var(--accent-fg);padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-#calc .sumbar b{font-family:var(--serif);font-size:18px;font-variant-numeric:tabular-nums}}
-
-.page-hero{position:relative}
-.print-top{position:absolute;top:84px;right:4%}
+.hero-actions,.action-pair{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-actions{margin-top:30px}
 .btn-ghost{background:transparent;color:#fff;border-color:var(--gold-soft)}.btn-ghost:hover{background:var(--gold);border-color:var(--gold)}
-.calc-sec{padding:56px 0 80px}
-#calc{--bg:var(--cream);--surface:#fff;--fg:var(--text);--accent:var(--navy);--accent-fg:#fff;--accent-soft:#efe8d8;--field:#fff8e1;--field-fg:#1B365D;
- --good:#2D6A4F;--good-bg:#e3f1e8;--bad:#a1362b;--bad-bg:#f6e1de;--info:#245a8a;--info-bg:#e1ecf6;--warn:#7a5a1e;--warn-bg:#f6efde;font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--text)}
-#calc h2{font-family:var(--serif);color:var(--navy);letter-spacing:.06em}
-#calc .tab{font-family:var(--sans);letter-spacing:.08em}
-#calc .tab[aria-selected="true"]{color:var(--navy);border-bottom-color:var(--gold)}
-#calc .opt input:checked+span{background:var(--navy);border-color:var(--gold)}
-#calc .range{color:var(--navy)}
-#calc .result{border-radius:var(--radius);box-shadow:var(--shadow);top:88px}
-#calc .track i{background:var(--gold)}
-#calc .track b{background:color-mix(in srgb,var(--gold) 35%,#efe8d8)}
-#calc .btn{border-radius:999px;padding:9px 20px;font-size:.9rem;letter-spacing:.04em;gap:0;display:inline-block;border:1px solid var(--line)}
-#calc .btn.pri{background:var(--navy);border-color:var(--navy)}
-#calc .linkbtn,#calc details.more summary,#calc .hint a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold)}
-#calc table.grid th{background:var(--cream)}
-#calc .sumbar{background:var(--navy)}
-.actions-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px;align-items:stretch}
-#calc .actions-row .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 24px;flex:1 1 220px;max-width:340px}
-#calc .actions-row .btn.btn-share{background:var(--green);border-color:var(--gold);color:#fff;font-weight:600}
-#calc .actions-row .btn.btn-share:hover{background:var(--green-deep)}
-#calc .btn-share .ac-line-logo{width:24px;height:21px;flex:none;display:block}
-#calc .result .actions-row .btn{width:100%;text-align:center;background:#fff;border:1px solid var(--gold);color:var(--navy);cursor:pointer}
-#calc .result .actions-row .btn:hover{background:var(--gold);color:#fff}
-.foot-note{margin-top:28px;color:var(--muted);font-size:.82rem;font-family:var(--sans)}
-.cta{background:var(--navy);color:#fff;text-align:center}
-@media(max-width:900px){.print-top{position:static;margin-top:22px}.calc-sec{padding:40px 0 60px}.cta-actions .btn{width:100%;max-width:340px}}
-@media print{
- #global-header,#global-footer,#global-mobile-bar,.print-top,.cta,.tabs,.sumbar,#ac-top,.actions-row,.toolbar .btn,.linkbtn,.stepper button{display:none!important}
- body{background:#fff!important;padding-bottom:0!important}.reveal{opacity:1!important;transform:none!important}
- .page-hero{padding:10px 0!important;background:#fff!important;color:#000!important}.page-hero h1,.page-hero .lead,.page-hero .eyebrow,.crumb,.crumb a{color:#000!important}
- .calc-sec{padding:12px 0}#calc .result{position:static;box-shadow:none}#calc .est{grid-template-columns:1fr}
- #calc .tblwrap{overflow:visible}#calc .sec table.grid{min-width:0}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}.btn-navy:hover{background:var(--navy-deep);transform:translateY(-2px)}
+.btn-out{background:#fff;color:var(--navy);border-color:var(--gold)}.btn-out:hover{background:var(--gold);color:#fff;transform:translateY(-2px)}
+
+.intro{background:#fff}
+.notice{max-width:860px;margin:34px auto 0;background:var(--cream);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:22px 26px;font-family:var(--sans);font-size:.94rem;color:var(--text)}
+.notice b{color:var(--navy)}
+.notice a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.jump{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.jump a{display:inline-flex;align-items:center;min-height:48px;font-family:var(--sans);font-size:.9rem;padding:8px 20px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);background:#fff;transition:.3s}
+.jump a:hover{background:var(--gold);color:#fff}
+
+.block{padding:64px 0 0}
+.block:last-of-type{padding-bottom:80px}
+.block-tag{font-family:var(--sans);display:inline-block;background:var(--navy);color:var(--gold-soft);font-size:.8rem;letter-spacing:.2em;padding:4px 14px;border-radius:999px;margin-bottom:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;margin-bottom:6px}
+.card-head h2{font-size:1.4rem;color:var(--navy);letter-spacing:.08em}
+.facility{font-family:var(--sans);color:var(--muted);font-size:.92rem;margin-bottom:18px}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.swipe-tip{display:none;font-family:var(--sans);font-size:.82rem;color:var(--muted);margin-bottom:8px}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.93rem;min-width:900px}
+th,td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:500;letter-spacing:.06em;white-space:nowrap}
+tbody tr:nth-child(even){background:var(--cream)}
+td:first-child{color:var(--navy);font-weight:600;white-space:nowrap}
+.card-note{font-family:var(--sans);font-size:.88rem;color:var(--muted);margin-top:14px}
+.card-note b{color:var(--navy)}
+
+.city-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.city-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px}
+.city-card .idx{font-family:var(--sans);color:var(--gold);letter-spacing:.3em;font-size:.78rem}
+.city-card h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;margin:2px 0 4px}
+.city-card .facility{margin-bottom:12px;font-size:.88rem}
+.city-card .tip-label{font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;color:var(--gold);margin-bottom:4px}
+.city-card .tip{font-family:var(--sans);font-size:.92rem;color:var(--text);flex:1}
+.city-card .src{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:14px 0 14px}
+.city-card .btn{width:100%}
+
+.must{background:var(--cream)}
+.must-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:44px}
+.must-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+.must-item h3{font-size:1.05rem;color:var(--navy);letter-spacing:.06em;margin-bottom:6px}
+.must-item p{font-family:var(--sans);color:var(--muted);font-size:.92rem}
+
+@media(max-width:960px){
+ section{padding:60px 0}.page-hero{padding:104px 0 52px}
+ .card{padding:24px 18px}.must-grid,.city-grid{grid-template-columns:1fr}
+ .swipe-tip{display:block}
+ .hero-actions .btn,.action-pair .btn{width:100%;max-width:340px}
 }
-
+@media print{
+ #global-header,#global-footer,#global-mobile-bar,.hero-actions,.action-pair,.jump,.swipe-tip,.city-card .btn,#ac-top,.ac-top{display:none!important}
+ body{background:#fff}
+ section{padding:18px 0!important}.page-hero{padding:10px 0!important;background:#fff!important;color:#000!important}
+ .page-hero h1,.page-hero .lead,.crumb,.crumb a{color:#000!important}
+ .card,.city-card{box-shadow:none;break-inside:avoid;padding:14px}
+ .city-grid{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+ th{background:#eee!important;color:#000!important;-webkit-print-color-adjust:exact}
+ table{min-width:0;font-size:.78rem}
+}
 </style></head><body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ln" viewBox="0 0 32 28"><ellipse cx="16" cy="12.5" rx="14.5" ry="11" fill="#fff"/><path d="M9.5 20.5 L8 27 L16.5 22.5 Z" fill="#fff"/><text x="16" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.6" font-weight="900" letter-spacing="-.2" fill="#1f4d39">LINE</text></symbol></svg>
 
 <div id="global-header"></div>
 
 <main>
 <section class="page-hero"><div class="container">
-<button type="button" class="btn btn-ghost print-top" onclick="safePrintPage()">🖨 列印試算表</button>
-<nav class="crumb" aria-label="麵包屑導覽"><a href="index.html">安誠生命禮儀</a><span>&gt;</span><a href="services.html">禮儀服務</a><span>&gt;</span>治喪費用試算</nav>
-<div class="eyebrow">COST ESTIMATE</div>
-<h1>治喪費用試算</h1>
-<p class="lead">喪家概算與業者報價比對，兩種試算一次到位</p>
+<nav class="crumb" aria-label="麵包屑導覽"><a href="index.html">安誠生命禮儀</a><span>&gt;</span><a href="services.html">禮儀服務</a><span>&gt;</span>公立殯葬規費</nav>
+<div class="eyebrow">PUBLIC FEES</div>
+<h1>公立殯葬規費基準</h1>
+<p class="lead">台北市、新北市、基隆市、新竹市、新竹縣｜公立殯儀館與火化場收費項目整理</p>
+<div class="hero-actions">
+<button type="button" class="btn btn-ghost" onclick="safePrintPage()">🖨 列印本頁</button>
+<button type="button" class="btn btn-share" onclick="shareToLineGroup()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
+</div>
 </div></section>
 
-<section class="calc-sec"><div class="container" id="calc">
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tab-estimate" data-tab="estimate" aria-selected="true">喪家概算</button>
-    <button class="tab" role="tab" id="tab-compare" data-tab="compare" aria-selected="false">報價比對</button>
-  </div>
-
-  <section id="estimate" role="tabpanel" style="padding:0">
-    <h2>依照實際需求做規劃</h2>
-    <p class="lead" style="text-align:left;margin:0 0 20px;color:var(--muted);max-width:62ch">選擇家中的情況，右側會即時算出預算區間。費用包含公立殯儀館的官方規費，以及殯葬業者服務的市價參考範圍。</p>
-    <div class="est">
-      <div id="form"></div>
-      <aside class="result" aria-live="polite" id="result"></aside>
-      <div class="cmpbox" id="placeBox" hidden></div>
-    </div>
-    <div class="actions-row"><button type="button" class="btn" onclick="safePrintPage()">🖨 列印試算表</button><button type="button" class="btn btn-share" id="shareEstBtn" onclick="shareEstimate()"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button></div>
-  </section>
-
-  <section id="compare" role="tabpanel" hidden style="padding:0">
-    <h2>業者報價比對</h2>
-    <p class="lead" style="text-align:left;margin:0 0 20px;color:var(--muted);max-width:62ch">黃底藍字的欄位可以修改。填入數量與業者報價，系統會比對市價範圍，並自動加總。</p>
-    <div id="cmp"></div>
-    <div class="actions-row"><button type="button" class="btn" onclick="safePrintPage()">🖨 列印試算表</button></div>
-  </section>
-
-  <p id="foot" class="foot-note"></p>
-  <div class="sumbar" id="sumbar"></div>
+<section class="intro"><div class="container">
+<div class="eyebrow">HOW TO READ</div>
+<h2 class="section-title">先看懂規費，再安心做決定</h2>
+<p class="section-desc">公立設施的規費由各地政府公告，並會依法規修正調整。以下先以一張總表說明核心規費項目與查驗重點，再提供五個地區的專屬提醒與官方公告連結，協助家屬事先掌握預算脈絡。</p>
+<div class="notice"><b>重要提醒：</b>本頁不列示固定金額，避免因公告調整而造成誤差。各項實際金額、優惠對象與受理期程，請點選各地「官方規費公告查驗按鈕」確認最新版本；如需協助比對，歡迎<a href="contact.html">聯絡我們</a>，由專屬禮儀顧問為您說明。</div>
+<div class="jump" aria-label="快速前往"><a href="#general">全區通用總表</a><a href="#tpe">台北市</a><a href="#ntpc">新北市</a><a href="#kl">基隆市</a><a href="#hc">新竹市</a><a href="#hsz">新竹縣</a></div>
 </div></section>
 
-<section class="cta" style="padding:64px 0"><div class="container">
-<div class="eyebrow" style="color:var(--gold-soft)">CONTACT</div>
-<h2 class="section-title" style="color:#fff">想把預算規劃得更貼近需求？</h2>
-<p style="font-family:var(--sans);color:#d7dce0;max-width:620px;margin:18px auto 0">試算結果僅供粗估。歡迎由專屬禮儀顧問，依您的地區、信仰與預算，提供一對一的生前禮儀諮詢與費用說明。</p>
-<div class="cta-actions" style="margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn btn-gold" href="contact.html">前往聯絡我們</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 諮詢</a></div>
+<section class="block" id="general"><div class="container"><div class="card">
+<div class="card-head"><div><span class="block-tag">區塊 A</span><h2>北北基＋新竹縣市｜全區通用公立殯儀館規費項目與查驗重點總表</h2></div></div>
+<p class="facility">適用範圍：臺北市、新北市、基隆市、新竹市、新竹縣之公立殯儀館、火化場與納骨／環保葬設施</p>
+<p class="swipe-tip">← 表格可左右滑動查看完整內容 →</p>
+<div class="tbl-wrap"><table><thead><tr><th>規費項目</th><th>計費單位</th><th>實報實銷與單據說明</th><th>市民減免與跨縣市費率提醒</th><th>查驗重點</th></tr></thead><tbody>
+<tr><td>遺體冷藏費</td><td>依各館公告計價單位，通常按日或時段計；超過一定天數可能改採不同費率</td><td>依實際冷藏日數核實計收；繳費後請留存收據，並記下使用起訖時間</td><td>多數公立館對設籍市民（縣民）與非設籍者訂有差別費率；跨縣市使用時，以使用設施所在地的公告為準</td><td>核對起算時間、入殮前後是否計入，以及逾期計費方式</td></tr>
+<tr><td>禮廳租借費</td><td>依禮廳等級與使用時段計價；部分館有原價、減價、加價時段</td><td>依實際使用的等級與時數開立收據，時段加減價應可在單據上核對</td><td>設籍者常適用較低費率，須檢附戶籍證明；非設籍者可能適用較高費率</td><td>先確認可預約場次、禮廳等級、使用時數與時段加減價</td></tr>
+<tr><td>火化規費</td><td>依「具」計價，並區分大體、骨骸等類別</td><td>以火化場開立的規費收據為憑，與業者另行收取的服務費分開列示</td><td>設籍者通常適用較低費率；跨縣市火化的費率差異，請以該火化場公告為準</td><td>確認火化類別、排程，以及當日應備的許可與證明文件</td></tr>
+<tr><td>靈車／淨身化妝</td><td>靈車多依趟次或里程由業者報價；淨身、化妝依服務項目計價（公立館部分項目另有洗身等規費）</td><td>屬業者服務項目者，應載明於書面契約或報價單，並與政府規費分開列示；實際支出以收據或明細為準</td><td>多屬業者報價項目，通常無市民減免；使用公立館提供的項目時，才依該館公告計費</td><td>比對報價內容（里程、時數、化妝項目），並確認與公立館規費沒有重複計收</td></tr>
+<tr><td>納骨塔／環保葬規費</td><td>納骨位依塔位型式與使用年限；樹葬、花葬、海葬等多為低費或免費，部分需先預約或抽籤</td><td>以設施管理單位開立的收據為準，並確認是否含管理費與使用年限</td><td>設籍市民常有免費或減免，名額與期程依官方公告；非設籍者可能不適用或需另行收費</td><td>確認申請資格、受理期間，以及是否須先完成火化與預約</td></tr>
+</tbody></table></div>
+<p class="card-note"><b>設籍優惠通則：</b>須符合官方設籍規定（逝者或家屬之一方，依各地規定），並以戶籍謄本或戶口名簿等文件認定；辦理前請先向官方確認認定標準與應備文件。本表為整理性說明，具體金額與優惠名額均以官方最新公告為準。</p>
+</div></div></section>
+
+<section class="block" id="cities"><div class="container">
+<div class="eyebrow">LOCAL NOTES</div>
+<h2 class="section-title">5 縣市專屬提醒與官方規費公告</h2>
+<p class="section-desc">各縣市設施與做法略有差異，以下整理各自的查驗提醒，並附上官方殯葬管理單位的規費查詢連結。</p>
+<div class="city-grid">
+
+<article class="city-card" id="tpe">
+<div class="idx">01</div><h3>臺北市</h3>
+<p class="facility">臺北市立殯儀館及火化場</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">禮廳依等級以小時計價，並有原價日、減價日、加價日之分，建議先確認可預約場次與使用時段；火化亦須確認排程與當日備文。</p>
+<p class="src">前往：臺北市殯葬管理處（官方「收費基準」頁）</p>
+<a class="btn btn-out" href="https://mso.gov.taipei/Content_List.aspx?n=33A1F4DB0C99861D" target="_blank" rel="noopener noreferrer">查驗臺北市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="ntpc">
+<div class="idx">02</div><h3>新北市</h3>
+<p class="facility">新北市公立殯儀館及火化場</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">新北市推廣環保葬，樹葬、花葬、海葬的名額與受理期程請留意官方公告；另訂有公立殯儀館設施及服務收費標準，請查詢現行版本。</p>
+<p class="src">前往：新北市政府殯葬管理處（官方網站首頁）</p>
+<a class="btn btn-out" href="https://www.mso.ntpc.gov.tw/index.jsp" target="_blank" rel="noopener noreferrer">查驗新北市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="kl">
+<div class="idx">03</div><h3>基隆市</h3>
+<p class="facility">基隆市立殯儀館及火化場</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">外縣市（非設籍）使用時，火化與冷藏等規費可能與設籍市民有費率差異，請先確認戶籍認定標準；最新收費請由官網「快速查詢」或「訊息公告」取得。</p>
+<p class="src">前往：基隆市立殯葬管理所（官方網站首頁）</p>
+<a class="btn btn-out" href="https://www.klms.klcg.gov.tw/" target="_blank" rel="noopener noreferrer">查驗基隆市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="hc">
+<div class="idx">04</div><h3>新竹市</h3>
+<p class="facility">新竹市殯儀館及火化場（羽化館）</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">火化場稱為羽化館；規費標準表由市府殯葬管理所公布，設籍優惠與使用規定請以公告為準，辦理前先備齊戶籍相關文件。</p>
+<p class="src">前往：新竹市殯葬管理所（官方「規費標準表」頁）</p>
+<a class="btn btn-out" href="https://dep-hcfaa.hccg.gov.tw/ch/home.jsp?id=218&amp;parentpath=0%2C22" target="_blank" rel="noopener noreferrer">查驗新竹市官方規費公告 ↗</a>
+</article>
+
+<article class="city-card" id="hsz">
+<div class="idx">05</div><h3>新竹縣</h3>
+<p class="facility">新竹縣各鄉鎮市公所所屬殯儀館及火化設施</p>
+<div class="tip-label">專屬提醒</div>
+<p class="tip">殯葬設施多由各鄉鎮市公所管理，收費與設籍縣民優惠可能因鄉鎮而異，請向縣府民政處或該公所確認適用的公立設施規定。</p>
+<p class="src">前往：新竹縣政府民政處（官方網站首頁）</p>
+<a class="btn btn-out" href="https://www.hchg.gov.tw/" target="_blank" rel="noopener noreferrer">查驗新竹縣官方規費公告 ↗</a>
+</article>
+
+</div>
+</div></section>
+
+<section class="must"><div class="container">
+<div class="eyebrow">BEFORE YOU PAY</div>
+<h2 class="section-title">家屬實報實銷須知</h2>
+<p class="section-desc">公立設施規費屬政府公告收費，費用應依實際使用項目與數量核實計算。</p>
+<div class="must-grid">
+<div class="must-item"><h3>公立規費照實收取</h3><p>規費依官方公告基準收取，並以實際使用的項目、日數與時段為準，家屬可要求核對明細。</p></div>
+<div class="must-item"><h3>代辦與規費分開列示</h3><p>專業禮儀服務團隊如協助代辦申請，政府規費與服務費用應分別載明，並以收據或繳費憑證為依據。</p></div>
+<div class="must-item"><h3>文件先備齊</h3><p>設籍優惠通常需戶籍相關證明，請事先確認應備文件，避免因缺件而改按一般費率計算。</p></div>
+<div class="must-item"><h3>公告可能調整</h3><p>規費與優惠辦法會隨法規修正更新。建議於預約或繳費前，再次到官方網站確認現行版本。</p></div>
+</div>
 </div></section>
 </main>
 
@@ -209,350 +204,4 @@ body.on-est{padding-bottom:160px}
 <div id="global-mobile-bar"></div>
 
 <script src="common.js"></script>
-<script>
-const DATA = {"items": [{"cat": "遺體接運與處理", "name": "遺體運送", "unit": "台", "lo": 2500, "hi": 4000, "basis": "家中/醫院至殯儀館(新北市內)", "src": "S1", "qty": 1, "note": null}, {"cat": "遺體接運與處理", "name": "入館", "unit": null, "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無獨立行情;可能對應殯儀館入館/冷藏規費,見台北市、基隆市規費分頁"}, {"cat": "遺體接運與處理", "name": "外牌", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情,請向業者詢價"}, {"cat": "遺體接運與處理", "name": "遺體袋", "unit": "只", "lo": 500, "hi": 500, "basis": "公立殯儀館屍袋費", "src": "S2", "qty": 1, "note": "公立館規費,民間業者可能不同"}, {"cat": "遺體接運與處理", "name": "接運工人", "unit": "名", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "遺體接運與處理", "name": "引魂師父", "unit": "名", "lo": 3000, "hi": 5000, "basis": "師父或道士1人(移靈、入殮、火化)", "src": "S1", "qty": 1, "note": "類比估計,非引魂專項行情"}, {"cat": "遺體接運與處理", "name": "誦腳尾經", "unit": "名", "lo": 1500, "hi": 5000, "basis": "誦經人員1名", "src": "S1", "qty": 1, "note": "類比自告別式誦經行情"}, {"cat": "遺體接運與處理", "name": "淨身", "unit": "組", "lo": 200, "hi": 3000, "basis": "低:公立館洗身規費;高:含化妝之民間最簡行情", "src": "S2/S3", "qty": 1, "note": "兩個來源口徑不同,範圍僅供粗估"}, {"cat": "遺體接運與處理", "name": "擇日", "unit": null, "lo": 500, "hi": 3000, "basis": "擇定火化及進塔等時辰", "src": "S1", "qty": 1, "note": null}, {"cat": "入殮與棺木", "name": "入殮用品", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "入殮與棺木", "name": "入殮工人", "unit": "名", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "入殮與棺木", "name": "入殮師父", "unit": "名", "lo": 3000, "hi": 5000, "basis": "師父或道士1人(移靈、入殮、火化)", "src": "S1", "qty": 1, "note": "類比估計"}, {"cat": "入殮與棺木", "name": "壽衣旗袍", "unit": "套", "lo": 4000, "hi": 20000, "basis": "標準五領三腰或七層五件壽衣(含鞋、襪、帽)", "src": "S1", "qty": 1, "note": null}, {"cat": "入殮與棺木", "name": "棺內用品", "unit": "組", "lo": 1500, "hi": 5000, "basis": "蓮花被、蓮花枕、庫錢等", "src": "S1", "qty": 1, "note": "下列蓮花被、往生錢可能已含在此項,請避免重複計價"}, {"cat": "入殮與棺木", "name": "西式棺木", "unit": "具", "lo": 5500, "hi": 20000, "basis": "五分板火化棺木及套棺一式", "src": "S1", "qty": 1, "note": "西式實木棺或土葬棺可能明顯更高(最簡土葬棺約3萬,見S3)"}, {"cat": "入殮與棺木", "name": "死亡證書", "unit": "張", "lo": 20, "hi": 200, "basis": "台大醫院為例:中文補發20元;英文首份200元", "src": "S6", "qty": 1, "note": "各醫院收費不同"}, {"cat": "入殮與棺木", "name": "封口工人", "unit": "名", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "入殮與棺木", "name": "寄棺小費", "unit": null, "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "入殮與棺木", "name": "骨灰罐-防震", "unit": "只", "lo": 5000, "hi": 50000, "basis": "花崗岩骨灰罐", "src": "S1", "qty": 1, "note": "材質差異大,防震款請依實際規格報價"}, {"cat": "入殮與棺木", "name": "瓷相刻字", "unit": "組", "lo": 1500, "hi": 3000, "basis": "刻字及2.5吋磁相貼於骨灰罐", "src": "S1", "qty": 1, "note": null}, {"cat": "入殮與棺木", "name": "靈位用品", "unit": "組", "lo": 2500, "hi": 10000, "basis": "豎靈:殯儀館安置靈位牌(含安靈用品)、館內招魂", "src": "S1", "qty": 1, "note": null}, {"cat": "入殮與棺木", "name": "往生錢", "unit": "件", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無獨立行情;可能含於棺內用品"}, {"cat": "入殮與棺木", "name": "往生被", "unit": "件", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "入殮與棺木", "name": "蓮花被", "unit": "件", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "S1的棺內用品已含蓮花被,請確認是否重複"}, {"cat": "入殮與棺木", "name": "特殊處理", "unit": null, "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "視個案(修補、防腐等),查無統一行情"}, {"cat": "靈堂與場地", "name": "二寶架靈堂", "unit": "尺", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "S1以「花山或三寶架」併入禮堂佈置整組報價"}, {"cat": "靈堂與場地", "name": "15吋相片", "unit": "張", "lo": 1000, "hi": 4000, "basis": "遺像15吋/20吋,彩色或黑白(含藝術框)", "src": "S1", "qty": 1, "note": null}, {"cat": "靈堂與場地", "name": "日式鮮花山 15尺", "unit": "尺", "lo": 20000, "hi": 100000, "basis": "禮堂佈置整組:布幔、12/15/24/36尺鮮花花山或三寶架、地毯", "src": "S1", "qty": 1, "note": "此列視為整組價,已含下方式場布幔、地毯"}, {"cat": "靈堂與場地", "name": "三樣花", "unit": "組", "lo": 1500, "hi": 10000, "basis": "禮堂用花瓶對花、獻花、像框花", "src": "S1", "qty": 1, "note": null}, {"cat": "靈堂與場地", "name": "式場布幔", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "已含於鮮花山整組行情"}, {"cat": "靈堂與場地", "name": "地毯", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "已含於鮮花山整組行情"}, {"cat": "祭品與用品", "name": "出殯香銀燭", "unit": "組", "lo": 1000, "hi": 10000, "basis": "禮品:胸花、簽名簿、禮簿、謝簿、簽字筆、公祭單、香燭、紙錢等", "src": "S1", "qty": 1, "note": "整組禮品行情,已含謝禮簽簿等"}, {"cat": "祭品與用品", "name": "水果籃", "unit": "籃", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "五牲(素)", "unit": "付", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情(規格高於三牲)"}, {"cat": "祭品與用品", "name": "三牲(葷)", "unit": "付", "lo": 2000, "hi": 3500, "basis": "葷或素三牲四果十二碗,酒或茶", "src": "S1", "qty": 1, "note": "整組祭品行情,已含下列四果12碗"}, {"cat": "祭品與用品", "name": "四果12碗(葷素)", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "已含於三牲整組行情"}, {"cat": "祭品與用品", "name": "訃聞", "unit": "張", "lo": 1500, "hi": 3500, "basis": "100份以內一式", "src": "S1", "qty": 1, "note": "S1為整批價,建議數量填1(一式)"}, {"cat": "祭品與用品", "name": "答謝毛巾", "unit": "打", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "小方巾", "unit": "打", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "黃絲帶", "unit": "包", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "謝禮簽簿", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "已含於禮品整組行情"}, {"cat": "祭品與用品", "name": "青白浴巾", "unit": "份", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "壽金炮", "unit": "份", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "直系孝服", "unit": "套", "lo": 1500, "hi": 4000, "basis": "租用黑長袍或麻孝服(20套以內)", "src": "S1", "qty": 1, "note": "S1為整批價,建議數量填1(一批)"}, {"cat": "祭品與用品", "name": "外家服(男)女", "unit": "份", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "可能含於孝服整批行情,請確認"}, {"cat": "祭品與用品", "name": "女(孫)婿服", "unit": "套", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "可能含於孝服整批行情,請確認"}, {"cat": "祭品與用品", "name": "頭蓋-手圈", "unit": "個", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "普通毛巾", "unit": "打", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "祭品與用品", "name": "杯水", "unit": "箱", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "出殯儀式與人員", "name": "出殯師父", "unit": "名", "lo": 3000, "hi": 5000, "basis": "師父或道士1人", "src": "S1", "qty": 1, "note": "類比估計"}, {"cat": "出殯儀式與人員", "name": "司儀", "unit": "名", "lo": 4000, "hi": 10000, "basis": "1人(含祭文吟唱、家祭、公祭單位10個以內)", "src": "S1", "qty": 1, "note": null}, {"cat": "出殯儀式與人員", "name": "喪儀", "unit": "名", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "出殯儀式與人員", "name": "國樂隊", "unit": "名", "lo": 1500, "hi": 3000, "basis": "國樂師1人", "src": "S1", "qty": 1, "note": "S1為單人價,樂隊人數請乘上數量"}, {"cat": "出殯儀式與人員", "name": "孝女白琴", "unit": "團", "lo": 4000, "hi": 5000, "basis": "1場約4,000~5,000元(台中業者說法)", "src": "S4", "qty": 1, "note": "已漸少見,各地行情不同"}, {"cat": "出殯儀式與人員", "name": "電子琴", "unit": "台", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "出殯儀式與人員", "name": "北管(16人)", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "出殯儀式與人員", "name": "抬棺工人", "unit": "組", "lo": 4000, "hi": 4000, "basis": "扛夫:殯儀館禮堂至火葬場(一組)", "src": "S1", "qty": 1, "note": null}, {"cat": "出殯儀式與人員", "name": "載棺材司機紅包", "unit": "名", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "屬紅包,依習俗自訂"}, {"cat": "法事與紙紮", "name": "作七誦經", "unit": "3名2回", "lo": 1500, "hi": 5000, "basis": "誦經人員每名(每回)", "src": "S1", "qty": 1, "note": "類比自告別式誦經;原單單位為「3名2回」,數量請填 名×回 = 6"}, {"cat": "法事與紙紮", "name": "作七用品", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "法事與紙紮", "name": "庫錢", "unit": "包", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "業者商品價查無公開行情;殯儀館焚燒庫錢規費見新北市規費分頁(新北殯儀館20包內免收)"}, {"cat": "法事與紙紮", "name": "晉塔用品", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情(塔位費另計)"}, {"cat": "法事與紙紮", "name": "紙扎(枉死城)", "unit": null, "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情,依規格而異;殯儀館焚燒紙紮品規費見新北市規費分頁(每件400元)"}, {"cat": "法事與紙紮", "name": "做出殯功德", "unit": "團", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "僅查到最簡「超渡」約4萬元(2017年文章,S3),口徑不同,請向業者詢價"}, {"cat": "法事與紙紮", "name": "功德壇用品", "unit": "份", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "法事與紙紮", "name": "祭煞用品", "unit": "組", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "法事與紙紮", "name": "大鼓亭", "unit": "台", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "法事與紙紮", "name": "魂橋", "unit": "台", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "法事與紙紮", "name": "香亭", "unit": "台", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "法事與紙紮", "name": "誦經團(車)", "unit": "台", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "車輛與雜項", "name": "西式靈車", "unit": "台", "lo": 1500, "hi": 6000, "basis": "低:公立館靈車使用規費;高:民間簡易行情", "src": "S2/S3", "qty": 1, "note": "豪華車款可能更高"}, {"cat": "車輛與雜項", "name": "遊覽車(16人座)", "unit": "台", "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "查無公開行情"}, {"cat": "車輛與雜項", "name": "代支工人小費", "unit": null, "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "屬小費,依實際支出"}, {"cat": "車輛與雜項", "name": "服務費", "unit": null, "lo": null, "hi": null, "basis": null, "src": null, "qty": 1, "note": "依業者計價方式"}, {"cat": "市政府規費", "name": "市政府規費", "unit": "項", "lo": 2420, "hi": 8020, "basis": "禮廳使用費(3小時,丙級減價日400~甲級加價日6,000)+火化費2,000+火化許可證20", "src": "S10", "qty": 1, "note": "此列為新北公立殯儀館107年標準的最低情境(丙級禮廳減價日3小時+火化+許可證)。台北市、基隆市、新北市的公立規費請看各自分頁,可依設籍與禮廳級別計算"}], "refunds": [{"name": "毛巾", "unit": "打"}, {"name": "白袍", "unit": "件"}, {"name": "壽金炮", "unit": "份"}, {"name": "頭蓋-手圈", "unit": "個"}, {"name": "青白浴巾", "unit": "份"}, {"name": "手帕", "unit": "條"}], "tips": ["道士封丁", "外家(兄弟)封丁", "回外家", "顧厝", "備用紅包"], "fees": {"tpe": {"sheet": "台北市規費", "rows": [{"name": "丙級禮廳使用費", "map": "告別式場地", "unit": "小時", "res": [750, 1500], "non": [750, 1500], "qty": 3, "note": "依日別帶入單價;夜間(18時至次日6時)使用按原價日減半(本表未自動計算)", "src": "S12", "kind": "simple"}, {"name": "乙級禮廳使用費", "map": "告別式場地", "unit": "小時", "res": [1000, 2000], "non": [1000, 2000], "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "甲級禮廳使用費", "map": "告別式場地", "unit": "小時", "res": [2500, 5000], "non": [2500, 5000], "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "丁級禮廳使用費", "map": "告別式場地", "unit": "小時", "res": [450, 900], "non": [450, 900], "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "丙級禮廳冷氣費", "map": "告別式場地", "unit": "小時", "res": 300, "non": 300, "qty": 3, "note": null, "src": "S12", "kind": "simple"}, {"name": "乙級禮廳冷氣費", "map": "告別式場地", "unit": "小時", "res": 450, "non": 450, "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "甲級禮廳冷氣費", "map": "告別式場地", "unit": "小時", "res": 1200, "non": 1200, "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "丁級禮廳冷氣費", "map": "告別式場地", "unit": "小時", "res": 150, "non": 150, "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "真愛室使用費", "map": "告別式場地", "unit": "小時", "res": 150, "non": 150, "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "真愛室冷氣費", "map": "告別式場地", "unit": "小時", "res": 75, "non": 75, "qty": 0, "note": null, "src": "S12", "kind": "simple"}, {"name": "清潔費(丙級)", "map": "告別式場地", "unit": "次", "res": 200, "non": 200, "qty": 1, "note": "甲500、乙300、丁100、真愛室100;使用後的花卉、花籃等佈置品需自行清除", "src": "S12", "kind": "simple"}, {"name": "遺體接運費", "map": "遺體運送", "unit": "次", "res": 1000, "non": 1000, "qty": 1, "note": "接運至懷愛館且10公里內(來回合計);超過部分每5公里加收500;範圍限台北市、新北市、基隆市、桃園市", "src": "S12", "kind": "simple"}, {"name": "遺體防腐費", "map": "特殊處理", "unit": "次", "res": 2000, "non": 2000, "qty": 0, "note": "含防腐藥劑、耗材、設備及施作人力", "src": "S12", "kind": "simple"}, {"name": "遺體寄存費(冰存)", "map": "遺體冰存", "unit": "日", "res": 400, "non": 800, "qty": 7, "note": "設籍:7日以下不收費,逾7日溯及第1日,前12日每日400、第13日起800;非設籍:7日以下半價,前12日每日800、第13日起1,600。1~50日直接查對照表", "src": "S11", "kind": "special"}, {"name": "停柩費(寄棺)", "map": "寄棺小費", "unit": "日", "res": 1600, "non": 3200, "qty": 0, "note": "設籍:7日以下不收費,前12日每日1,600、第13日起3,200;非設籍:7日以下半價,前12日每日3,200、第13日起6,400", "src": "S11", "kind": "special"}, {"name": "遺體淨身費", "map": "淨身", "unit": "具", "res": 350, "non": 700, "qty": 1, "note": "非設籍者2倍", "src": "S12", "kind": "simple"}, {"name": "遺體化妝費", "map": "淨身", "unit": "具", "res": 300, "non": 600, "qty": 1, "note": "非設籍者2倍", "src": "S12", "kind": "simple"}, {"name": "遺體著裝費", "map": "入殮用品", "unit": "具", "res": 300, "non": 600, "qty": 1, "note": "非設籍者2倍", "src": "S12", "kind": "simple"}, {"name": "遺體大殮費", "map": "入殮師父", "unit": "具", "res": 300, "non": 600, "qty": 1, "note": "非設籍者2倍", "src": "S12", "kind": "simple"}, {"name": "遺體縫補費(5吋內)", "map": "特殊處理", "unit": "式", "res": 1050, "non": 1050, "qty": 0, "note": "5吋內1,050元,超過5吋每吋加收100元,未滿1吋以1吋計;超出部分請自行加計", "src": "S12", "kind": "simple"}, {"name": "遺體火化費", "map": "火化", "unit": "具", "res": 2000, "non": 10000, "qty": 1, "note": "設籍:採樹葬、花葬、海葬或死亡翌日起7日以下火化者不收費(請自行改數量為0);非設籍:7日以下火化減半", "src": "S12", "kind": "simple"}, {"name": "骨骸火化費", "map": "火化", "unit": "具", "res": 1000, "non": 3000, "qty": 0, "note": "設籍且採環保葬者不收費;非設籍3倍", "src": "S12", "kind": "simple"}, {"name": "殘肢火化費", "map": "火化", "unit": "次", "res": 1000, "non": 3000, "qty": 0, "note": "依本人是否設籍本市", "src": "S12", "kind": "simple"}, {"name": "許可證、證明書行政規費(中文版)", "map": "市政府規費", "unit": "份", "res": 50, "non": 50, "qty": 1, "note": "英文版100", "src": "S12", "kind": "simple"}], "notes": ["注意事項", "禮廳使用費的原價日/加價日日期表由殯葬處於前一年11月30日前公告;每日使用場次依台北市立殯葬設施使用管理辦法公告。", "基準表未區分設籍與非設籍的禮廳、冷氣、接運、防腐費,表內設籍與非設籍價相同。", "冰存費、停柩費1~50日的金額已放進「台北冰存停柩對照」分頁,本表直接查表;超過50日改用公式推算。", "另有富德公墓、靈骨樓、神主牌位寄存等項目(基準表第22~33項),本表未列入,需要時請見S12。"], "days": 2}, "ntpc": {"sheet": "新北市規費", "rows": [{"name": "丙級禮廳使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": [400, 1200, 1600], "non": [400, 1200, 1600], "qty": 1, "note": "依日別帶入;超過3小時每小時加收(減/原/加價日)150/400/500", "src": "S10", "kind": "simple"}, {"name": "乙級禮廳使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": [800, 2400, 3200], "non": [800, 2400, 3200], "qty": 0, "note": "超過3小時每小時加收300/800/1,000", "src": "S10", "kind": "simple"}, {"name": "甲級禮廳使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": [1500, 4500, 6000], "non": [1500, 4500, 6000], "qty": 0, "note": "超過3小時每小時加收500/1,500/2,000", "src": "S10", "kind": "simple"}, {"name": "丁級禮廳使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": [100, 300, 400], "non": [100, 300, 400], "qty": 0, "note": "超過3小時每小時加收50/100/100", "src": "S10", "kind": "simple"}, {"name": "禮廳超時加收(丙級)", "map": "告別式場地", "unit": "小時", "res": [150, 400, 500], "non": [150, 400, 500], "qty": 0, "note": "其他級別見上列說明", "src": "S10", "kind": "simple"}, {"name": "丙級禮廳冷氣費(3小時內)", "map": "告別式場地", "unit": "式", "res": 300, "non": 300, "qty": 1, "note": "超過3小時每小時加收100", "src": "S10", "kind": "simple"}, {"name": "乙級禮廳冷氣費(3小時內)", "map": "告別式場地", "unit": "式", "res": 600, "non": 600, "qty": 0, "note": "超過3小時每小時加收200", "src": "S10", "kind": "simple"}, {"name": "甲級禮廳冷氣費(3小時內)", "map": "告別式場地", "unit": "式", "res": 1500, "non": 1500, "qty": 0, "note": "超過3小時每小時加收500", "src": "S10", "kind": "simple"}, {"name": "丁級禮廳冷氣費(3小時內)", "map": "告別式場地", "unit": "式", "res": 100, "non": 100, "qty": 0, "note": "超過3小時每小時加收50", "src": "S10", "kind": "simple"}, {"name": "多功能室使用費", "map": "告別式場地", "unit": "小時", "res": 100, "non": 100, "qty": 0, "note": "未滿1小時以1小時計", "src": "S10", "kind": "simple"}, {"name": "多功能室冷氣費", "map": "告別式場地", "unit": "小時", "res": 50, "non": 50, "qty": 0, "note": "未滿1小時以1小時計", "src": "S10", "kind": "simple"}, {"name": "丙級守夜使用費", "map": "靈位用品", "unit": "次", "res": 200, "non": 200, "qty": 0, "note": "甲600、乙300、丁100", "src": "S10", "kind": "simple"}, {"name": "丙級佈置禮廳使用費", "map": "二寶架靈堂", "unit": "小時", "res": 400, "non": 400, "qty": 0, "note": "限告別式以外時段;甲1,500、乙800、丁100", "src": "S10", "kind": "simple"}, {"name": "遺體寄存費-冷藏費", "map": "遺體冰存", "unit": "日", "res": 400, "non": 800, "qty": 7, "note": "本市籍:7日內出殯或火化免收,逾7日溯及第1日;第1~14日每日400,第15日起800。非本市籍:7日內半價;第1~14日每日800,第15日起1,600", "src": "S10", "kind": "special"}, {"name": "遺體寄存費-停柩費(寄棺)", "map": "寄棺小費", "unit": "日", "res": 800, "non": 3200, "qty": 0, "note": "本市籍:7日內免收;第1~12日每日800,第13日起1,600。非本市籍:7日內半價;第1~12日每日3,200,第13日起6,400", "src": "S10", "kind": "special"}, {"name": "移動式冷凍櫃", "map": "遺體冰存", "unit": "日", "res": 250, "non": 250, "qty": 0, "note": "由區公所經營管理,保證金3,000元;逾30日超過部分加倍", "src": "S10", "kind": "simple"}, {"name": "牌位區使用費", "map": "靈位用品", "unit": "日", "res": 100, "non": 100, "qty": 0, "note": "遺體已進館冷藏或寄棺者可申請", "src": "S10", "kind": "simple"}, {"name": "遺體接運", "map": "遺體運送", "unit": "具", "res": 1000, "non": 1000, "qty": 1, "note": "限新北市、台北市,10公里內;每逾1公里加收20元", "src": "S10", "kind": "simple"}, {"name": "遺體洗身室使用費", "map": "淨身", "unit": "小時", "res": 300, "non": 300, "qty": 0, "note": null, "src": "S10", "kind": "simple"}, {"name": "屍袋費", "map": "遺體袋", "unit": "個", "res": 500, "non": 500, "qty": 1, "note": null, "src": "S10", "kind": "simple"}, {"name": "遺體洗身", "map": "淨身", "unit": "具", "res": 200, "non": 600, "qty": 1, "note": "非本市籍三倍", "src": "S10", "kind": "simple"}, {"name": "遺體化粧", "map": "淨身", "unit": "具", "res": 200, "non": 600, "qty": 1, "note": "非本市籍三倍", "src": "S10", "kind": "simple"}, {"name": "遺體著裝", "map": "入殮用品", "unit": "具", "res": 200, "non": 600, "qty": 1, "note": "非本市籍三倍", "src": "S10", "kind": "simple"}, {"name": "遺體大殮", "map": "入殮師父", "unit": "具", "res": 200, "non": 600, "qty": 1, "note": "非本市籍三倍", "src": "S10", "kind": "simple"}, {"name": "遺體火化費", "map": "火化", "unit": "具", "res": 2000, "non": 6000, "qty": 1, "note": "非本市籍三倍;本市籍或經截肢者,死亡(或截肢)之日起7日內火化免費(請自行改數量為0);低收入戶免費", "src": "S10", "kind": "simple"}, {"name": "殘肢火化費", "map": "火化", "unit": "次", "res": 1000, "non": 3000, "qty": 0, "note": "非本市籍三倍", "src": "S10", "kind": "simple"}, {"name": "骨灰再處理", "map": "骨灰罐-防震", "unit": "具", "res": 200, "non": 200, "qty": 0, "note": "參加海葬、樹葬、花葬者免費", "src": "S10", "kind": "simple"}, {"name": "焚紙費-庫錢", "map": "庫錢", "unit": "包", "res": 20, "non": 20, "qty": 0, "note": "殯儀館庫錢以20包為限且免收;三峽火化場以108包為限,20包以下免費;尺寸不得超過長45×寬35×高20公分", "src": "S10", "kind": "simple"}, {"name": "焚紙費-紙紮品", "map": "紙扎(枉死城)", "unit": "件", "res": 400, "non": 400, "qty": 0, "note": "以3件為上限;殯儀館不得超過長60×寬30×高40公分", "src": "S10", "kind": "simple"}, {"name": "焚紙費-紙錢", "map": "往生錢", "unit": "份", "res": 200, "non": 200, "qty": 0, "note": "一份為5公斤,一份以下免費,超過每5公斤收200,不足5公斤以5公斤計", "src": "S10", "kind": "simple"}, {"name": "火化許可證(中文版)", "map": "市政府規費", "unit": "份", "res": 20, "non": 20, "qty": 1, "note": "英文版100;含申請補發", "src": "S10", "kind": "simple"}], "notes": ["注意事項", "農曆七月(不含閏月)辦理出殯,禮廳費減半;在新北市火化場火化後再辦告別式,禮廳費減半(本表未自動計算,請自行乘以0.5)。", "修正規定沒有列靈車使用費(107年舊版曾列1,500元),本表不再列入。", "另有低收入戶、原住民、特定里別居民、聯合奠祭、捐贈器官或遺體等減免,須於出殯或火化前申請,細節見S10第4~5頁;同時符合多項只能擇一申請。", "壽衣、棺木、誦經、花山等民間項目請參考第一分頁的新北市市價範圍。"], "days": 3}, "kl": {"sheet": "基隆市規費", "rows": [{"name": "丙級禮堂使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": 1200, "non": 1200, "qty": 1, "note": "含3小時,超過每小時加收200", "src": "S8", "kind": "simple"}, {"name": "丙級禮堂超時費", "map": "告別式場地", "unit": "小時", "res": 200, "non": 200, "qty": 0, "note": null, "src": "S8", "kind": "simple"}, {"name": "乙級禮堂使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": 2000, "non": 2000, "qty": 0, "note": "超過每小時加收300", "src": "S8", "kind": "simple"}, {"name": "甲級禮堂使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": 3000, "non": 3000, "qty": 0, "note": "超過每小時加收300", "src": "S8", "kind": "simple"}, {"name": "丙級禮堂空調服務費(含3小時)", "map": "告別式場地", "unit": "式", "res": 1000, "non": 1000, "qty": 1, "note": "超過每小時加收200", "src": "S8", "kind": "simple"}, {"name": "乙級禮堂空調服務費(含3小時)", "map": "告別式場地", "unit": "式", "res": 1500, "non": 1500, "qty": 0, "note": "超過每小時加收300", "src": "S8", "kind": "simple"}, {"name": "甲級禮堂空調服務費(含3小時)", "map": "告別式場地", "unit": "式", "res": 2000, "non": 2000, "qty": 0, "note": "超過每小時加收300", "src": "S8", "kind": "simple"}, {"name": "丙級清潔維護管理費", "map": "告別式場地", "unit": "次", "res": 400, "non": 400, "qty": 1, "note": "乙500、甲600、家祭室200", "src": "S8", "kind": "simple"}, {"name": "家祭室使用費(含3小時)", "map": "告別式場地", "unit": "式", "res": 500, "non": 500, "qty": 0, "note": "超過每小時加收50", "src": "S8", "kind": "simple"}, {"name": "入殮室使用費(含2小時)", "map": "入殮用品", "unit": "式", "res": 300, "non": 300, "qty": 0, "note": null, "src": "S8", "kind": "simple"}, {"name": "守靈室服務費", "map": "靈位用品", "unit": "日", "res": 1200, "non": 1200, "qty": 0, "note": "10日內每日1,200,第11日起2,400", "src": "S8", "kind": "simple"}, {"name": "遺體冷藏費", "map": "遺體冰存", "unit": "日", "res": 350, "non": 700, "qty": 7, "note": "設籍7日內出殯或火化免費,逾7日溯及第1日計費;第11~20日每日500,第21日起800;非設籍2倍(公式已含)", "src": "S8", "kind": "special"}, {"name": "停棺費", "map": "寄棺小費", "unit": "日", "res": 300, "non": 600, "qty": 0, "note": "設籍同冷藏規則;此列為簡化單價計算", "src": "S8", "kind": "simple"}, {"name": "遺體化妝費", "map": "淨身", "unit": "具", "res": 300, "non": 300, "qty": 1, "note": null, "src": "S8", "kind": "simple"}, {"name": "遺體洗身著裝費", "map": "淨身", "unit": "具", "res": 200, "non": 200, "qty": 1, "note": "材料由喪家自備", "src": "S8", "kind": "simple"}, {"name": "遺體大殮費", "map": "入殮師父", "unit": "具", "res": 200, "non": 200, "qty": 1, "note": null, "src": "S8", "kind": "simple"}, {"name": "靈車租用費", "map": "西式靈車", "unit": "次", "res": 1200, "non": 1200, "qty": 1, "note": "僅限殯葬所禮堂或家祭室至所轄火化場", "src": "S8", "kind": "simple"}, {"name": "遺體火化費", "map": "火化", "unit": "具", "res": 0, "non": 9000, "qty": 1, "note": "設籍0元、非設籍9,000元(含撿骨);S8頁面未列,數字轉述自業者文章,請向殯葬管理所確認", "src": "S9", "kind": "simple"}, {"name": "許可書、證明書規費", "map": "市政府規費", "unit": "份", "res": 50, "non": 50, "qty": 1, "note": null, "src": "S8", "kind": "simple"}], "notes": ["注意事項", "遺體接運費不在基隆市殯儀館收費標準頁面中,請向業者或殯葬管理所確認。", "火化費採用S9文章轉述(設籍0元、非設籍9,000元),不是官方頁面數字,請再確認。", "壽衣、棺木、誦經、花山等民間項目請參考第一分頁的新北市市價範圍。"], "days": 0}}, "notes": ["使用說明", "1. 黃底藍字欄位可編輯:「數量」預設為1(可改),「業者報價單價」請填業者實際報價。", "2. 「預估金額」= 數量 × 參考價;「報價金額」= 數量 × 業者報價;「與行情比較」會自動標示高於/低於/在行情內。", "3. 範例:壽衣旗袍 數量1、業者報價 12,000 → 報價金額 12,000、比較顯示「在行情內」(參考價 4,000~20,000)。", "4. 參考價空白代表查無可靠公開行情,不是免費,請向業者或同業詢價後自行填入報價欄。", "5. 部分參考價是整組/整批價(如鮮花山整組、訃聞100份、孝服20套以內),數量請填1;已含在整組內的列,備註欄已註明,請避免重複計價。", "6. 合計只加總有參考價(或有填報價)的項目,所以「預估合計」只是部分項目的粗估,不是整場喪禮總價。", "重要提醒", "• 多數數據來自新北市資料與2017年前後的文章,價格會隨年份、地區、業者、宗教儀式與規格而不同,僅供議價與規劃參考。", "• 殯葬管理條例第43條:書面契約未載明的費用,業者無請求權。簽約前請核對明細,並索取收費憑證(出處:S1表末提醒)。", "• 「台北市」「基隆市」「新北市」分頁只放公立殯儀館的官方規費;民間業者項目(壽衣、棺木、誦經、花山等)沒有查到各市各自的行情,請沿用第一個分頁的新北市市價參考表作為北北基粗估。", "• 新北市分頁依您提供的「新北市公立殯儀館設施及服務收費標準第三條附表修正規定」整理(檔案未標發布日期,請向殯葬管理處確認是否為現行版);先前採用的107年版已被取代。禮廳減價日/加價日看年度公告;農曆七月辦理出殯、本市火化場火化後再辦告別式,禮廳費減半。", "• 「總計價表」分頁自動帶入第一分頁的數量與業者報價,並加上所選城市的政府規費;政府規費若與業者報價項目(接運、淨身、入殮等)重複,請把重複項目的數量改為0。", "• 台北市分頁依您提供的「臺北市市立殯葬設施及服務收費基準表」(115年7月1日施行)與殯葬管理處「遺體冰存費/停柩費一覽表」整理;原價日/加價日的日期表以殯葬處公告為準。", "• 基隆市分頁依基隆市殯儀館收費標準(111年5月17日修正)整理;火化費該頁未列,採用基隆在地業者文章轉述的數字(設籍0元、非設籍9,000元),請向殯葬管理所確認。", "來源對照", "S1  新北市殯葬服務市價參考表(附件2,年份未標示;法務部檢察署網站轉載): https://www.pcc.moj.gov.tw/media/92229/41281448040.pdf", "S2  新北市公立殯儀館設施及服務收費標準(107年7月25日發布): https://www.rootlaw.com.tw/Attach/L-Doc/B020030000003200-1070725-3000-001.pdf", "S3  CMoney 艾蜜莉〈簡單隆重辦葬禮〉最節省火葬項目估算(2017年): https://www.cmoney.tw/notes/note-detail.aspx?nid=91071", "S4  自由時報〈孝女白琴、五子哭墓漸式微〉(孝女白琴1場約4,000~5,000元): https://news.ltn.com.tw/news/life/breakingnews/5093707", "S6  股感知識庫〈喪葬費用與流程〉(死亡證明書收費以台大醫院為例): https://www.stockfeel.com.tw/?p=117615", "S7  臺北市市立殯葬設施及服務收費基準表(附表;115年6月1日修正發布): https://www.rootlaw.com.tw/Attach/L-Doc/B010020040000400-1150601-4000-001.pdf", "S8  基隆市殯儀館收費標準(基隆市立殯葬管理所,111年5月17日修正): https://www.klms.klcg.gov.tw/tw/klms/1268-96929.html", "S9  基隆葬儀社業者7區名單與殯葬流程收費一覽(火化費轉述,2023年): https://keelunghihi.com.tw/50068", "S10 新北市公立殯儀館設施及服務收費標準第三條附表修正規定(您提供的PDF,5頁,未標發布日期)", "S11 臺北市殯葬管理處 遺體冰存費/停柩費一覽表(您提供的PDF,1~50天)", "S12 臺北市市立殯葬設施及服務收費基準表(自115年7月1日施行,您提供的PDF,36項)"]};
-/* 以下數值為暫定假設，請依安誠實際行情修改 */
-const ASSUME = {
-  hallHours: 3,                     // 告別式禮廳使用小時數(台北市按小時計費)
-  venueDaily: [3000, 8000],         // 會館每日使用費 [低, 高] (暫定，Excel 沒有此項行情)
-  sizes: [                          // 告別式人數 → 禮廳級別
-    {k:'s', label:'30人以下', cls:'丁'},
-    {k:'m', label:'31~60人', cls:'丙'},
-    {k:'l', label:'61~100人', cls:'乙'},
-    {k:'xl', label:'101人以上', cls:'甲'}
-  ]
-};
-const CITY = {tpe:'台北市', ntpc:'新北市', kl:'基隆市'};
-const DAYOPT = {tpe:['原價日','加價日'], ntpc:['減價日','原價日','加價日'], kl:[]};
-const fmt = n => Math.round(n).toLocaleString('zh-TW');
-const esc = s => String(s==null?'':s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const $ = (s,r=document)=>r.querySelector(s);
-const store = {
-  get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
-  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-};
-
-/* ---------- 公立規費計算(兩個分頁共用) ---------- */
-function feeUnit(row,res,di){const p=res?row.res:row.non;return Array.isArray(p)?p[di]:p}
-function feeAmount(city,row,qty,res,di){
-  const F=feeUnit(row,res,di), d=qty;
-  if(row.kind==='special'){
-    if(city==='kl'){
-      return (res&&d<=7)?0:(res?1:2)*(350*Math.min(d,10)+500*Math.max(Math.min(d,20)-10,0)+800*Math.max(d-20,0));
-    }
-    const cut=row.name.includes('停柩')?12:(city==='ntpc'?14:12);
-    if(d<=7) return res?0:0.5*F*d;
-    return F*Math.min(d,cut)+2*F*Math.max(d-cut,0);
-  }
-  return F*qty;
-}
-function dayIdx(city,dayType){const n=DAYOPT[city].length;return n?Math.min(dayType,n-1):0}
-
-/* ---------- 概算 ---------- */
-const RULES = (()=>{
-  const zh=s=>s.faith==='zh', all=()=>true;
-  const R=(name,when,qty)=>({name,when,qty:qty||(()=>1)});
-  return [
-    R('遺體運送',all),R('遺體袋',all),R('引魂師父',zh),R('誦腳尾經',zh),R('淨身',all),R('擇日',zh),
-    R('入殮師父',zh),R('壽衣旗袍',all),R('棺內用品',zh),R('西式棺木',all),R('死亡證書',all),
-    R('骨灰罐-防震',all),R('瓷相刻字',all),R('靈位用品',s=>zh(s)&&s.place==='hall'),
-    R('15吋相片',all),R('日式鮮花山 15尺',s=>s.decor==='hill'),R('三樣花',all),
-    R('出殯香銀燭',zh),R('三牲(葷)',zh),R('訃聞',all),R('直系孝服',zh),
-    R('出殯師父',zh),R('司儀',s=>s.mc),R('國樂隊',s=>s.band),R('孝女白琴',s=>s.girl),R('抬棺工人',all),
-    R('作七誦經',s=>zh(s)&&s.qi>0,s=>s.qi/2),
-    R('西式靈車',all)
-  ];
-})();
-const byName = Object.fromEntries(DATA.items.map(i=>[i.name,i]));
-
-function govLines(s,place){
-  const rows=DATA.fees[s.city].rows, di=dayIdx(s.city,s.dayType), res=s.res===1, out=[];
-  let cls=ASSUME.sizes.find(z=>z.k===s.size).cls;
-  if(s.city==='kl'&&cls==='丁')cls='丙';
-  const add=(row,qty,label)=>{if(!row)return;const a=feeAmount(s.city,row,qty,res,di);out.push({cat:'公立殯儀館規費',name:label||row.name,lo:a,hi:a})};
-  const H=ASSUME.hallHours;
-  if(s.city==='tpe'){
-    add(rows.find(r=>r.name===cls+'級禮廳使用費'),H);
-    add(rows.find(r=>r.name===cls+'級禮廳冷氣費'),H);
-    add(rows.find(r=>r.name.startsWith('清潔費')),1);
-  }else if(s.city==='ntpc'){
-    add(rows.find(r=>r.name===cls+'級禮廳使用費(含3小時)'),1);
-    add(rows.find(r=>r.name===cls+'級禮廳冷氣費(3小時內)'),1);
-  }else{
-    add(rows.find(r=>r.name===cls+'級禮堂使用費(含3小時)'),1);
-    add(rows.find(r=>r.name===cls+'級禮堂空調服務費(含3小時)'),1);
-    add(rows.find(r=>r.name==='丙級清潔維護管理費'),1);
-  }
-  if(place==='hall') add(rows.find(r=>r.name.includes('冰存')||r.name.includes('冷藏費')),s.days,'遺體冰存/冷藏('+s.days+'日)');
-  add(rows.find(r=>r.name==='遺體火化費'),1);
-  add(rows.find(r=>r.name.includes('許可證')||r.name.includes('許可書')),1);
-  return out;
-}
-function estimate(s,place){
-  const lines=[];
-  RULES.forEach(r=>{
-    const it=byName[r.name]; if(!it||it.lo==null||!r.when({...s,place}))return;
-    const q=r.qty(s);
-    lines.push({cat:it.cat,name:it.name+(q!==1?' ×'+q:''),lo:it.lo*q,hi:it.hi*q});
-  });
-  if(place==='venue') lines.push({cat:'靈位安置場地',name:'會館使用('+s.days+'日,暫定行情)',lo:ASSUME.venueDaily[0]*s.days,hi:ASSUME.venueDaily[1]*s.days});
-  govLines(s,place).forEach(l=>lines.push(l));
-  const lo=lines.reduce((a,l)=>a+l.lo,0), hi=lines.reduce((a,l)=>a+l.hi,0);
-  return {lines,lo,hi};
-}
-const PLACES=[
-  {k:'hall',label:'殯儀館(費用較親民)',short:'殯儀館',note:'含公立館遺體冰存與靈位用品'},
-  {k:'home',label:'自宅(無交通上問題)',short:'自宅',note:'不計冰存費；自宅搭棚、設備需由專人另行規劃，未計入'},
-  {k:'venue',label:'會館(隱密性高)',short:'會館',note:'會館每日費用為暫定假設，請以實際報價為準；以大眾區計算，獨立區另行報價'}
-];
-let S = Object.assign({city:'tpe',res:1,faith:'zh',place:'hall',days:7,qi:2,size:'m',dayType:0,decor:'hill',mc:true,band:false,girl:false}, store.get('anzhen_est',{}));
-
-function radio(name,val,label,checked,dis){
-  return `<label class="opt"><input type="radio" name="${name}" value="${esc(val)}" ${checked?'checked':''} ${dis?'disabled':''}><span>${esc(label)}</span></label>`;
-}
-function renderForm(){
-  if(S.faith!=='zh') S.qi=0;
-  const dayRow = DAYOPT[S.city].length ? `
-    <div class="q"><div class="ql">禮廳日別</div><div class="opts">${DAYOPT[S.city].map((d,i)=>radio('dayType',i,d,dayIdx(S.city,S.dayType)===i)).join('')}</div>
-    <p class="note">減價日、原價日、加價日由殯葬處每年公告，請依告別式日期確認。</p></div>` : '';
-  $('#form').innerHTML = `
-    <div class="q"><div class="ql">縣市</div><div class="opts">${Object.entries(CITY).map(([k,v])=>radio('city',k,v,S.city===k)).join('')}</div>
-      <p class="note">以各縣市殯葬管理處所設之禮廳為準。</p></div>
-    <div class="q"><div class="ql">亡者設籍</div><div class="opts">${radio('res',1,'設籍'+CITY[S.city],S.res===1)}${radio('res',0,'未設籍',S.res===0)}</div>
-      <p class="note">設籍與否會影響冰存費、火化費等公立規費。</p></div>
-    <div class="q"><div class="ql">宗教信仰</div><div class="opts">${radio('faith','zh','中式',S.faith==='zh')}${radio('faith','west','西式',S.faith==='west')}${radio('faith','none','無宗教',S.faith==='none')}</div></div>
-    <div class="q"><div class="ql">靈位安置</div><div class="opts">${PLACES.map(p=>radio('place',p.k,p.label,S.place===p.k)).join('')}</div>
-      <button class="linkbtn" id="showPlaces" type="button">查看比較表</button>
-      <p class="note">殯儀館、會館以停靈天數估算(含供飯費用)。</p></div>
-    <div class="q"><div class="ql">停靈天數</div><div><div class="stepper"><button type="button" data-step="-1" aria-label="減少一天">−</button><output id="daysOut">${S.days} 日</output><button type="button" data-step="1" aria-label="增加一天">＋</button></div></div>
-      <p class="note">各縣市規定，設籍者 7 日內免收冰存費，超過 7 日從第 1 日起計費。</p></div>
-    <div class="q"><div class="ql">做七</div><div class="opts">${[[0,'不需要'],[2,'2場(頭七、滿七)'],[4,'4場(頭七、三七、五七、滿七)'],[6,'6場(頭七至滿七)']].map(([v,l])=>radio('qi',v,l,S.qi===v,S.faith!=='zh')).join('')}</div>
-      <p class="note">${S.faith==='zh'?'含供品與場地費用。':'做七為中式儀式，選擇西式或無宗教時不計入。'}</p></div>
-    <div class="q"><div class="ql">告別式人數</div><div class="opts">${ASSUME.sizes.map(z=>radio('size',z.k,z.label,S.size===z.k)).join('')}</div>
-      <p class="note">依人數對應禮廳級別，如在自宅搭棚需洽專人規劃。</p></div>
-    ${dayRow}
-    <div class="q"><div class="ql">靈堂佈置</div><div class="opts">${radio('decor','hill','含日式鮮花山',S.decor==='hill')}${radio('decor','plain','簡約(僅三樣花)',S.decor==='plain')}</div>
-      <p class="note">鮮花山是影響預算最大的選項之一。</p></div>
-    <div class="q"><div class="ql">出殯儀式加項</div><div class="opts">
-      ${[['mc','司儀'],['band','國樂隊'],['girl','孝女白琴']].map(([k,l])=>`<label class="opt"><input type="checkbox" data-chk="${k}" ${S[k]?'checked':''}><span>${l}</span></label>`).join('')}</div></div>`;
-}
-function bar(label,lo,hi,max){
-  return `<li><div class="t"><span>${esc(label)}</span><span>${fmt(lo)} ~ ${fmt(hi)}</span></div><div class="track"><b style="width:${hi/max*100}%"></b><i style="width:${lo/max*100}%"></i></div></li>`;
-}
-function renderResult(){
-  const place=S.place, e=estimate(S,place);
-  const cats={}; e.lines.forEach(l=>{(cats[l.cat]=cats[l.cat]||{lo:0,hi:0});cats[l.cat].lo+=l.lo;cats[l.cat].hi+=l.hi});
-  const max=Math.max(...Object.values(cats).map(c=>c.hi),1);
-  const gov=cats['公立殯儀館規費']||{lo:0,hi:0};
-  const noPrice=DATA.items.filter(i=>i.lo==null&&i.name!=='市政府規費').map(i=>i.name);
-  $('#result').innerHTML=`
-    <div class="cap">您勾選的項目，預算區間為</div>
-    <div class="range"><small>NT$</small> ${fmt(e.lo)} <small>~</small> ${fmt(e.hi)} <small>元</small></div>
-    <div class="split"><span>公立殯儀館規費 <b>${fmt(gov.lo)}</b></span><span>業者服務與用品 <b>${fmt(e.lo-gov.lo)} ~ ${fmt(e.hi-gov.hi)}</b></span></div>
-    <ul class="bars">${Object.entries(cats).map(([k,c])=>bar(k,c.lo,c.hi,max)).join('')}</ul>
-    <details class="more"><summary>查看計入的 ${e.lines.length} 個項目</summary>
-      <table class="lines">${e.lines.map(l=>`<tr><td>${esc(l.name)}</td><td>${esc(l.cat)}</td><td>${fmt(l.lo)}${l.lo===l.hi?'':' ~ '+fmt(l.hi)}</td></tr>`).join('')}</table></details>
-    <details class="more"><summary>未計入的 ${noPrice.length} 個項目(查無公開行情)</summary>
-      <p class="hint">${noPrice.map(esc).join('、')}。這些項目請向業者詢價，或到「報價比對」填入報價。</p></details>
-    <p class="hint">以上費用為粗估值，實際金額會因各地習俗不同或配合家屬需求而增減。建議<a href="contact.html">前往聯絡我們</a>或透過官方 LINE，由專屬禮儀顧問進行專案評估。</p>`;
-  $('#sumbar').innerHTML=`<span>預算區間</span><b>NT$ ${fmt(e.lo)} ~ ${fmt(e.hi)}</b>`;
-  // 靈位安置比較
-  $('#placeBox').innerHTML=`<h2>靈位安置比較</h2><div class="tblwrap"><table class="grid"><thead><tr><th>安置方式</th><th class="n">預算區間</th><th>說明</th></tr></thead><tbody>${PLACES.map(p=>{const x=estimate(S,p.k);return `<tr class="${p.k===place?'sel':''}"><td><b>${p.short}</b></td><td class="n">${fmt(x.lo)} ~ ${fmt(x.hi)}</td><td>${esc(p.note)}</td></tr>`}).join('')}</tbody></table></div><p class="hint">其他選項(宗教、人數、做七等)沿用目前設定；會館以大眾區計算，獨立區另行報價。</p>`;
-  store.set('anzhen_est',S);
-}
-function updateEst(){renderResult()}
-$('#form').addEventListener('change',e=>{
-  const t=e.target;
-  if(t.type==='radio'){
-    const n=t.name, v=t.value;
-    if(['res','qi'].includes(n)) S[n]=+v;
-    else if(n==='dayType') S.dayType=+v;
-    else S[n]=v;
-    if(n==='city'||n==='faith'){renderForm()}
-    renderResult();
-  }else if(t.dataset.chk){S[t.dataset.chk]=t.checked;renderResult()}
-});
-$('#form').addEventListener('click',e=>{
-  const b=e.target.closest('[data-step]');
-  if(b){S.days=Math.min(60,Math.max(1,S.days+ +b.dataset.step));$('#daysOut').textContent=S.days+' 日';renderResult();return}
-  if(e.target.id==='showPlaces'){const box=$('#placeBox');box.hidden=!box.hidden;if(!box.hidden)box.scrollIntoView({behavior:'smooth',block:'nearest'})}
-});
-
-/* ---------- 報價比對 ---------- */
-const C = Object.assign({qty:{},quote:{},rq:{},rk:{},tip:{},fq:{},city:'tpe',res:1,dayType:1}, store.get('anzhen_cmp',{}));
-const CATS=[...new Set(DATA.items.map(i=>i.cat))].filter(c=>c!=='市政府規費');
-function itemQty(i){return C.qty[i]!==undefined?C.qty[i]:DATA.items[i].qty}
-function feeQty(city,i){const k=city+':'+i;return C.fq[k]!==undefined?C.fq[k]:DATA.fees[city].rows[i].qty}
-function numIn(id,val,cls){return `<input class="in ${cls||''}" inputmode="decimal" type="text" id="${id}" value="${val===undefined||val===null||val===''?'':val}">`}
-function status(it,k){
-  if(k===''||k==null)return ['',''];
-  if(it.lo==null||it.hi==null)return ['無參考區間','na'];
-  return k>it.hi?['高於行情','hi']:k<it.lo?['低於行情','lo']:['在行情內','in'];
-}
-function renderCompare(){
-  const items=DATA.items;
-  let html=`<div class="kpis" id="kpis"></div>
-  <div class="toolbar">
-    <label>政府規費縣市 <select id="cCity">${Object.entries(CITY).map(([k,v])=>`<option value="${k}" ${C.city===k?'selected':''}>${v}</option>`).join('')}</select></label>
-    <label>亡者 <select id="cRes"><option value="1" ${C.res===1?'selected':''}>設籍該市</option><option value="0" ${C.res===0?'selected':''}>未設籍</option></select></label>
-    <span id="cDayWrap"></span>
-    <button class="btn" id="cCopy" type="button">複製成表格文字</button>
-    <button class="btn warn" id="cReset" type="button">清除填寫內容</button>
-  </div>
-  <div id="copyOut"></div>`;
-  CATS.forEach(cat=>{
-    html+=`<details class="sec" open><summary><span>${esc(cat)}</span><span id="sub-${esc(cat)}"></span></summary><div class="tblwrap"><table class="grid"><thead><tr>
-      <th>品名</th><th>單位</th><th class="n">參考價(低~高)</th><th class="n">數量</th><th class="n">預估金額(低~高)</th><th class="n">業者單價</th><th class="n">報價金額</th><th>與行情比較</th></tr></thead><tbody>`;
-    items.forEach((it,i)=>{ if(it.cat!==cat)return;
-      html+=`<tr><td>${esc(it.name)}${it.basis?`<span class="sub">${esc(it.basis)}</span>`:''}${it.note?`<span class="sub">${esc(it.note)}</span>`:''}</td>
-        <td>${esc(it.unit||'')}</td>
-        <td class="n">${it.lo==null?'<span class="sub">查無行情</span>':fmt(it.lo)+(it.hi!==it.lo?' ~ '+fmt(it.hi):'')}</td>
-        <td class="n">${numIn('q'+i,itemQty(i))}</td>
-        <td class="n" id="e${i}"></td>
-        <td class="n">${numIn('k'+i,C.quote[i],'w')}</td>
-        <td class="n" id="a${i}"></td><td id="s${i}"></td></tr>`;});
-    html+=`</tbody></table></div></details>`;
-  });
-  html+=`<details class="sec" open><summary><span>市政府規費(公立殯儀館)</span><span id="sub-gov"></span></summary><div class="tblwrap"><table class="grid"><thead><tr><th>項目</th><th>對應明細單品名</th><th>單位</th><th class="n">單價</th><th class="n">數量</th><th class="n">金額</th></tr></thead><tbody id="govBody"></tbody></table></div>
-  <p class="hint">規費若與業者報價的同類項目(遺體運送、淨身、入殮等)重複，請把重複項目的數量改為 0。</p></details>`;
-  html+=`<details class="sec" open><summary><span>退回部分(未使用、可退回廠商者)</span><span id="sub-ref"></span></summary><div class="tblwrap"><table class="grid"><thead><tr><th>品名</th><th>單位</th><th class="n">數量</th><th class="n">單價</th><th class="n">退回金額</th></tr></thead><tbody>${DATA.refunds.map((r,i)=>`<tr><td>${esc(r.name)}</td><td>${esc(r.unit||'')}</td><td class="n">${numIn('rq'+i,C.rq[i])}</td><td class="n">${numIn('rk'+i,C.rk[i])}</td><td class="n" id="ra${i}"></td></tr>`).join('')}</tbody></table></div></details>`;
-  html+=`<details class="sec" open><summary><span>自備紅包(另列,不計入總計)</span><span id="sub-tip"></span></summary><div class="tblwrap"><table class="grid"><thead><tr><th>項目</th><th class="n">金額</th></tr></thead><tbody>${DATA.tips.map((t,i)=>`<tr><td>${esc(t)}</td><td class="n">${numIn('t'+i,C.tip[i],'w')}</td></tr>`).join('')}</tbody></table></div></details>`;
-  html+=`<div class="notes"><b>使用說明與提醒</b><ul>${DATA.notes.filter(n=>/^[1-6]\. |^•/.test(n)&&!/新北市分頁|台北市分頁|基隆市分頁|「台北市」/.test(n)).map(n=>`<li>${esc(n.replace(/^(\d\. |• )/,''))}</li>`).join('')}</ul></div>`;
-  $('#cmp').innerHTML=html;
-  renderGov();recalc();
-}
-function renderGov(){
-  const fe=DATA.fees[C.city], di=dayIdx(C.city,C.dayType);
-  $('#cDayWrap').innerHTML = DAYOPT[C.city].length?`<label>禮廳日別 <select id="cDay">${DAYOPT[C.city].map((d,i)=>`<option value="${i}" ${di===i?'selected':''}>${d}</option>`).join('')}</select></label>`:'';
-  $('#govBody').innerHTML=fe.rows.map((r,i)=>`<tr><td>${esc(r.name)}${r.note?`<span class="sub">${esc(r.note)}</span>`:''}</td><td>${esc(r.map||'')}</td><td>${esc(r.unit||'')}</td><td class="n" id="gu${i}"></td><td class="n">${numIn('g'+i,feeQty(C.city,i))}</td><td class="n" id="ga${i}"></td></tr>`).join('');
-}
-const num=v=>{const x=parseFloat(String(v).replace(/,/g,''));return isNaN(x)?'':x};
-function recalc(){
-  const items=DATA.items, cs={}; let sumLo=0,sumHi=0,sumQ=0;
-  items.forEach((it,i)=>{
-    if(it.cat==='市政府規費')return;
-    const q=num($('#q'+i).value), k=num($('#k'+i).value);
-    C.qty[i]=q===''?0:q; C.quote[i]=k;
-    const lo=it.lo!=null&&q!==''?q*it.lo:'', hi=it.hi!=null&&q!==''?q*it.hi:'', a=k!==''&&q!==''?q*k:'';
-    $('#e'+i).textContent=lo===''?'':fmt(lo)+(hi!==lo?' ~ '+fmt(hi):'');
-    $('#a'+i).textContent=a===''?'':fmt(a);
-    const [t,c]=status(it,k); $('#s'+i).innerHTML=t?`<span class="badge b-${c}">${t}</span>`:'';
-    const o=cs[it.cat]=cs[it.cat]||{lo:0,hi:0,a:0};
-    o.lo+=lo||0;o.hi+=hi||0;o.a+=a||0; sumLo+=lo||0;sumHi+=hi||0;sumQ+=a||0;
-  });
-  CATS.forEach(c=>{const o=cs[c]||{lo:0,hi:0,a:0};$('#sub-'+c).textContent=`預估 ${fmt(o.lo)} ~ ${fmt(o.hi)}　報價 ${fmt(o.a)}`});
-  // 規費
-  const fe=DATA.fees[C.city], di=dayIdx(C.city,C.dayType), res=C.res===1; let gov=0;
-  fe.rows.forEach((r,i)=>{
-    const q=num($('#g'+i).value); C.fq[C.city+':'+i]=q===''?0:q;
-    $('#gu'+i).textContent=r.kind==='special'?'依日數計':fmt(feeUnit(r,res,di));
-    const a=feeAmount(C.city,r,q===''?0:q,res,di); gov+=a; $('#ga'+i).textContent=fmt(a);
-  });
-  $('#sub-gov').textContent=`${CITY[C.city]}　${fmt(gov)}`;
-  let ref=0; DATA.refunds.forEach((r,i)=>{const q=num($('#rq'+i).value),k=num($('#rk'+i).value);C.rq[i]=q;C.rk[i]=k;const a=q!==''&&k!==''?q*k:0;ref+=a;$('#ra'+i).textContent=a?fmt(a):''});
-  $('#sub-ref').textContent='合計 '+fmt(ref);
-  let tip=0; DATA.tips.forEach((r,i)=>{const v=num($('#t'+i).value);C.tip[i]=v;tip+=v||0});
-  $('#sub-tip').textContent='合計 '+fmt(tip);
-  const pay=sumQ+gov-ref;
-  $('#kpis').innerHTML=`
-    <div class="kpi"><div class="cap">業者項目預估(低~高)</div><div class="v">${fmt(sumLo)} ~ ${fmt(sumHi)}</div></div>
-    <div class="kpi"><div class="cap">業者報價合計</div><div class="v">${fmt(sumQ)}</div></div>
-    <div class="kpi"><div class="cap">政府規費(${CITY[C.city]})</div><div class="v">${fmt(gov)}</div></div>
-    <div class="kpi"><div class="cap">退回部分(扣除)</div><div class="v">${fmt(ref)}</div></div>
-    <div class="kpi main"><div class="cap">應付總計</div><div class="v">${fmt(pay)}</div></div>
-    <div class="kpi"><div class="cap">含紅包總支出</div><div class="v">${fmt(pay+tip)}</div></div>`;
-  C._gov=gov; store.set('anzhen_cmp',{...C,_gov:undefined});
-}
-$('#cmp').addEventListener('input',e=>{if(e.target.classList.contains('in'))recalc()});
-$('#cmp').addEventListener('change',e=>{
-  if(e.target.id==='cCity'){C.city=e.target.value;C.dayType=DAYOPT[C.city].length>1?1:0;renderGov();recalc()}
-  else if(e.target.id==='cRes'){C.res=+e.target.value;recalc()}
-  else if(e.target.id==='cDay'){C.dayType=+e.target.value;renderGov();recalc()}
-});
-let resetArmed=false;
-$('#cmp').addEventListener('click',e=>{
-  if(e.target.id==='cReset'){
-    if(!resetArmed){resetArmed=true;e.target.textContent='再按一次確認清除';setTimeout(()=>{resetArmed=false;const b=$('#cReset');if(b)b.textContent='清除填寫內容'},4000);return}
-    Object.assign(C,{qty:{},quote:{},rq:{},rk:{},tip:{},fq:{}});resetArmed=false;renderCompare();
-  }
-  if(e.target.id==='cCopy'){
-    const rows=[['分類','品名','單位','參考價低','參考價高','數量','預估低','預估高','業者單價','報價金額','與行情比較']];
-    DATA.items.forEach((it,i)=>{if(it.cat==='市政府規費')return;const q=C.qty[i]??it.qty,k=C.quote[i]??'';const [t]=status(it,k);
-      rows.push([it.cat,it.name,it.unit||'',it.lo??'',it.hi??'',q,it.lo!=null?q*it.lo:'',it.hi!=null?q*it.hi:'',k,k!==''?q*k:'',t])});
-    rows.push(['市政府規費',CITY[C.city],'項','','','','','','',C._gov,'']);
-    const text=rows.map(r=>r.join('\t')).join('\n');
-    const show=()=>{$('#copyOut').innerHTML='<p class="hint">瀏覽器不允許自動複製，請在下方全選後手動複製(Ctrl/Cmd + A, C)，貼到 Excel。</p><textarea class="copyarea" id="ta" readonly></textarea>';const ta=$('#ta');ta.value=text;ta.focus();ta.select()};
-    try{navigator.clipboard.writeText(text).then(()=>{$('#copyOut').innerHTML='<p class="hint">已複製，可以直接貼到 Excel。</p>'},show)}catch(err){show()}
-  }
-});
-
-/* ---------- 分頁 ---------- */
-function setTab(t,push){
-  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));
-  $('#estimate').hidden=t!=='estimate';$('#compare').hidden=t!=='compare';
-  document.body.classList.toggle('on-est',t==='estimate');
-  if(t==='compare'&&!$('#cmp').children.length)renderCompare();
-}
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
-$('#foot').textContent='參考價來自公開資料與各市殯葬管理處收費標準，僅供粗估，不等同任何業者實際報價。殯葬管理條例第43條：書面契約未載明的費用，業者無請求權，簽約前請核對明細。';
-renderForm();renderResult();
-setTab(location.hash==='#compare'?'compare':'estimate');
-
-/* ---------- 傳送到家族 LINE 群組 ---------- */
-const SHARE_DEFAULT = '我找到一個治喪費用試算工具，可以依縣市、設籍、宗教信仰、靈位安置與告別式規模，快速概算預算區間。大家一起看看，有想法再討論。';
-const rangeTxt = (lo,hi) => lo===hi ? fmt(lo) : fmt(lo)+' ~ '+fmt(hi);
-function buildShareSummary(){
-  let e;
-  try{ e = estimate(S,S.place); }catch(err){ return ''; }
-  if(!e || !e.lines || !e.lines.length) return '';
-  const faith = {zh:'中式',west:'西式',none:'無宗教'}[S.faith] || '';
-  const pl = PLACES.find(p=>p.k===S.place) || PLACES[0];
-  const sz = ASSUME.sizes.find(z=>z.k===S.size) || ASSUME.sizes[0];
-  const dayLabel = DAYOPT[S.city].length ? DAYOPT[S.city][dayIdx(S.city,S.dayType)] : '';
-  const extras = [S.mc&&'司儀', S.band&&'國樂隊', S.girl&&'孝女白琴'].filter(Boolean);
-  const plan = [
-    CITY[S.city],
-    S.res===1 ? '亡者設籍'+CITY[S.city] : '亡者未設籍',
-    faith,
-    '靈位安置：'+pl.short+'（停靈 '+S.days+' 日）',
-    '告別式 '+sz.label+'（'+sz.cls+'級禮廳）',
-    dayLabel && '禮廳日別：'+dayLabel,
-    '靈堂：'+(S.decor==='hill'?'含日式鮮花山':'簡約（僅三樣花）'),
-    (S.faith==='zh' && S.qi>0) ? '做七 '+S.qi+' 場' : '',
-    extras.length ? '出殯加項：'+extras.join('、') : ''
-  ].filter(Boolean).join('｜');
-  const cats = {};
-  e.lines.forEach(l=>{ const c = cats[l.cat] = cats[l.cat] || {lo:0,hi:0}; c.lo+=l.lo; c.hi+=l.hi; });
-  const gov = cats['公立殯儀館規費'] || {lo:0,hi:0};
-  const top = e.lines.slice().sort((a,b)=>b.hi-a.hi).slice(0,5);
-  const out = [
-    '【治喪費用試算摘要】',
-    '方案：'+plan,
-    '',
-    '預估總金額：NT$ '+fmt(e.lo)+' ~ '+fmt(e.hi)+' 元',
-    '・公立殯儀館規費：'+fmt(gov.lo)+(gov.hi!==gov.lo?' ~ '+fmt(gov.hi):'')+' 元',
-    '・業者服務與用品：'+fmt(e.lo-gov.lo)+' ~ '+fmt(e.hi-gov.hi)+' 元',
-    '',
-    '各類別小計：'
-  ];
-  Object.entries(cats).forEach(([k,c])=>out.push('・'+k+'：'+rangeTxt(c.lo,c.hi)+' 元'));
-  out.push('', '金額較高的前 '+top.length+' 項：');
-  top.forEach((l,i)=>out.push((i+1)+'. '+l.name+'：'+rangeTxt(l.lo,l.hi)+' 元'));
-  out.push('', '※ 以上為粗估值，實際金額會因各地習俗與家屬需求而增減。');
-  return out.join('\n');
-}
-function shareEstimate(){
-  if(typeof window.shareToLineGroup!=='function') return;
-  const text = buildShareSummary();
-  window.shareToLineGroup(text || SHARE_DEFAULT);
-}
-/* ---------- 列印 ---------- */
-(function(){
-  window.addEventListener('beforeprint',function(){document.querySelectorAll('#calc details').forEach(function(d){d.setAttribute('data-was',d.open?'1':'0');d.open=true;});});
-  window.addEventListener('afterprint',function(){document.querySelectorAll('#calc details[data-was]').forEach(function(d){d.open=d.getAttribute('data-was')==='1';d.removeAttribute('data-was');});});
-  var items=document.querySelectorAll('.reveal');
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.1});items.forEach(function(el){io.observe(el);});}else{items.forEach(function(el){el.classList.add('show');});}
-})();
-
-</script>
 </body></html>
