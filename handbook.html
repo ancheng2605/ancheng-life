@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>治喪安心手札｜安誠生命禮儀</title>
+<meta name="description" content="安誠治喪安心手札：四階段互動待辦檢核表（可記憶進度）、頭七・滿七・百日・對年日期推算器，以及內政部殯葬定型化契約查驗入口。">
+<style>
+:root{--navy:#1B365D;--navy-deep:#14284a;--cream:#F9F8F5;--gold:#B89558;--gold-soft:#dccaa4;--green:#2D6A4F;--green-deep:#25583f;--text:#2a3441;--muted:#6b7580;--line:#e6e1d6;--radius:14px;--shadow:0 12px 36px rgba(27,54,93,.10);--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Noto Serif TC","PingFang TC","Microsoft JhengHei",serif;color:var(--text);background:var(--cream);line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92%);margin:0 auto}
+section{padding:80px 0}
+.eyebrow{font-family:var(--sans);color:var(--gold);letter-spacing:.35em;font-size:.82rem;text-align:center;margin-bottom:10px}
+.section-title{text-align:center;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);letter-spacing:.12em;font-weight:600}
+.section-title:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin:18px auto 0}
+.section-desc{text-align:center;color:var(--muted);max-width:660px;margin:18px auto 0;font-family:var(--sans);font-size:.96rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-family:var(--sans);font-size:.95rem;font-weight:500;letter-spacing:.05em;cursor:pointer;border:1px solid transparent;transition:.3s ease}
+.btn svg{width:22px;height:19px;flex:none}
+.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#a3864f;transform:translateY(-2px)}
+.btn-line{background:var(--green);color:#fff;border-color:var(--gold)}.btn-line:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:var(--gold-soft)}.btn-ghost:hover{background:var(--gold);border-color:var(--gold)}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}.btn-navy:hover{background:var(--navy-deep);transform:translateY(-2px)}
+.btn-out{background:#fff;color:var(--navy);border-color:var(--gold)}.btn-out:hover{background:var(--gold);color:#fff;transform:translateY(-2px)}
+
+.page-hero{position:relative;padding:118px 0 64px;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(20,40,74,.80),rgba(27,54,93,.90)),url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2000&q=80") center/cover,#1B365D}
+.print-top{position:absolute;top:84px;right:4%}
+.crumb{font-family:var(--sans);font-size:.86rem;letter-spacing:.06em;color:#c9cfd5;margin-bottom:26px}
+.crumb a{color:var(--gold-soft)}.crumb a:hover{text-decoration:underline}.crumb span{margin:0 8px;color:#8c97a1}
+.page-hero .eyebrow{color:var(--gold-soft)}
+.page-hero h1{font-size:clamp(1.9rem,4.4vw,2.8rem);letter-spacing:.14em;font-weight:600}
+.page-hero h1:after{content:"";display:block;width:60px;height:2px;background:var(--gold);margin:20px auto 0}
+.page-hero .lead{font-family:var(--sans);color:#e9e6de;max-width:640px;margin:16px auto 0;letter-spacing:.06em}
+
+.jump{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px}
+.jump a{font-family:var(--sans);font-size:.9rem;padding:8px 20px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);background:#fff;transition:.3s}
+.jump a:hover{background:var(--gold);color:#fff}
+
+/* 檢核表 */
+.progress{max-width:860px;margin:36px auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 26px;font-family:var(--sans);box-shadow:var(--shadow)}
+.progress-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:.94rem;color:var(--navy)}
+.progress-top b{font-size:1.2rem}
+.bar{height:8px;background:#efe8d8;border-radius:4px;margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+.tools-row{max-width:860px;margin:18px auto 0;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.stage{max-width:860px;margin:28px auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px;box-shadow:0 6px 24px rgba(27,54,93,.06)}
+.stage h3{font-size:1.25rem;color:var(--navy);letter-spacing:.08em;display:flex;align-items:center;gap:12px;margin-bottom:4px}
+.stage h3 i{font-style:normal;flex:none;width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:inline-flex;align-items:center;justify-content:center;font-size:.95rem;font-family:var(--sans)}
+.stage .sub-d{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 16px 48px}
+.stage .cnt{margin-left:auto;font-family:var(--sans);font-size:.8rem;color:var(--gold);border:1px solid var(--gold-soft);border-radius:999px;padding:1px 12px;font-weight:400}
+.check{list-style:none;font-family:var(--sans);font-size:.95rem}
+.check li{border-top:1px solid var(--line)}
+.check li:first-child{border-top:0}
+.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.7;padding:11px 4px}
+.check input{margin-top:.4em;width:18px;height:18px;accent-color:var(--green);flex:none}
+.check input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold)}
+.check b{color:var(--navy);font-weight:600}
+.note{font-family:var(--sans);font-size:.9rem;background:#f4efe3;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 16px;color:#5a5446;margin-top:16px;line-height:1.8}
+.note b{color:var(--navy)}
+
+/* 日期推算器 */
+.alt{background:#fff}
+.calc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);max-width:860px;margin:44px auto 0}
+.alt .calc-card{background:var(--cream)}
+.calc-row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
+.field{flex:1;min-width:200px;font-family:var(--sans)}
+.field label{display:block;font-size:.88rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
+.field input{width:100%;font:inherit;font-size:.96rem;color:var(--text);background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.field input:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,149,88,.2)}
+.res{margin-top:26px;display:none}.res.show{display:block}
+.lun{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin-bottom:8px}.lun b{color:var(--navy)}
+.tbl-wrap{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.93rem;min-width:560px}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+.tbl th{color:var(--gold);letter-spacing:.14em;font-size:.8rem;font-weight:500;white-space:nowrap}
+.tbl td:first-child{white-space:nowrap;color:var(--navy);font-weight:600}
+.tbl td:nth-child(2){white-space:nowrap}
+
+/* 契約 */
+.contract{max-width:860px;margin:44px auto 0;background:#fff;border:1px solid var(--gold);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow)}
+.contract-in{border:1px solid var(--gold-soft);border-radius:8px;padding:38px 40px;text-align:center}
+.contract-in h3{color:var(--navy);font-size:1.3rem;letter-spacing:.12em;margin-bottom:12px}
+.contract-in p{font-family:var(--sans);color:var(--muted);font-size:.95rem;max-width:620px;margin:0 auto}
+.pledge{margin:20px auto 0;max-width:620px;background:var(--cream);border:1px solid var(--gold-soft);border-radius:10px;padding:14px 18px;color:var(--navy);letter-spacing:.06em;font-weight:600;font-family:var(--sans);font-size:.95rem}
+.contract-in .btn{margin-top:24px}
+.bottom-print{text-align:center;margin-top:44px}
+
+.cta{background:var(--navy);color:#fff;text-align:center}
+.cta .section-title{color:#fff}
+.cta p{font-family:var(--sans);color:#d7dce0;max-width:620px;margin:18px auto 0}
+.cta-actions{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:960px){
+ section{padding:60px 0}.page-hero{padding:104px 0 52px}
+ .print-top{position:static;margin-top:22px}
+ .stage{padding:24px 18px}.stage .sub-d{margin-left:0}
+ .calc-card{padding:24px 18px}.contract-in{padding:28px 18px}
+ .cta-actions .btn{width:100%;max-width:340px}.calc-row .btn{width:100%}
+ .tbl td:first-child,.tbl td:nth-child(2){white-space:normal}
+}
+@media print{
+ #global-header,#global-footer,#global-mobile-bar,#ac-top,.print-top,.bottom-print,.jump,.cta,.tools-row,.calc-row .btn,.contract-in .btn{display:none!important}
+ body{background:#fff;padding:0!important}.reveal{opacity:1!important;transform:none!important}
+ section{padding:14px 0!important}.alt{background:#fff}
+ .page-hero{padding:10px 0!important;background:#fff!important;color:#000!important}
+ .page-hero h1,.page-hero .lead,.page-hero .eyebrow,.crumb,.crumb a{color:#000!important}
+ .stage,.calc-card,.contract,.progress{box-shadow:none;break-inside:avoid}
+ .tbl{min-width:0}
+}
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ln" viewBox="0 0 32 28"><ellipse cx="16" cy="12.5" rx="14.5" ry="11" fill="#fff"/><path d="M9.5 20.5 L8 27 L16.5 22.5 Z" fill="#fff"/><text x="16" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.6" font-weight="900" letter-spacing="-.2" fill="#1f4d39">LINE</text></symbol></svg>
+
+<div id="global-header"></div>
+
+<main id="top">
+<section class="page-hero"><div class="container">
+<button type="button" class="btn btn-ghost print-top" data-print>🖨 列印安心手札</button>
+<nav class="crumb" aria-label="麵包屑導覽"><a href="index.html">安誠生命禮儀</a><span>&gt;</span><a href="services.html">禮儀服務</a><span>&gt;</span>治喪安心手札</nav>
+<div class="eyebrow">PEACE OF MIND HANDBOOK</div>
+<h1>治喪安心手札</h1>
+<p class="lead">待辦清單、重要日期、契約查驗，三個小工具陪您一步一步安心完成。</p>
+</div></section>
+
+<section id="checklist"><div class="container">
+<div class="eyebrow">INTERACTIVE CHECKLIST</div>
+<h2 class="section-title reveal">四階段待辦檢核表</h2>
+<p class="section-desc reveal">點選項目即可打勾，進度會自動記在這台裝置的瀏覽器中，下次回來可接續查看。</p>
+<div class="jump"><a href="#checklist">待辦檢核表</a><a href="#dates">日期推算器</a><a href="#contract">契約查驗</a></div>
+
+<div class="progress reveal"><div class="progress-top"><span>整體完成進度</span><span><b id="pDone">0</b> / <span id="pTotal">0</span> 項（<span id="pPct">0</span>%）</span></div><div class="bar"><i id="pBar"></i></div></div>
+<div class="tools-row"><button type="button" class="btn btn-out" id="resetBtn">一鍵清除重設</button></div>
+
+<div class="stage reveal" data-stage="1">
+<h3><i>1</i>臨終與接運<span class="cnt"></span></h3>
+<p class="sub-d">第一時間先穩住心情，其餘交給專屬禮儀顧問協助。</p>
+<ul class="check">
+<li><label><input type="checkbox" data-k="s1a"><span><b>取得死亡證明書</b>：醫院病逝由醫師開立；在家離世且死因不明者須報警相驗</span></label></li>
+<li><label><input type="checkbox" data-k="s1b"><span><b>申請死亡證明書 15 份</b>：除戶、火化、保險、銀行、津貼等都會用到</span></label></li>
+<li><label><input type="checkbox" data-k="s1c"><span><b>聯絡專屬禮儀顧問</b>，安排接運與大體安置地點</span></label></li>
+<li><label><input type="checkbox" data-k="s1d"><span><b>依宗教習慣安排助念或禱告</b>（佛道教、基督教、天主教或無宗教）</span></label></li>
+<li><label><input type="checkbox" data-k="s1e"><span><b>通知至親與家族長輩</b>，確認主事者與聯絡窗口</span></label></li>
+<li><label><input type="checkbox" data-k="s1f"><span><b>備妥逝者證件</b>：身分證、健保卡、戶籍資料</span></label></li>
+</ul></div>
+
+<div class="stage reveal" data-stage="2">
+<h3><i>2</i>豎靈與治喪協調<span class="cnt"></span></h3>
+<p class="sub-d">這一階段最需要溝通，簽約前務必逐項核對。</p>
+<ul class="check">
+<li><label><input type="checkbox" data-k="s2a"><span><b>確認儀式規模、宗教形式與預算</b>，家族先取得共識</span></label></li>
+<li><label><input type="checkbox" data-k="s2b"><span><b>預約殯儀館冰櫃、禮廳與火化時段</b>（公立設施常需排隊）</span></label></li>
+<li><label><input type="checkbox" data-k="s2c"><span><b>逐項核對服務契約</b>：項目、數量、單價、總價均載明，並索取收費憑證</span></label></li>
+<li><label><input type="checkbox" data-k="s2d"><span><b>備妥清晰遺照</b>（紙本或高解析電子檔）</span></label></li>
+<li><label><input type="checkbox" data-k="s2e"><span><b>擇日擇時</b>：入殮、告別奠禮、火化或安葬時段</span></label></li>
+<li><label><input type="checkbox" data-k="s2f"><span><b>設置靈堂與每日供奉</b>：靈位、香案、鮮花水果、拜飯</span></label></li>
+<li><label><input type="checkbox" data-k="s2g"><span><b>製作訃聞並通知親友</b>，安排治喪期間接待與人力</span></label></li>
+</ul></div>
+
+<div class="stage reveal" data-stage="3">
+<h3><i>3</i>告別奠禮與火化安葬<span class="cnt"></span></h3>
+<p class="sub-d">莊重送行，其餘場務由專業禮儀服務團隊協助。</p>
+<ul class="check">
+<li><label><input type="checkbox" data-k="s3a"><span><b>確認告別奠禮流程</b>：家奠、公祭、瞻仰遺容、封棺、發引</span></label></li>
+<li><label><input type="checkbox" data-k="s3b"><span><b>安排司儀、孝服孝誌、簽名簿與奠儀收受</b></span></label></li>
+<li><label><input type="checkbox" data-k="s3c"><span><b>確認火化或埋葬許可已申請</b></span></label></li>
+<li><label><input type="checkbox" data-k="s3d"><span><b>決定安葬方式</b>：納骨塔位、寺廟安奉或樹葬、花葬、海葬等環保葬</span></label></li>
+<li><label><input type="checkbox" data-k="s3e"><span><b>準備骨灰罐，並安排撿骨與進塔擇日</b></span></label></li>
+<li><label><input type="checkbox" data-k="s3f"><span><b>安排做七或其他追思形式</b>（可依家庭意願簡化）</span></label></li>
+</ul></div>
+
+<div class="stage reveal" data-stage="4">
+<h3><i>4</i>後續除戶與津貼申請<span class="cnt"></span></h3>
+<p class="sub-d">喪禮結束後的文件事項，請留意各項申報期限。</p>
+<ul class="check">
+<li><label><input type="checkbox" data-k="s4a"><span><b>戶政事務所辦理死亡登記（除戶）</b>：依規定於事實發生後 30 日內申報</span></label></li>
+<li><label><input type="checkbox" data-k="s4b"><span><b>申請喪葬津貼與保險理賠</b>：勞保、國保、公保等，請依各機關最新規定辦理</span></label></li>
+<li><label><input type="checkbox" data-k="s4c"><span><b>銀行、保險、電信與各項帳戶通知</b>與後續處理</span></label></li>
+<li><label><input type="checkbox" data-k="s4d"><span><b>整理遺產清單</b>：存摺、不動產與重要契約</span></label></li>
+<li><label><input type="checkbox" data-k="s4e"><span><b>遺產稅申報</b>：依規定於死亡之日起 6 個月內辦理</span></label></li>
+<li><label><input type="checkbox" data-k="s4f"><span><b>記下百日、對年、三年與合爐日期</b>，可使用下方日期推算器</span></label></li>
+</ul>
+<div class="note"><b>貼心提醒：</b>各項津貼與申報時效依主管機關規定而異，以上為一般常見提醒；專屬禮儀顧問也會主動協助提醒。</div>
+</div>
+</div></section>
+
+<section id="dates" class="alt"><div class="container">
+<div class="eyebrow">DATE HELPER</div>
+<h2 class="section-title reveal">頭七・滿七・百日・對年日期推算器</h2>
+<p class="section-desc reveal">輸入往生日期（國曆），即可參考重要祭祀日期。僅供參考，實際日期請以擇日為準。</p>
+<div class="calc-card reveal">
+<div class="calc-row">
+<div class="field"><label for="dod">往生日期（國曆）</label><input type="date" id="dod"></div>
+<button class="btn btn-gold" type="button" id="calcBtn">計算參考日期</button>
+</div>
+<div class="res" id="res">
+<p class="lun" id="lun"></p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>項目</th><th>參考日期（國曆）</th><th>禮俗提醒</th></tr></thead><tbody id="resBody"></tbody></table></div>
+<div class="note"><b>提醒：</b>頭七、滿七、百日皆以往生當日為第 1 天起算；對年依「農曆往生日」推算，並受閏月與各地習俗影響。民間常有「寧前不後」的說法，也就是可提前辦理、不宜延後，是否採用請與家中長輩或專屬禮儀顧問確認，實際日期以擇日為準。</div>
+</div>
+<div class="note" id="calcErr" style="display:none"></div>
+</div>
+</div></section>
+
+<section id="contract"><div class="container">
+<div class="eyebrow">CONTRACT CHECK</div>
+<h2 class="section-title reveal">內政部殯葬定型化契約查驗</h2>
+<p class="section-desc reveal">簽約前，您可以自行到政府官方入口查詢殯葬服務定型化契約範本，與我們提供的契約逐項比對。</p>
+<div class="contract reveal"><div class="contract-in">
+<h3>簽約前，先自己查一查</h3>
+<p>內政部全國殯葬資訊入口網提供殯葬服務定型化契約範本等官方資訊。安誠於簽約前逐項說明服務內容與費用，並清楚載明於契約，歡迎您拿著契約對照查驗。</p>
+<div class="pledge">契約公開透明・尊重多元信仰・一對一專責陪伴</div>
+<a class="btn btn-navy" href="https://mort.moi.gov.tw/" target="_blank" rel="noopener noreferrer">前往內政部全國殯葬資訊入口網 ↗</a>
+</div></div>
+<div class="bottom-print"><button type="button" class="btn btn-navy" data-print>🖨 列印安心手札</button></div>
+</div></section>
+
+<section class="cta"><div class="container">
+<div class="eyebrow" style="color:var(--gold-soft)">NEED HELP?</div>
+<h2 class="section-title">需要有人陪您一起處理？</h2>
+<p>不論是臨時需要協助，或想提早了解生前禮儀諮詢，歡迎與我們聯繫，專屬禮儀顧問會耐心說明。</p>
+<div class="cta-actions"><a class="btn btn-gold" href="contact.html">前往聯絡我們</a><a class="btn btn-line" href="https://lin.ee/XWiZpny" target="_blank" rel="noopener noreferrer"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>官方 LINE 諮詢</a></div>
+</div></section>
+</main>
+
+<div id="global-footer"></div>
+<div id="global-mobile-bar"></div>
+
+<script src="common.js"></script>
+<script>
+(function(){
+ document.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.safePrintPage();});});
+ var items=document.querySelectorAll('.reveal');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}});},{threshold:.12});items.forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el);});}else{items.forEach(function(el){el.classList.add('show');});}
+})();
+
+/* ===== 互動檢核表 ===== */
+(function(){
+ var KEY='ancheng_handbook_v1',boxes=document.querySelectorAll('.check input[type=checkbox]');
+ function load(){try{var v=localStorage.getItem(KEY);return v?JSON.parse(v):{};}catch(e){return {};}}
+ function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+ var state=load();
+ function refresh(){
+  var done=0;boxes.forEach(function(b){if(b.checked)done++;});
+  document.getElementById('pDone').textContent=done;
+  document.getElementById('pTotal').textContent=boxes.length;
+  var pct=boxes.length?Math.round(done/boxes.length*100):0;
+  document.getElementById('pPct').textContent=pct;
+  document.getElementById('pBar').style.width=pct+'%';
+  document.querySelectorAll('.stage').forEach(function(s){
+   var bs=s.querySelectorAll('input[type=checkbox]'),d=0;bs.forEach(function(b){if(b.checked)d++;});
+   var c=s.querySelector('.cnt');if(c)c.textContent=d+' / '+bs.length;
+  });
+ }
+ boxes.forEach(function(b){
+  b.checked=!!state[b.getAttribute('data-k')];
+  b.addEventListener('change',function(){state[b.getAttribute('data-k')]=b.checked;if(!b.checked)delete state[b.getAttribute('data-k')];save(state);refresh();});
+ });
+ var rb=document.getElementById('resetBtn'),armed=false;
+ rb.addEventListener('click',function(){
+  if(!armed){armed=true;rb.textContent='再按一次確認清除';setTimeout(function(){armed=false;rb.textContent='一鍵清除重設';},4000);return;}
+  armed=false;rb.textContent='一鍵清除重設';state={};save(state);boxes.forEach(function(b){b.checked=false;});refresh();
+ });
+ window.addEventListener('beforeprint',function(){});
+ refresh();
+})();
+
+/* ===== 日期推算器 ===== */
+function lunarOf(d){
+ var p=new Intl.DateTimeFormat('en-u-ca-chinese',{month:'numeric',day:'numeric'}).formatToParts(d),m='',dd='';
+ p.forEach(function(x){if(x.type==='month')m=x.value;if(x.type==='day')dd=x.value;});
+ return {m:m,leap:/bis/i.test(m),n:parseInt(m,10),d:parseInt(dd,10)};
+}
+function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);}
+function anniv(start,years){
+ var t=lunarOf(start),base=new Date(start.getFullYear()+years,start.getMonth(),start.getDate(),12),i,c,l,best=null;
+ for(i=-35;i<=35;i++){c=addDays(base,i);l=lunarOf(c);
+  if(l.n===t.n&&!l.leap&&l.d===t.d)return c;
+  if(l.n===t.n&&!l.leap&&l.d===29&&t.d===30)best=c;}
+ return best;
+}
+(function(){
+ var btn=document.getElementById('calcBtn'),inp=document.getElementById('dod'),res=document.getElementById('res'),body=document.getElementById('resBody'),lun=document.getElementById('lun'),err=document.getElementById('calcErr');
+ function fmt(d){return d.toLocaleDateString('zh-TW',{year:'numeric',month:'long',day:'numeric',weekday:'long'});}
+ function row(a,b,c){return '<tr><td>'+a+'</td><td>'+b+'</td><td>'+c+'</td></tr>';}
+ btn.addEventListener('click',function(){
+  err.style.display='none';res.classList.remove('show');
+  if(!inp.value){err.textContent='請先選擇往生日期。';err.style.display='block';return;}
+  var p=inp.value.split('-'),s=new Date(+p[0],+p[1]-1,+p[2],12);
+  try{
+   var l=lunarOf(s),y1=anniv(s,1),h='';
+   lun.innerHTML='往生日期換算為農曆：<b>'+l.n+' 月 '+l.d+' 日'+(l.leap?'（閏月）':'')+'</b>';
+   h+=row('頭七（第 7 天）',fmt(addDays(s,6)),'首次做七，家屬可簡單祭拜或邀請法師誦經');
+   h+=row('滿七（第 49 天）',fmt(addDays(s,48)),'七七四十九日圓滿，常見為較完整的誦經與祭拜');
+   h+=row('百日（第 100 天）',fmt(addDays(s,99)),'喪禮後第一個重要祭祀；常見「寧前不後」');
+   h+=row('對年（滿一年）',y1?fmt(y1):'請洽專屬禮儀顧問擇日','依農曆往生日計算，可併同討論除靈；實際以擇日為準');
+   body.innerHTML=h;res.classList.add('show');
+  }catch(e){err.textContent='您的瀏覽器暫時無法換算農曆，請直接與專屬禮儀顧問聯繫擇日。';err.style.display='block';}
+ });
+})();
+</script>
+</body>
+</html>
