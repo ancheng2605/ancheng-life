@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>百日・對年・三年與合爐｜安誠生命禮儀</title>
-<meta name="description" content="安誠生命禮儀百日、對年、三年與合爐祭祀說明，附祭祀日期參考工具、合爐流程與常見問題。">
+<meta name="description" content="安誠生命禮儀百日、對年、三年與合爐祭祀說明，附祭祀日期參考工具、一鍵加入手機行事曆、合爐流程與常見問題。">
 <style>
 :root{
   --navy:#24303C;--navy-deep:#1a232d;--cream:#F8F7F4;--gold:#B59865;--gold-soft:#d9c9a6;--gold-text:#7a5f2f;
@@ -32,6 +32,8 @@ section.tight{padding:80px 0}
 .btn svg{width:20px;height:20px;flex:none}
 .btn-gold{background:#8f6f35;color:#fff}
 .btn-gold:hover{background:#7a5f2f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(122,95,47,.4)}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn-navy:hover{background:var(--navy-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(36,48,60,.3)}
 .btn-line{background:var(--green);color:#fff;border-color:var(--gold);letter-spacing:.05em}
 .btn-line:hover{background:var(--green-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 0 0 3px rgba(181,152,101,.2),0 8px 24px rgba(45,106,79,.45)}
 .btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
@@ -89,8 +91,8 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 .tbl th,.tbl td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top;color:var(--text)}
 .tbl th{color:var(--gold-text);letter-spacing:.14em;font-size:.84rem;font-weight:600}
 .tbl td:first-child{white-space:nowrap;color:var(--navy);font-weight:600}
-.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:10px 22px;margin-top:50px}
-.tbl-wrap .tbl{min-width:640px}
+.tbl-res-wrap{overflow-x:auto;margin-top:8px}
+.tbl-res-wrap .tbl{min-width:620px}
 .faq{max-width:860px;margin:50px auto 0}
 .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;transition:.3s}
 .faq details[open]{border-color:var(--gold);box-shadow:var(--shadow)}
@@ -106,29 +108,9 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 .flow .dot{width:64px;height:64px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:1rem;letter-spacing:.04em;border:4px solid var(--cream);box-shadow:0 0 0 1px var(--gold);transition:.4s;position:relative;z-index:1}
 .flow a:hover .dot{background:var(--gold);color:#fff;transform:scale(1.08)}
 .flow .t{display:block;font-family:var(--sans);font-size:.9rem;letter-spacing:.04em;color:var(--navy);line-height:1.55}
-.memo-card{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:36px 34px}
-.check{list-style:none;font-family:var(--sans);font-size:1rem}
-.check li{margin-bottom:10px}
-.check label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.7;min-height:48px;padding:6px 0}
-.check input{margin-top:.4em;width:20px;height:20px;accent-color:var(--green);flex:none}
-.check input:checked+span{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gold)}
-.check b{color:var(--navy);font-weight:600}
-.panel-sec{background:var(--cream)}
-.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:50px}
-.tab{min-height:48px;font-family:var(--sans);font-size:1rem;letter-spacing:.08em;padding:12px 28px;border-radius:999px;border:1px solid var(--gold-text);background:transparent;color:var(--navy);cursor:pointer;transition:.3s}
-.tab:hover{background:rgba(181,152,101,.14)}
-.tab[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.panel{display:none;margin-top:44px}
-.panel.active{display:block}
-.panel-intro{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 32px;font-family:var(--sans);color:var(--muted);font-size:1rem;margin-bottom:50px}
-.panel-intro b{color:var(--navy)}
-.cards3{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:56px}
-.icard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:var(--radius);padding:34px 30px;transition:.4s}
-.icard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.icard h3{font-size:1.2rem;color:var(--navy);letter-spacing:.08em;margin-bottom:6px}
-.icard .tag{font-family:var(--sans);font-size:.88rem;color:var(--gold-text);letter-spacing:.1em;margin-bottom:14px}
-.icard p{font-family:var(--sans);font-size:.98rem;color:var(--muted)}
-.calc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);max-width:800px;margin:50px auto 0}
+
+/* 祭祀日期推算與手機行事曆區塊 */
+.calc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px;box-shadow:var(--shadow);max-width:860px;margin:50px auto 0}
 .calc-row{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}
 .calc-row .field{flex:1;min-width:200px;margin:0}
 .field{font-family:var(--sans)}
@@ -137,10 +119,14 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 .field input:focus{outline:0;border-color:var(--gold-text);box-shadow:0 0 0 3px rgba(181,152,101,.3);background:#fff}
 .res{margin-top:26px;display:none}
 .res.show{display:block}
-.res .lun{font-family:var(--sans);font-size:.96rem;color:var(--muted);margin-bottom:8px}
+.res .lun{font-family:var(--sans);font-size:.98rem;color:var(--muted);margin-bottom:10px}
 .res .lun b{color:var(--navy)}
+.cal-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:24px}
+.cal-actions .btn{min-height:50px;padding:14px 28px;font-weight:600}
+.btn-ics{background:var(--navy);color:#fff;border-color:var(--gold)}
+.btn-ics:hover{background:var(--navy-deep);border-color:#c9ad7c;transform:translateY(-2px);box-shadow:0 8px 22px rgba(36,48,60,.35)}
+.cal-hint{font-family:var(--sans);font-size:.9rem;color:var(--muted);text-align:center;margin-top:12px;line-height:1.7}
 
-@media (max-width:1024px){.cards3{grid-template-columns:1fr 1fr}}
 @media (max-width:900px){
   body{padding-bottom:68px}
   section{padding:68px 0}
@@ -151,7 +137,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   .float-bar .f1,.float-bar .f2{background:#8f6f35}
   .float-bar .f3{background:var(--green);box-shadow:inset 0 0 0 1px var(--gold)}
   .page-hero{padding:116px 0 64px}
-  .page-hero .hero-actions .btn,.actions .btn{width:100%;max-width:340px}
+  .page-hero .hero-actions .btn,.actions .btn,.cal-actions .btn{width:100%;max-width:360px}
   .flow.four{grid-template-columns:repeat(2,1fr);row-gap:26px;margin-top:40px}
   .flow::before{display:none}
   .step-item{grid-template-columns:56px 1fr;gap:0 14px}
@@ -160,20 +146,14 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   .step-num small{display:none}
   .step-card{padding:22px 20px}
   .step-card h3{font-size:1.2rem}
-  .cards3{grid-template-columns:1fr}
-  .memo-card{padding:26px 20px}
-  .panel-intro{padding:22px 20px}
-  .tab{padding:11px 20px;font-size:.96rem}
   .tbl td:first-child{white-space:normal}
-  .tbl-wrap{padding:6px 14px}
   .calc-card{padding:24px 20px}
   .calc-row .btn{width:100%}
 }
 @media print{
-  header,footer,.float-bar,.page-hero,.actions{display:none!important}
+  #global-header,#global-footer,#global-mobile-bar,#ac-top,.float-bar,.page-hero,.actions,.cal-actions,.cal-hint,.calc-row .btn{display:none!important}
   body{background:#fff;padding:0}
 }
-
 </style>
 </head>
 <body>
@@ -214,7 +194,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
     <span class="time">往生後第 100 天</span>
     <p class="d">百日是喪禮後第一個重要的祭祀。家屬以祭拜與誦經表達思念，也象徵逐漸走出最初的悲傷。</p>
     <h4>我們協助</h4>
-    <ul class="ticks"><li>協助擇日與規劃簡單祭拜，或邀請法師誦經</li><li>準備供品與金紙（可至同址金香舖由專人配紙）</li><li>協助通知親友與場地安排</li><li>說明家屬當天的流程與需要配合的事項</li></ul>
+    <ul class="ticks"><li>協助擇日與規劃簡單祭拜，或邀請法師誦經</li><li>準備供品與金紙（可至同址金誠金香舖由專人配紙）</li><li>協助通知親友與場地安排</li><li>說明家屬當天的流程與需要配合的事項</li></ul>
     <div class="note"><b>常見說法：</b>祭拜日期常見「寧前不後」，可提前辦理、不宜延後；實際請與專屬禮儀顧問或家中長輩確認。</div>
     <a class="step-link" href="incense.html">前往金誠金香舖準備供品 →</a>
   </div>
@@ -259,16 +239,24 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
   <div class="container">
     <p class="eyebrow">DATE HELPER</p>
     <h2 class="section-title reveal">祭祀日期參考工具</h2>
-    <p class="section-desc reveal">輸入往生日期（國曆），即可參考百日、對年與三年的大約日期；正式日期以專屬禮儀顧問擇日為準。</p>
+    <p class="section-desc reveal">輸入親人稱謂與往生國曆日期，即可精準換算頭七、滿七、百日、對年與三年農曆參考日程，並可一鍵加入手機行事曆。</p>
     <div class="calc-card reveal">
       <div class="calc-row">
-        <div class="field"><label for="dod">往生日期（國曆）</label><input type="date" id="dod"></div>
-        <button class="btn btn-gold" type="button" id="calcBtn">計算參考日期</button>
+        <div class="field"><label for="kinTitle">親人稱謂（選填）</label><input type="text" id="kinTitle" placeholder="例如：先父、先母、先祖父"></div>
+        <div class="field"><label for="dod">往生國曆日期</label><input type="date" id="dod"></div>
+        <button class="btn btn-gold" type="button" id="calcBtn">計算追思日程</button>
       </div>
       <div class="res" id="res" aria-live="polite">
         <p class="lun" id="lun"></p>
-        <table class="tbl"><thead><tr><th>項目</th><th>參考日期（國曆）</th><th>說明</th></tr></thead><tbody id="resBody"></tbody></table>
-        <div class="note"><b>提醒：</b>百日以往生日為第一天起算；對年與三年依「農曆往生日」推算。因各地習俗、農曆閏月與「寧前不後」的做法不同，請務必再與專屬禮儀顧問或家中長輩確認。</div>
+        <div class="tbl-res-wrap">
+          <table class="tbl"><thead><tr><th>追思項目</th><th>國曆日期（星期）</th><th>對應農曆與禮俗說明</th></tr></thead><tbody id="resBody"></tbody></table>
+        </div>
+        <div class="cal-actions">
+          <button type="button" class="btn btn-ics" id="icsBtn">📅 一鍵全部加入手機行事曆（iPhone / Android 通用）</button>
+          <button type="button" class="btn btn-line" id="lineShareBtn"><svg class="ac-line-logo" viewBox="0 0 32 28" aria-hidden="true"><use href="#ln"/></svg>📲 傳送到家族 LINE 群組討論</button>
+        </div>
+        <p class="cal-hint">※ iPhone 請用 Safari 開啟本頁點擊即可直接加入；若從 LINE 內建瀏覽器開啟，請點右下角選單「以預設瀏覽器開啟」再匯入。</p>
+        <div class="note"><b>提醒：</b>頭七、滿七、百日皆以往生日為第 1 天起算；對年與三年依「農曆往生日」精準換算。因各地習俗、農曆閏月與「寧前不後」的做法不同，正式日期請與專屬禮儀顧問或家中長輩確認。</div>
       </div>
       <div class="note" id="calcErr" style="display:none" role="alert"></div>
     </div>
@@ -333,6 +321,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
       <a class="btn btn-gold" href="incense.html">前往金誠金香舖</a>
       <a class="btn btn-outline" href="calculator.html">費用試算</a>
       <a class="btn btn-outline" href="contact.html#booking">預約諮詢</a>
+      <button type="button" class="btn btn-navy" onclick="window.safePrintPage()">🖨 列印本頁</button>
     </div>
   </div>
 </section>
@@ -342,6 +331,7 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 <div id="global-mobile-bar"></div>
 
 <script src="common.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lunar-javascript/lunar.min.js"></script>
 
 <script>
 (function(){
@@ -354,39 +344,233 @@ footer .legal{border-top:1px solid rgba(181,152,101,.35);margin-top:18px;padding
 </script>
 
 <script>
-function lunarOf(d){
-  var p=new Intl.DateTimeFormat('en-u-ca-chinese',{month:'numeric',day:'numeric'}).formatToParts(d),m='',dd='';
-  p.forEach(function(x){if(x.type==='month')m=x.value;if(x.type==='day')dd=x.value;});
-  return {m:m,leap:/bis/i.test(m),n:parseInt(m,10),d:parseInt(dd,10)};
-}
-function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);}
-function anniv(start,years){
-  var t=lunarOf(start),base=new Date(start.getFullYear()+years,start.getMonth(),start.getDate(),12),i,c,l,best=null;
-  for(i=-35;i<=35;i++){c=addDays(base,i);l=lunarOf(c);
-    if(l.n===t.n&&!l.leap&&l.d===t.d)return c;
-    if(l.n===t.n&&!l.leap&&l.d===29&&t.d===30)best=c;}
-  return best;
-}
-
 (function(){
   var btn=document.getElementById('calcBtn');if(!btn)return;
-  var inp=document.getElementById('dod'),res=document.getElementById('res'),body=document.getElementById('resBody'),lun=document.getElementById('lun'),err=document.getElementById('calcErr');
-  function fmt(d){return d.toLocaleDateString('zh-TW',{year:'numeric',month:'long',day:'numeric',weekday:'long'});}
-  function row(a,b,c){return '<tr><td>'+a+'</td><td>'+b+'</td><td>'+c+'</td></tr>';}
+  var kinInp=document.getElementById('kinTitle'),
+      inp=document.getElementById('dod'),
+      res=document.getElementById('res'),
+      body=document.getElementById('resBody'),
+      lun=document.getElementById('lun'),
+      err=document.getElementById('calcErr'),
+      icsBtn=document.getElementById('icsBtn'),
+      lineShareBtn=document.getElementById('lineShareBtn');
+
+  var currentEvents=[];
+  var currentSummary='';
+
+  function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12);}
+  function fmtSolar(d){
+    var w=['日','一','二','三','四','五','六'][d.getDay()];
+    return d.getFullYear()+' 年 '+(d.getMonth()+1)+' 月 '+d.getDate()+' 日（週'+w+'）';
+  }
+  function fmtLunarText(d){
+    if(typeof Solar!=='undefined'){
+      var s=Solar.fromYmd(d.getFullYear(),d.getMonth()+1,d.getDate());
+      var l=s.getLunar();
+      return '農曆 '+l.getYearInGanZhi()+'年 '+l.getMonthInChinese()+'月'+l.getDayInChinese();
+    }
+    var p=new Intl.DateTimeFormat('en-u-ca-chinese',{month:'numeric',day:'numeric'}).formatToParts(d),m='',dd='';
+    p.forEach(function(x){if(x.type==='month')m=x.value;if(x.type==='day')dd=x.value;});
+    var leap=/bis/i.test(m);
+    return '農曆 '+(leap?'閏':'')+parseInt(m,10)+' 月 '+parseInt(dd,10)+' 日';
+  }
+  function getLunarAnnivSolar(startDate,addYears){
+    if(typeof Solar!=='undefined' && typeof Lunar!=='undefined'){
+      var s0=Solar.fromYmd(startDate.getFullYear(),startDate.getMonth()+1,startDate.getDate());
+      var l0=s0.getLunar();
+      var targetYear=l0.getYear()+addYears;
+      var targetMonth=Math.abs(l0.getMonth());
+      var targetDay=l0.getDay();
+      var targetLunar=null;
+      try{
+        targetLunar=Lunar.fromYmd(targetYear,targetMonth,targetDay);
+      }catch(e){
+        if(targetDay===30){
+          targetLunar=Lunar.fromYmd(targetYear,targetMonth,29);
+        }
+      }
+      if(targetLunar){
+        var ts=targetLunar.getSolar();
+        return new Date(ts.getYear(),ts.getMonth()-1,ts.getDay(),12);
+      }
+    }
+    var base=new Date(startDate.getFullYear()+addYears,startDate.getMonth(),startDate.getDate(),12);
+    var p0=new Intl.DateTimeFormat('en-u-ca-chinese',{month:'numeric',day:'numeric'}).formatToParts(startDate),m0='',d0='';
+    p0.forEach(function(x){if(x.type==='month')m0=x.value;if(x.type==='day')d0=x.value;});
+    var tn=parseInt(m0,10),td=parseInt(d0,10),best=null;
+    for(var i=-40;i<=40;i++){
+      var c=addDays(base,i);
+      var pc=new Intl.DateTimeFormat('en-u-ca-chinese',{month:'numeric',day:'numeric'}).formatToParts(c),mc='',dc='';
+      pc.forEach(function(x){if(x.type==='month')mc=x.value;if(x.type==='day')dc=x.value;});
+      var leap=/bis/i.test(mc),cn=parseInt(mc,10),cd=parseInt(dc,10);
+      if(cn===tn && !leap && cd===td)return c;
+      if(cn===tn && !leap && cd===29 && td===30)best=c;
+    }
+    return best;
+  }
+
+  function pad2(n){return n<10?'0'+n:''+n;}
+  function fmtIcsDate(d){return ''+d.getFullYear()+pad2(d.getMonth()+1)+pad2(d.getDate());}
+  function fmtIcsStamp(d){
+    return d.getUTCFullYear()+pad2(d.getUTCMonth()+1)+pad2(d.getUTCDate())+'T'+pad2(d.getUTCHours())+pad2(d.getUTCMinutes())+pad2(d.getUTCSeconds())+'Z';
+  }
+  function escIcs(str){
+    return String(str).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');
+  }
+
   btn.addEventListener('click',function(){
-    err.style.display='none';res.classList.remove('show');
-    if(!inp.value){err.textContent='請先選擇往生日期。';err.style.display='block';return;}
-    var p=inp.value.split('-'),s=new Date(+p[0],+p[1]-1,+p[2],12);
+    err.style.display='none';
+    res.classList.remove('show');
+    if(!inp.value){
+      err.textContent='請先選擇往生國曆日期。';
+      err.style.display='block';
+      return;
+    }
+    var parts=inp.value.split('-');
+    var s=new Date(+parts[0],+parts[1]-1,+parts[2],12);
+    var kin=(kinInp.value||'').trim();
+    var prefix=kin?kin+' ':'';
+
     try{
-      var l=lunarOf(s),h='';
-      var y1=anniv(s,1),y2=anniv(s,2),y3=anniv(s,3);
-      lun.innerHTML='往生日期換算為農曆：<b>'+l.n+' 月 '+l.d+' 日'+(l.leap?'（閏月）':'')+'</b>';
-      h+=row('百日',fmt(addDays(s,99)),'往生當日算第 1 天，第 100 天');
-      h+=row('對年（滿一年）',y1?fmt(y1):'請洽專屬禮儀顧問擇日','依農曆往生日');
-      h+=row('三年（算法一）',y2?fmt(y2):'請洽專屬禮儀顧問擇日','滿兩週年（往生後第三年）');
-      h+=row('三年（算法二）',y3?fmt(y3):'請洽專屬禮儀顧問擇日','滿三週年');
-      body.innerHTML=h;res.classList.add('show');
-    }catch(e){err.textContent='您的瀏覽器暫時無法換算農曆，請直接與專屬禮儀顧問聯繫擇日。';err.style.display='block';}
+      var startLunar=fmtLunarText(s);
+      lun.innerHTML=(kin?'<b>'+kin.replace(/</g,'&lt;')+'</b> ':'')+'往生國曆 <b>'+fmtSolar(s)+'</b>，換算為 <b>'+startLunar+'</b>';
+
+      var d7=addDays(s,6);
+      var d49=addDays(s,48);
+      var d100=addDays(s,99);
+      var y1=getLunarAnnivSolar(s,1);
+      var y2=getLunarAnnivSolar(s,2);
+
+      var list=[
+        {
+          name:'頭七（第 7 天）',
+          title:prefix+'頭七追思祭拜',
+          date:d7,
+          lunar:fmtLunarText(d7),
+          note:'往生當日算起第 7 天（+6 天）。首次做七，家屬可簡單祭拜或邀請法師誦經；祭祀供品與金紙可洽同址「金誠金香舖」代客配紙。'
+        },
+        {
+          name:'滿七／七七（第 49 天）',
+          title:prefix+'滿七（七七）圓滿祭拜',
+          date:d49,
+          lunar:fmtLunarText(d49),
+          note:'往生當日算起第 49 天（+48 天）。七七四十九日圓滿，常見為較完整的誦經與祭拜；供品與金紙可洽同址「金誠金香舖」代客配紙。'
+        },
+        {
+          name:'百日（第 100 天）',
+          title:prefix+'百日追思祭拜',
+          date:d100,
+          lunar:fmtLunarText(d100),
+          note:'往生當日算起第 100 天（+99 天）。民間常見「寧前不後」，可提前辦理；供品與金紙可洽同址「金誠金香舖」代客配紙。'
+        },
+        {
+          name:'對年（滿 1 個農曆年）',
+          title:prefix+'對年追思祭拜',
+          date:y1,
+          lunar:y1?fmtLunarText(y1):'依農曆往生日同月同日',
+          note:'往生後滿 1 個農曆年的同月同日（精準換算國曆日期）。可併同與專屬禮儀顧問討論除靈事宜；供品與金紙可洽同址「金誠金香舖」代客配紙。'
+        },
+        {
+          name:'三年／合爐參考日',
+          title:prefix+'三年／合爐追思參考日',
+          date:y2,
+          lunar:y2?fmtLunarText(y2):'依農曆往生日滿 2 個農曆年',
+          note:'現代多於對年後擇吉日併同合爐，實際日期請與專屬禮儀顧問或長輩確認；供品與金紙可洽同址「金誠金香舖」代客配紙。'
+        }
+      ];
+
+      currentEvents=list.filter(function(item){return !!item.date;});
+
+      var rows='';
+      var summaryLines=[
+        '【安誠生命禮儀｜'+(kin?kin+' ':'')+'追思日程參考】',
+        '往生日期：'+fmtSolar(s)+'（'+startLunar+'）',
+        ''
+      ];
+
+      list.forEach(function(item){
+        var solarStr=item.date?fmtSolar(item.date):'請洽專屬禮儀顧問擇日';
+        rows+='<tr><td>'+item.name+'</td><td><b>'+solarStr+'</b><br><span style="font-size:.88rem;color:var(--gold-text)">'+item.lunar+'</span></td><td>'+item.note+'</td></tr>';
+        summaryLines.push('• '+item.name+'：'+solarStr+'（'+item.lunar+'）');
+      });
+
+      summaryLines.push('');
+      summaryLines.push('※ 現代三年多於對年後擇吉日併同合爐，正式日期請與專屬禮儀顧問或家中長輩確認。');
+      summaryLines.push('詳細說明與手機日曆匯入：'+window.location.href);
+      currentSummary=summaryLines.join('\n');
+
+      body.innerHTML=rows;
+      res.classList.add('show');
+    }catch(e){
+      err.textContent='農曆日期換算時發生問題，請確認網路連線或直接與專屬禮儀顧問聯繫擇日。';
+      err.style.display='block';
+    }
+  });
+
+  icsBtn.addEventListener('click',function(){
+    if(!currentEvents.length)return;
+    var nowStamp=fmtIcsStamp(new Date());
+    var lines=[
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//Ancheng Life Funeral//Memorial Calendar//ZH',
+      'CALSCALE:GREGORIAN',
+      'METHOD:PUBLISH',
+      'X-WR-CALNAME:'+escIcs((kinInp.value?kinInp.value.trim()+' ':'')+'追思祭祀日程｜安誠生命禮儀'),
+      'X-WR-TIMEZONE:Asia/Taipei'
+    ];
+
+    currentEvents.forEach(function(ev,idx){
+      var dStart=fmtIcsDate(ev.date);
+      var dEnd=fmtIcsDate(addDays(ev.date,1));
+      var desc=ev.name+'（'+ev.lunar+'）\\n'+ev.note+'\\n\\n安誠生命禮儀 24 小時陪伴服務｜供品金紙代客配紙可洽同址「金誠金香舖」。';
+      var alarm3dDesc='【提前 3 天提醒】'+ev.title+'將於 3 天後（'+fmtSolar(ev.date)+'，'+ev.lunar+'）舉行，請提前準備鮮花素果、供品與金紙（可洽同址「金誠金香舖」代客配紙）。';
+      var alarmTodayDesc='【今日祭祀提醒】今天是'+ev.title+'（'+ev.lunar+'），安誠生命禮儀陪伴您安心追思。';
+
+      lines.push('BEGIN:VEVENT');
+      lines.push('UID:ancheng-memorial-'+dStart+'-'+(idx+1)+'@ancheng-life');
+      lines.push('DTSTAMP:'+nowStamp);
+      lines.push('DTSTART;VALUE=DATE:'+dStart);
+      lines.push('DTEND;VALUE=DATE:'+dEnd);
+      lines.push('SUMMARY:'+escIcs(ev.title));
+      lines.push('DESCRIPTION:'+escIcs(desc));
+      lines.push('STATUS:CONFIRMED');
+      lines.push('TRANSP:TRANSPARENT');
+      lines.push('BEGIN:VALARM');
+      lines.push('ACTION:DISPLAY');
+      lines.push('DESCRIPTION:'+escIcs(alarm3dDesc));
+      lines.push('TRIGGER:-P2DT15H');
+      lines.push('END:VALARM');
+      lines.push('BEGIN:VALARM');
+      lines.push('ACTION:DISPLAY');
+      lines.push('DESCRIPTION:'+escIcs(alarmTodayDesc));
+      lines.push('TRIGGER:PT9H');
+      lines.push('END:VALARM');
+      lines.push('END:VEVENT');
+    });
+
+    lines.push('END:VCALENDAR');
+    var icsContent='\uFEFF'+lines.join('\r\n');
+    var blob=new Blob([icsContent],{type:'text/calendar;charset=utf-8'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    var fileKin=(kinInp.value||'').trim().replace(/[\\/:*?"<>|]/g,'');
+    a.href=url;
+    a.download=(fileKin?fileKin+'_':'')+'追思祭祀日程_安誠生命禮儀.ics';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    },1500);
+  });
+
+  lineShareBtn.addEventListener('click',function(){
+    if(typeof window.shareToLineGroup==='function'){
+      window.shareToLineGroup(currentSummary);
+    }else{
+      window.open('https://line.me/R/msg/text/?'+encodeURIComponent(currentSummary),'_blank','noopener,noreferrer');
+    }
   });
 })();
 </script>
