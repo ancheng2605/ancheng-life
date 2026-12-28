@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": "1.0",
+  "site": {
+    "brand": "安誠生命禮儀",
+    "homepage": "https://ancheng2605.github.io/ancheng-life/",
+    "title": "全臺殯葬設施與費用指南",
+    "audience": "喪家及一般民眾，亦供禮儀服務業者參考",
+    "language": "zh-Hant-TW",
+    "serviceAreas": [
+      "臺北市",
+      "新北市",
+      "基隆市",
+      "新竹市",
+      "新竹縣"
+    ]
+  },
+  "asOfDate": "2026-12-28",
+  "asOfDateROC": "民國115年12月28日",
+  "currency": "TWD",
+  "intro": "面對至親離世，許多事情需要妥善安排。我們整理各縣市的公立殯葬設施、常見政府規費及減免資訊，幫助您了解選擇，一步一步安心準備。",
+  "disclaimers": [
+    "本資料為截至2026年12月28日整理的公開資訊摘要，並非全部現行費率均已查證。未列費率不代表免費。",
+    "所列費用均為相關政府公立設施規費摘錄，非安誠生命禮儀套裝價格或正式報價。費用依設施、適用身分、日期及實際服務項目不同，以主管機關最新正式公告及場館說明為準。",
+    "設施索引來自內政部公開資料，可能存在歷史名稱、地址電話更新或營運狀態異動；並非全臺所有場館及塔位完整清冊，使用前須再確認。",
+    "本指南整理全臺公共資訊，不代表安誠生命禮儀在各縣市設有據點。服務範圍如有變動，以公司官網最新公告為準。"
+  ],
+  "editorialNotes": [
+    "此欄位僅供網頁開發及內容維護，不對外顯示。",
+    "本資料不含純業者內部行政資訊或尚未確認之新制費率。",
+    "announcedChanges 之狀態以 asOfDate 為基準；請保留施行日，不應把尚未施行的費率混同現行費率。"
+  ],
+  "commonGuidance": [
+    {
+      "topic": "亡者戶籍",
+      "title": "不同戶籍，費用可能不同",
+      "content": "部分場館依亡者設籍縣市、鄉鎮、設籍期間或親屬關係，提供不同的火化、禮廳或存放費率。",
+      "sources": []
+    },
+    {
+      "topic": "政府規費",
+      "title": "與禮儀公司服務費分開",
+      "content": "冷藏、火化、禮廳及骨灰存放等公立場館費用，不一定包含棺木、花藝、儀式或其他禮儀服務。",
+      "sources": []
+    },
+    {
+      "topic": "優惠與減免",
+      "title": "符合規定，可能減輕負擔",
+      "content": "115年1月1日起，低收入戶、中低收入戶亡者使用公立火化及骨灰（骸）存放設施，依法享有免收費用規定。其他項目依所在地公告。",
+      "sources": [
+        {
+          "title": "查看殯葬管理條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020040"
+        }
+      ]
+    }
+  ],
+  "directorySources": [
+    {
+      "title": "內政部全國殯葬設施開放資料",
+      "url": "https://data.gov.tw/en/datasets/7052"
+    },
+    {
+      "title": "全國殯葬資訊入口（公私立設施查詢）",
+      "url": "https://mort.moi.gov.tw/#/Operators/?type=1"
+    },
+    {
+      "title": "殯葬管理條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020040"
+    },
+    {
+      "title": "政府多元環保葬資訊",
+      "url": "https://www.gov.tw/News_Content_26_666371"
+    }
+  ],
+  "familyFAQs": [
+    {
+      "question": "火化與殯儀館的費用都包含在禮儀服務費嗎？",
+      "answer": "不一定。公立場館的政府規費與禮儀公司提供的服務是不同項目。建議簽約前請承辦人逐項列明政府代收規費、公司服務及其他外部支出，並說明估價與實際收費的差異。",
+      "sources": []
+    },
+    {
+      "question": "為什麼本縣市與外縣市的費用不一樣？",
+      "answer": "各地方政府的收費與減免標準不同。有些按亡者戶籍，有些會考慮設籍年限、親屬戶籍或鄉鎮市別。請以所選設施規定為準。",
+      "sources": []
+    },
+    {
+      "question": "遺體冷藏的免費期限如何計算？",
+      "answer": "各地規則不同，可能自死亡、入館或其他規定日期起算，也可能在超過免費期限後回溯計收。建議事先確認起算日、出館日以及逾期計費。",
+      "sources": []
+    },
+    {
+      "question": "低收入戶、中低收入戶如何申請減免？",
+      "answer": "115年起符合資格者，使用公立火化或骨灰（骸）存放設施有法定免收費用規定。其他設施與費用是否減免，須依地方規定。請備妥有效身分及資格證明，申請前向館方確認。",
+      "sources": []
+    },
+    {
+      "question": "紙紮、庫錢與金紙可自行帶去焚燒嗎？",
+      "answer": "各館對紙製品、金紙重量、包數、預約、尺寸及禁止物品的規範不同。為避免白跑或額外支出，購買及送達前請先詢問館方。",
+      "sources": []
+    },
+    {
+      "question": "如果想選擇樹葬、花葬或海葬呢？",
+      "answer": "各縣市提供不同的環保葬方式、申請窗口、場次及優惠。請先了解骨灰研磨及容器規定，再向主管機關提出申請。政府多元環保葬資訊 ↗。",
+      "sources": [
+        {
+          "title": "政府多元環保葬資訊",
+          "url": "https://www.gov.tw/News_Content_26_666371"
+        }
+      ]
+    },
+    {
+      "question": "治喪跨年度，或預約後想改期，費用會有變動嗎？",
+      "answer": "可能。各館收費標準施行日、變更與取消的退費規定不同；建議確認預約日期、實際使用日期、館方取消期限及退費條件。",
+      "sources": []
+    }
+  ],
+  "regions": [
+    {
+      "name": "北部",
+      "counties": [
+        "臺北市",
+        "新北市",
+        "基隆市",
+        "桃園市",
+        "新竹市",
+        "新竹縣"
+      ]
+    },
+    {
+      "name": "中部",
+      "counties": [
+        "苗栗縣",
+        "臺中市",
+        "彰化縣",
+        "南投縣",
+        "雲林縣"
+      ]
+    },
+    {
+      "name": "南部",
+      "counties": [
+        "嘉義市",
+        "嘉義縣",
+        "臺南市",
+        "高雄市",
+        "屏東縣"
+      ]
+    },
+    {
+      "name": "東部",
+      "counties": [
+        "宜蘭縣",
+        "花蓮縣",
+        "臺東縣"
+      ]
+    },
+    {
+      "name": "離島",
+      "counties": [
+        "澎湖縣",
+        "金門縣",
+        "連江縣"
+      ]
+    }
+  ],
+  "counties": [
+    {
+      "county": "臺北市",
+      "region": "北部",
+      "overview": "主要公立設施為懷愛館（原第二殯儀館）及市立火化場。原第一殯儀館已停止服務。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "火化",
+          "details": "本市籍 2,000 元；外縣市 6,000 元。符合死亡次日起7日內火化規定，本市籍免收、外縣市減半為3,000元。"
+        },
+        {
+          "item": "遺體冷藏",
+          "details": "本市籍 400 元／日、外縣市 800 元／日；第13日起，本市籍 800 元／日、外縣市 1,600 元／日。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "預約前確認亡者戶籍、死亡日期、火化日及所選禮廳。",
+        "禮廳級別、冷氣、清潔、入殮及焚燒服務另有費表，請查最新附表。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "臺北市立火化場",
+          "ownership": "公立",
+          "address": "臺北市大安區辛亥路3段330號",
+          "phone": "02-87329767",
+          "telHref": "tel:0287329767"
+        },
+        {
+          "type": "殯儀館",
+          "name": "懷愛館（原第二殯儀館）",
+          "ownership": "公立",
+          "address": "臺北市大安區辛亥路3段330號",
+          "phone": "02-87329686",
+          "telHref": "tel:0287329686"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "殯葬管理處｜收費標準及日曆",
+          "url": "https://mso.gov.taipei/Content_List.aspx?n=33A1F4DB0C99861Df"
+        },
+        {
+          "title": "懷愛館與第一殯儀館沿革",
+          "url": "https://mso.gov.taipei/cp.aspx?n=A2C73FE20CB41614"
+        },
+        {
+          "title": "火化費FAQ",
+          "url": "https://mso.gov.taipei/News_Content.aspx?n=88FF461AFE47AE3C&s=33D66D1644B88547&sms=87415A8B9CE81B16"
+        },
+        {
+          "title": "冷藏費FAQ",
+          "url": "https://mso.gov.taipei/News_Content.aspx?n=298659FEF9DC6DE2&s=799E877E3825B8F6&sms=87415A8B9CE81B16"
+        },
+        {
+          "title": "服務時間",
+          "url": "https://mso.gov.taipei/cp.aspx?n=AE33D3BA90519A92"
+        }
+      ]
+    },
+    {
+      "county": "新北市",
+      "region": "北部",
+      "overview": "板橋市立殯儀館與三峽昇華園火化場為主要公立服務設施。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "不同館別的冷藏、火化、靈堂及禮廳收費不同，請先確認亡者戶籍、實際使用天數與日期。",
+        "金紙、庫錢、紙紮的尺寸、重量及費用請查管理處正式最新公告；跨年度安排請特別確認。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "新北市立殯儀館",
+          "ownership": "公立",
+          "address": "新北市板橋區中正路560號",
+          "phone": "02-22571207",
+          "telHref": "tel:0222571207"
+        },
+        {
+          "type": "火化場",
+          "name": "新北市立殯儀館附設火化場(三峽昇華園)",
+          "ownership": "公立",
+          "address": "新北市三峽區介壽路3段260巷1號",
+          "phone": "02-86765555",
+          "telHref": "tel:0286765555"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "公立殯葬設施收費標準（115年修正）",
+          "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDAT0202.aspx?fcode=C0020052"
+        },
+        {
+          "title": "殯葬管理處｜業務與電話",
+          "url": "https://www.mso.ntpc.gov.tw/home.jsp?id=3cea4f1df889351e"
+        },
+        {
+          "title": "線上服務",
+          "url": "https://www.tfunscroll.ntpc.gov.tw/"
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "region": "北部",
+      "overview": "新收費標準自115年12月9日施行。金爐規定另於116年1月1日起收費。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "火化",
+          "details": "基隆市籍免收；外縣市籍 9,000 元。"
+        },
+        {
+          "item": "寄存",
+          "details": "市籍進館7日內出殯或火化免寄存費；超過7日，自第1日起計。外縣市冷藏、停柩為2倍，無免費期間。"
+        },
+        {
+          "item": "禮廳",
+          "details": "甲級 3,000、乙級 2,000、丙級 1,200 元／3小時；冷氣與清潔另計。"
+        },
+        {
+          "item": "淨身與化妝",
+          "details": "洗身 200 元、化妝 300 元；入殮 300 元／2小時。"
+        }
+      ],
+      "announcedChanges": [
+        {
+          "title": "116年1月1日起｜環保金爐",
+          "effectiveDate": "2027-01-01",
+          "statusAsOf": "已公告、尚未施行",
+          "highlights": [
+            {
+              "item": "庫錢（本市籍）",
+              "details": "前120包每包20元；121包起每包40元。"
+            },
+            {
+              "item": "庫錢（外縣市籍）",
+              "details": "前120包每包30元；121包起每包60元。"
+            },
+            {
+              "item": "紙製品",
+              "details": "本市籍 600 元／次；外縣市籍 800 元／次。"
+            }
+          ]
+        }
+      ],
+      "familyNotes": [
+        "庫錢單包限重1公斤；紙製品限高120、寬160、深180公分，不得含燈泡、電池及電線。",
+        "不同設施費用及減免資格，以基隆市官方新收費標準為準。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "基隆市立殯葬管理所-火化場",
+          "ownership": "公立",
+          "address": "基隆市仁愛區南榮路509巷15號",
+          "phone": "02-24285216",
+          "telHref": "tel:0224285216"
+        },
+        {
+          "type": "殯儀館",
+          "name": "基隆市立殯葬管理所-殯儀館",
+          "ownership": "公立",
+          "address": "基隆市仁愛區南榮路509巷2號",
+          "phone": "02-24282116",
+          "telHref": "tel:0224282116"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "115年12月9日費用公告",
+          "url": "https://www.klms.klcg.gov.tw/tw/klms/1268-325741.html"
+        },
+        {
+          "title": "金爐116年新收費",
+          "url": "https://www.klms.klcg.gov.tw/tw/klms/1268-325745.html"
+        },
+        {
+          "title": "環保金爐使用說明",
+          "url": "https://www.klms.klcg.gov.tw/tw/klms/1706-296995.html"
+        }
+      ]
+    },
+    {
+      "county": "桃園市",
+      "region": "北部",
+      "overview": "桃園與中壢等公立殯葬設施。自116年1月1日起，收費標準及公墓、納骨塔申請窗口更新。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [
+        {
+          "title": "116年1月1日起｜新收費標準摘錄",
+          "effectiveDate": "2027-01-01",
+          "statusAsOf": "已公告、尚未施行",
+          "highlights": [
+            {
+              "item": "禮廳一般原價",
+              "details": "特級 5,000、A級 3,000、B級 2,000、C級 1,000 元／3小時。另有減價、加價時段。"
+            },
+            {
+              "item": "冷藏",
+              "details": "前14日 200 元／日，其後 400 元／日。"
+            },
+            {
+              "item": "靈堂及停柩",
+              "details": "靈堂 300 元／日，停柩 300 元／日；冷氣等費用另計。"
+            },
+            {
+              "item": "火化",
+              "details": "基本 2,000 元；符合市籍死亡證明次日起7日內火化且有空爐的規定，可免收。"
+            },
+            {
+              "item": "環保金爐",
+              "details": "庫錢 20 元／包；紙紮 1,000 元／次。"
+            },
+            {
+              "item": "外縣市",
+              "details": "殯葬設施多為本市費率3倍、公墓5倍；有親屬設籍、互惠及特定項目例外，請依條文確認。"
+            }
+          ]
+        }
+      ],
+      "familyNotes": [
+        "115年12月31日前請查舊費表，跨年度預約請確認實際適用日期。",
+        "116年起公墓、納骨塔改由11處生命紀念園區受理（復興區例外）；龜山公墓業務洽桃園園區。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "中壢區殯葬服務中心-殯儀館",
+          "ownership": "公立",
+          "address": "桃園市中壢區培英路289號",
+          "phone": "03-4522944",
+          "telHref": "tel:034522944"
+        },
+        {
+          "type": "火化場",
+          "name": "桃園區殯葬服務中心-火化場",
+          "ownership": "公立",
+          "address": "桃園市桃園區大有路916號",
+          "phone": "03-3251569",
+          "telHref": "tel:033251569"
+        },
+        {
+          "type": "殯儀館",
+          "name": "桃園區殯葬服務中心-殯儀館",
+          "ownership": "公立",
+          "address": "桃園市桃園區大有路916號",
+          "phone": "03-3251569",
+          "telHref": "tel:033251569"
+        },
+        {
+          "type": "火化場",
+          "name": "中壢區火化場",
+          "ownership": "公立",
+          "address": "桃園市中壢區培英路251號",
+          "phone": "03-4522944",
+          "telHref": "tel:034522944"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "桃園公報｜116年收費標準全文及附表",
+          "url": "https://gazette.tycg.gov.tw/TYBulletin/Doc/11521.pdf?v=083756#page=21"
+        },
+        {
+          "title": "116年業務移撥公告（含11園區地址電話）",
+          "url": "https://ofs.tycg.gov.tw/News_Content.aspx?n=8170&s=2004819&sms=12380"
+        },
+        {
+          "title": "115年原收費標準",
+          "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=7807&s=1162244"
+        },
+        {
+          "title": "殯葬服務入口",
+          "url": "https://funeral.tycg.gov.tw/infosite/Charges"
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "region": "北部",
+      "overview": "市立殯葬設施與羽化館。亡者戶籍與設籍期間可能影響規費。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "禮廳",
+          "details": "大禮廳 3,600 元／節、小禮廳 2,400 元／節；冷氣另計。"
+        },
+        {
+          "item": "寄存及靈堂",
+          "details": "冷藏與停柩各300元／日；靈堂600元／日、二樓300元／日。"
+        },
+        {
+          "item": "淨身及入殮",
+          "details": "入殮 200 元／次；淨身室 800 元／次；淨身著裝化妝 2,000 元／次。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "本市籍與外縣市有不同費率，部分親屬設籍符合條件者另有優惠。",
+        "上述為基本費率摘錄；火化、骨灰存放等請查官方完整費表。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "新竹市羽化館",
+          "ownership": "公立",
+          "address": "新竹市北區成德路132號",
+          "phone": "03-5220179",
+          "telHref": "tel:035220179"
+        },
+        {
+          "type": "殯儀館",
+          "name": "新竹市殯葬管理所",
+          "ownership": "公立",
+          "address": "新竹市東區成德路132號",
+          "phone": "03-5220179",
+          "telHref": "tel:035220179"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "市府收費標準附表（114年）",
+          "url": "https://dep-hcfaa.hccg.gov.tw/userfiles/77b/files/%E6%96%B0%E7%AB%B9%E5%B8%82%E6%AE%AF%E8%91%AC%E8%A8%AD%E6%96%BD%E4%BD%BF%E7%94%A8%E8%A6%8F%E8%B2%BB%E6%A8%99%E6%BA%96114.pdf#page=1"
+        },
+        {
+          "title": "自治法規",
+          "url": "https://law.hccg.gov.tw/LawContent.aspx?id=GL000009"
+        }
+      ]
+    },
+    {
+      "county": "新竹縣",
+      "region": "北部",
+      "overview": "竹東鎮有公立火化場；縣內公私立設施的收費方式各自不同。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "預約火化前確認場方是否正常營運、爐位與休爐安排。",
+        "戶籍與親屬設籍可能影響火化費，請直接洽場方及最新規費。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "竹東鎮立火葬場",
+          "ownership": "公立",
+          "address": "新竹縣竹東鎮中興路一段57巷201號",
+          "phone": "03-5966177",
+          "telHref": "tel:035966177"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "竹東公所｜殯葬公告",
+          "url": "https://mos.hcctt.gov.tw/People/News_Out.aspx"
+        }
+      ]
+    },
+    {
+      "county": "苗栗縣",
+      "region": "中部",
+      "overview": "頭份、大湖等公立設施，另有民營殯葬園區，請依所選館別確認。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "頭份市立殯儀館｜甲級禮廳",
+          "details": "頭份市籍3,000、縣內其他3,500、外縣市4,000元／4小時。"
+        },
+        {
+          "item": "頭份｜乙／丙級禮廳",
+          "details": "頭份2,000／1,000元；縣內其他2,500／1,500元；外縣市3,000／2,000元。每節4小時。"
+        },
+        {
+          "item": "頭份｜寄存",
+          "details": "頭份300、縣內其他500、外縣市700元／日；計至出館前一日。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "頭份靈堂及冷氣、清潔、變更費有獨立收費標準。",
+        "其他鄉鎮與私立園區不適用頭份價格。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "頭份市立殯儀館",
+          "ownership": "公立",
+          "address": "苗栗縣頭份市民生里11鄰濱江街700號",
+          "phone": "037-596080",
+          "telHref": "tel:037596080"
+        },
+        {
+          "type": "火化場",
+          "name": "大湖火葬場",
+          "ownership": "公立",
+          "address": "苗栗縣大湖鄉富興村八寮灣28號",
+          "phone": "037-994294",
+          "telHref": "tel:037994294"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "頭份生命紀念管理所費率",
+          "url": "https://life.toufen.gov.tw/03/P03S01.aspx?t=1"
+        },
+        {
+          "title": "苗栗縣減免法規",
+          "url": "https://law.miaoli.gov.tw/glrsnewSout/LawContent.aspx?id=GL000150"
+        }
+      ]
+    },
+    {
+      "county": "臺中市",
+      "region": "中部",
+      "overview": "崇德、大甲、東海與東勢四館。依所選場館、廳別及使用時段計費。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "禮廳基本費",
+          "details": "A、B、C、D、E級每3小時依序 3,000、1,200、800、600、500元。"
+        },
+        {
+          "item": "超時費",
+          "details": "A、B、C、D、E級每小時依序 1,000、400、300、200、100元。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "前一日佈置及延長使用可能另計費用。",
+        "火化、遺體冷藏、金爐及骨灰存放費，請查官方完整附表。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "臺中市生命禮儀管理處-大甲館",
+          "ownership": "公立",
+          "address": "臺中市大甲區中山路一段1158巷50號",
+          "phone": "04-26876744",
+          "telHref": "tel:0426876744"
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺中市生命禮儀管理處-大甲館",
+          "ownership": "公立",
+          "address": "臺中市大甲區頂店里中山路一段1158巷51號",
+          "phone": "04-26876744",
+          "telHref": "tel:0426876744"
+        },
+        {
+          "type": "火化場",
+          "name": "臺中市生命禮儀管理處-東海館",
+          "ownership": "公立",
+          "address": "臺中市西屯區福順路1177號",
+          "phone": "04-23592992",
+          "telHref": "tel:0423592992"
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺中市生命禮儀管理處-東海館",
+          "ownership": "公立",
+          "address": "臺中市西屯區福順路1177號",
+          "phone": "04-23592992",
+          "telHref": "tel:0423592992"
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺中市生命禮儀管理處-東勢館",
+          "ownership": "公立",
+          "address": "臺中市東勢區勢林街62之7號",
+          "phone": "04-25771582",
+          "telHref": "tel:0425771582"
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺中市生命禮儀管理處-崇德館",
+          "ownership": "公立",
+          "address": "臺中市北區崇德路1段50號",
+          "phone": "04-22334145",
+          "telHref": "tel:0422334145"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "115年收費標準",
+          "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001707&media=print"
+        },
+        {
+          "title": "收費附表",
+          "url": "https://mortuary.taichung.gov.tw/Frontend/RowContent.aspx?id=1702"
+        },
+        {
+          "title": "生命禮儀管理處",
+          "url": "https://mortuary.taichung.gov.tw/Frontend/Default.aspx"
+        }
+      ]
+    },
+    {
+      "county": "彰化縣",
+      "region": "中部",
+      "overview": "彰化市及各鄉鎮公立殯儀館、追思禮堂與簡易治喪場所分別管理。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "彰化市｜甲級禮廳",
+          "details": "彰化市籍 3,000 元／3小時；非市籍 4,500 元／3小時。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "各鄉鎮費率不同；使用禮廳、助念室、冷藏及靈堂前請問清館方條件。",
+        "安排火化時請事先確認實際火化場與接運費。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "北斗鎮追思禮堂",
+          "ownership": "公立",
+          "address": "彰化縣北斗鎮斗中路278巷52號",
+          "phone": "04-8780279",
+          "telHref": "tel:048780279"
+        },
+        {
+          "type": "殯儀館",
+          "name": "田中鎮第五公墓-簡易殯儀館",
+          "ownership": "公立",
+          "address": "彰化縣田中鎮三安里同安路464號",
+          "phone": "04-8751426",
+          "telHref": "tel:048751426"
+        },
+        {
+          "type": "殯儀館",
+          "name": "秀水鄉第十八公墓-簡易殯儀館",
+          "ownership": "公立",
+          "address": "彰化縣秀水鄉福安村民華巷130號",
+          "phone": "04-7697024#216",
+          "telHref": null
+        },
+        {
+          "type": "殯儀館",
+          "name": "和美鎮立殯儀館",
+          "ownership": "公立",
+          "address": "彰化縣和美鎮美寮路二段135號",
+          "phone": "04-7350384",
+          "telHref": "tel:047350384"
+        },
+        {
+          "type": "殯儀館",
+          "name": "社頭鄉第六公墓-簡易治喪場所",
+          "ownership": "公立",
+          "address": "彰化縣社頭鄉水源路9號",
+          "phone": null,
+          "telHref": null
+        },
+        {
+          "type": "殯儀館",
+          "name": "花壇鄉第十公墓-簡易殯儀館",
+          "ownership": "公立",
+          "address": "彰化縣花壇鄉永春段三芬路328號",
+          "phone": "04-7865921#111",
+          "telHref": null
+        },
+        {
+          "type": "殯儀館",
+          "name": "鹿港鎮第五公墓禮廳及靈堂-祿安雅境生命園區",
+          "ownership": "公立",
+          "address": "彰化縣鹿港鎮南勢巷26-9號",
+          "phone": "04-7715365",
+          "telHref": "tel:047715365"
+        },
+        {
+          "type": "殯儀館",
+          "name": "彰化市立殯儀館",
+          "ownership": "公立",
+          "address": "彰化縣彰化市大埔路172號",
+          "phone": "04-7118284",
+          "telHref": "tel:047118284"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "彰化市｜殯儀館",
+          "url": "https://www.changhua.gov.tw/Content/66"
+        },
+        {
+          "title": "彰化市費率附表",
+          "url": "https://www.changhua.gov.tw/Funeral/Upload/ContentView/CMSPageAttach_17.pdf#page=4"
+        },
+        {
+          "title": "彰化縣自治法規",
+          "url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=FL039575"
+        }
+      ]
+    },
+    {
+      "county": "南投縣",
+      "region": "中部",
+      "overview": "南投、名間等地有公立殯儀設施，另有民營設施。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "各鄉鎮或委外館所費率、可預約日期不一定相同。",
+        "自然葬、骨灰存放及符合身分的減免依最新縣府規定辦理。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "名間鄉立殯儀館",
+          "ownership": "公立",
+          "address": "南投縣名間鄉濁水段164-12",
+          "phone": "049-2732116",
+          "telHref": "tel:0492732116"
+        },
+        {
+          "type": "殯儀館",
+          "name": "南投縣立南投殯儀館",
+          "ownership": "公立",
+          "address": "南投縣南投市民族路566號",
+          "phone": "049-2220644",
+          "telHref": "tel:0492220644"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "115年縣減免法規",
+          "url": "https://glrs.nantou.gov.tw/LawContent.aspx?id=GL000385&media=print"
+        },
+        {
+          "title": "縣政府殯葬相關消息",
+          "url": "https://www.nantou.gov.tw/big5/category_list.php?cid=3043"
+        },
+        {
+          "title": "私立火化場開放資料",
+          "url": "https://data.nantou.gov.tw/dv/dataset/doca-02"
+        }
+      ]
+    },
+    {
+      "county": "雲林縣",
+      "region": "中部",
+      "overview": "斗六八德生命園區、虎尾惠來殯儀館與火化場等設施各自管理。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "虎尾及其他鄉鎮的禮廳、火化、冷藏與金爐費應分館查詢，不宜套用其他鄉鎮標準。",
+        "低收入戶、中低收入戶等減免資訊可查縣府公報與館方。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "斗六市殯葬管理所八德生命園區",
+          "ownership": "公立",
+          "address": "雲林縣斗六市文化路633巷12號",
+          "phone": "05-5350717",
+          "telHref": "tel:055350717"
+        },
+        {
+          "type": "殯儀館",
+          "name": "虎尾鎮惠來公墓殯儀館",
+          "ownership": "公立",
+          "address": "雲林縣虎尾鎮惠來里201號",
+          "phone": "05-6222026",
+          "telHref": "tel:056222026"
+        },
+        {
+          "type": "火化場",
+          "name": "虎尾鎮殯葬管理所--惠來火化場",
+          "ownership": "公立",
+          "address": "雲林縣虎尾鎮惠來里201號",
+          "phone": "05-6222026",
+          "telHref": "tel:056222026"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "115年3月雲林縣政府公報",
+          "url": "https://paper.yunlin.gov.tw/warehouse/B00000/115%E5%B9%B43%E6%9C%88%E5%88%8A%E5%85%AC%E5%A0%B1.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "county": "嘉義市",
+      "region": "南部",
+      "overview": "嘉義市立殯儀館、火化場位於嘉義縣水上鄉，管理機關為嘉義市。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "費率可能依亡者設籍嘉義市、水上、中埔、嘉縣其他鄉鎮或外縣市而異。",
+        "115年起有新收費規定，請從市府民政處確認最新費表。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "嘉義市立火化場",
+          "ownership": "公立",
+          "address": "嘉義縣水上鄉南鄉村牛稠埔100之13號",
+          "phone": "05-2891414",
+          "telHref": "tel:052891414"
+        },
+        {
+          "type": "殯儀館",
+          "name": "嘉義市立殯儀館",
+          "ownership": "公立",
+          "address": "嘉義縣水上鄉南鄉村牛稠埔100之13號",
+          "phone": "05-2891414",
+          "telHref": "tel:052891414"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "115年新制法規公告索引",
+          "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=194503"
+        },
+        {
+          "title": "民政處｜殯葬業務",
+          "url": "https://civil.chiayi.gov.tw/cl.aspx?n=369"
+        }
+      ]
+    },
+    {
+      "county": "嘉義縣",
+      "region": "南部",
+      "overview": "朴子、六腳、鹿草、新港等鄉鎮市各自管理館所。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "朴子｜本市甲／乙級禮堂",
+          "details": "甲級2,000元／日、乙級1,000元／日。寄存期間甲1,200、乙300元／日。"
+        },
+        {
+          "item": "朴子｜冷藏及化妝室",
+          "details": "冷藏500元／日；化妝室300元／次。"
+        },
+        {
+          "item": "朴子｜甲廳冷氣",
+          "details": "1,500元／3小時；超時每小時300元，每日最高4,200元。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "非朴子市籍與其他鄉鎮館所適用不同標準。",
+        "確認禮廳、冰櫃、帳棚、場地復原等使用規定。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "六腳鄉立殯儀館",
+          "ownership": "公立",
+          "address": "嘉義縣六腳鄉雙涵村93號",
+          "phone": "(05)3800608",
+          "telHref": "tel:053800608"
+        },
+        {
+          "type": "殯儀館",
+          "name": "朴子市立殯儀館",
+          "ownership": "公立",
+          "address": "嘉義縣朴子市竹圍里光復新路2號",
+          "phone": "(05)3793114",
+          "telHref": "tel:053793114"
+        },
+        {
+          "type": "殯儀館",
+          "name": "鹿草鄉立殯儀館",
+          "ownership": "公立",
+          "address": "嘉義縣鹿草鄉豊稠村52號",
+          "phone": "(05)375-1744",
+          "telHref": "tel:053751744"
+        },
+        {
+          "type": "殯儀館",
+          "name": "新港鄉立殯葬管理所-簡易禮廳",
+          "ownership": "公立",
+          "address": "嘉義縣新港鄉宮前村中山路155號",
+          "phone": "(05)3742104",
+          "telHref": "tel:053742104"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "朴子115年自治條例公告及附表",
+          "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news%2F202601021623580.pdf&filedisplay=%E3%80%8C%E5%98%89%E7%BE%A9%E7%B8%A3%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AB%8B%E6%AE%AF%E5%84%80%E9%A4%A8%E4%BD%BF%E7%94%A8%E7%AE%A1%E7%90%86%E8%87%AA%E6%B2%BB%E6%A2%9D%E4%BE%8B%E3%80%8D%E4%BF%AE%E6%AD%A3%E7%9B%B8%E9%97%9C%E8%B3%87%E6%96%99%E5%8F%8A%E5%85%AC%E5%91%8A.pdf&flag=doc#page=5"
+        },
+        {
+          "title": "民雄鄉公立納骨堂",
+          "url": "https://msybt.cyhg.gov.tw/02/P02S01.aspx?OP=2"
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "region": "南部",
+      "overview": "南區、柳營祿園、新營福園、鹽水壽園等館區可依需求查詢。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "冷藏",
+          "details": "300 元／日；逾30日的超出部分加倍。"
+        },
+        {
+          "item": "靈堂區",
+          "details": "每天100元；第8至12日每天200元；第13日起每天400元。"
+        },
+        {
+          "item": "停屍及殮儀室",
+          "details": "停屍500元／次（原則24小時），殮儀室1,000元／次。"
+        },
+        {
+          "item": "火化優惠",
+          "details": "符合本市籍亡者死亡證明開立3日內火化等規定，可減半收費。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "火化場、禮廳及各區館別的適用標準與服務項目，請查完整附表。",
+        "先確認當期預約、優惠日及減免證明文件。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "臺南市殯葬管理所－南區火化場",
+          "ownership": "公立",
+          "address": "臺南市南區新都路145巷42號",
+          "phone": "06-2645707",
+          "telHref": "tel:062645707"
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺南市殯葬管理所－南區殯儀館",
+          "ownership": "公立",
+          "address": "臺南市南區國民路268號.公英段1270、1271地號",
+          "phone": "06-2144333",
+          "telHref": "tel:062144333"
+        },
+        {
+          "type": "火化場",
+          "name": "臺南市殯葬管理所－柳營祿園火化場",
+          "ownership": "公立",
+          "address": "臺南市柳營區柳營路1段60號",
+          "phone": "06-6225141",
+          "telHref": "tel:066225141"
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺南市殯葬管理所－柳營祿園殯葬專區",
+          "ownership": "公立",
+          "address": "臺南市柳營區柳營路1段35號",
+          "phone": "06-6226961",
+          "telHref": "tel:066226961"
+        },
+        {
+          "type": "火化場",
+          "name": "臺南市殯葬管理所－新營福園火化場",
+          "ownership": "公立",
+          "address": "臺南市新營區長榮路二段468巷303號",
+          "phone": "06-6594447#46",
+          "telHref": null
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺南市殯葬管理所－新營福園殯葬專區",
+          "ownership": "公立",
+          "address": "臺南市新營區長榮路二段468巷303號",
+          "phone": "06-6594441#12",
+          "telHref": null
+        },
+        {
+          "type": "殯儀館",
+          "name": "臺南市殯葬管理所－鹽水壽園殯葬專區",
+          "ownership": "公立",
+          "address": "臺南市鹽水區仁愛路8號",
+          "phone": "06-6523055",
+          "telHref": "tel:066523055"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "臺南市殯葬設施收費標準",
+          "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL000067"
+        },
+        {
+          "title": "官方公立殯儀館收費附表",
+          "url": "https://w3fs.tainan.gov.tw/Download.ashx?n=KOeZvOW4g%2BmZhOS7tinoh7rljZfluILlhaznq4vmrq%2FokazoqK3mlr3kvb%2FnlKjmlLbosrvmqJnmupbnrKzkupTmop3jgIHnrKzlha3mop3kv67mraPnuL3oqqrmmI7jgIHlsI3nhafooajlj4rmop3mlocucGRm&u=LzAwMi9GUzAxLzEvcmVsZmlsZS85Nzc0Lzg4MTE4NjEvNzA4NTlkZDUtMjJiNi00OTBkLTk5ZWUtYWMyZDYzMThjMWJkLnBkZg%3D%3D#page=84"
+        }
+      ]
+    },
+    {
+      "county": "高雄市",
+      "region": "南部",
+      "overview": "第一殯儀館、仁武、大社、橋頭等公立館區，金爐與使用規定依各場館。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "火化優惠日期請查當年度日曆；冷藏、禮廳、金爐及塔位依官方最新費表。",
+        "冷凍寄存一般原則最長2個月，展延須依規定提出。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "高雄市殯葬管理處火葬場",
+          "ownership": "公立",
+          "address": "高雄市三民區本館路600巷20號",
+          "phone": "07-3816316",
+          "telHref": "tel:073816316"
+        },
+        {
+          "type": "殯儀館",
+          "name": "高雄市殯葬管理處第一殯儀館",
+          "ownership": "公立",
+          "address": "高雄市三民區本館路600巷20號",
+          "phone": "07-3816316",
+          "telHref": "tel:073816316"
+        },
+        {
+          "type": "殯儀館",
+          "name": "高雄市殯葬管理處第二殯儀館大社分館",
+          "ownership": "公立",
+          "address": "高雄市大社區和平路二段291號",
+          "phone": "（07）355-7991~3",
+          "telHref": null
+        },
+        {
+          "type": "殯儀館",
+          "name": "高雄市殯葬管理處第二殯儀館仁武本館",
+          "ownership": "公立",
+          "address": "高雄市仁武區文學三街167號",
+          "phone": "07-3718159",
+          "telHref": "tel:073718159"
+        },
+        {
+          "type": "殯儀館",
+          "name": "高雄市殯葬管理處橋頭館",
+          "ownership": "公立",
+          "address": "高雄市橋頭區白樹里甲樹路170號",
+          "phone": "07-612-8891",
+          "telHref": "tel:076128891"
+        },
+        {
+          "type": "火化場",
+          "name": "高雄市第二殯儀館火化場",
+          "ownership": "公立",
+          "address": "高雄市仁武區仁福村公館一巷71號",
+          "phone": "07-3729941",
+          "telHref": "tel:073729941"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "殯葬管理處｜最新收費附表與日曆",
+          "url": "https://mso.kcg.gov.tw/cp.aspx?n=DEE91BE9A41A289A"
+        },
+        {
+          "title": "高雄市收費法規",
+          "url": "https://outlaw.kcg.gov.tw/LawContent.aspx?id=GL000587"
+        },
+        {
+          "title": "各項申辦程序",
+          "url": "https://mso.kcg.gov.tw/News.aspx?n=0B7AC9EC13DB1D79&sms=D5EF92477DAEB86D"
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "region": "南部",
+      "overview": "屏東市、枋寮、高樹等公立場館的收費基準不同。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "屏東市火化",
+          "details": "屏東市及麟洛籍4,500元；縣內其他鄉鎮9,000元；外縣市10,000元。"
+        },
+        {
+          "item": "屏東市冷藏等",
+          "details": "冷藏400、停柩300、靈堂200元／日；正廳1,500元／次、淨身室200元／次。"
+        },
+        {
+          "item": "高樹鄉火化",
+          "details": "本鄉籍4,000元，外鄉籍8,000元。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "特定回饋地區、低收入戶及中低收入戶可能適用不同減免。",
+        "枋寮與其他館所請查各自費率。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "枋寮鄉立殯儀館",
+          "ownership": "公立",
+          "address": "屏東縣枋寮鄉玉泉村青山路133號",
+          "phone": "08-8791557",
+          "telHref": "tel:088791557"
+        },
+        {
+          "type": "火化場",
+          "name": "屏東市立火化場",
+          "ownership": "公立",
+          "address": "屏東縣屏東市民生東路11巷11號",
+          "phone": "08-7221261",
+          "telHref": "tel:087221261"
+        },
+        {
+          "type": "殯儀館",
+          "name": "屏東市立殯儀館",
+          "ownership": "公立",
+          "address": "屏東縣屏東市民生東路11巷11號",
+          "phone": "08-7221261",
+          "telHref": "tel:087221261"
+        },
+        {
+          "type": "火化場",
+          "name": "枋寮鄉立火化場",
+          "ownership": "公立",
+          "address": "屏東縣枋寮鄉玉泉村青山路133號",
+          "phone": "08-8791757",
+          "telHref": "tel:088791757"
+        },
+        {
+          "type": "火化場",
+          "name": "高樹鄉立火化場",
+          "ownership": "公立",
+          "address": "屏東縣高樹鄉東興村和豐巷24-1號",
+          "phone": "08-7965862",
+          "telHref": "tel:087965862"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "屏東市殯葬管理所收費",
+          "url": "https://mort.ptcg.gov.tw/Content.aspx?pid=10&w=01"
+        },
+        {
+          "title": "高樹鄉殯葬管理所規費",
+          "url": "https://mso.gaushu.gov.tw/03/P03S01.aspx"
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "region": "東部",
+      "overview": "員山福園、羅東壽園分別提供相關殯葬服務。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "縣立福園公告收費及申請資訊；羅東壽園另有管理規定。",
+        "火化遲到、棺木尺寸、金紙處理及其他使用規則，請與館方事前確認。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "宜蘭縣立殯葬管理所(員山福園)殯儀館",
+          "ownership": "公立",
+          "address": "宜蘭縣員山鄉湖東村蜊埤路27號",
+          "phone": "03-9220433",
+          "telHref": "tel:039220433"
+        },
+        {
+          "type": "火化場",
+          "name": "羅東鎮立壽園火化場",
+          "ownership": "公立",
+          "address": "宜蘭縣冬山鄉進偉六路100號",
+          "phone": "03-9898845",
+          "telHref": "tel:039898845"
+        },
+        {
+          "type": "殯儀館",
+          "name": "羅東鎮立壽園殯儀館",
+          "ownership": "公立",
+          "address": "宜蘭縣冬山鄉進偉六路100號",
+          "phone": "03-9898845",
+          "telHref": "tel:039898845"
+        },
+        {
+          "type": "火化場",
+          "name": "宜蘭縣立殯葬管理所(員山福園)火化場",
+          "ownership": "公立",
+          "address": "宜蘭縣員山鄉湖東村蜊埤路27號",
+          "phone": "03-9220433",
+          "telHref": "tel:039220433"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "縣立殯葬設施最新收費",
+          "url": "https://fuyuan.e-land.gov.tw/cp.aspx?n=10632"
+        },
+        {
+          "title": "福園管理規則",
+          "url": "https://fuyuan.e-land.gov.tw/cp.aspx?n=6273"
+        }
+      ]
+    },
+    {
+      "county": "花蓮縣",
+      "region": "東部",
+      "overview": "花蓮市、鳳林、玉里、瑞穗、吉安等設施各有主管機關。",
+      "feeCoverage": "部分常見政府規費摘錄",
+      "feeHighlights": [
+        {
+          "item": "鳳林火化",
+          "details": "本鎮5,000元、本鎮原住民4,000元；縣內外鎮9,000元、縣內外鎮原住民8,100元。"
+        }
+      ],
+      "announcedChanges": [],
+      "familyNotes": [
+        "花蓮市115年起有新收費規定；鳳林費率不適用其他場館。",
+        "戶籍、原住民身分與社福證明可能影響費用。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "花蓮市立殯儀館",
+          "ownership": "公立",
+          "address": "花蓮縣花蓮市博愛街10-3號",
+          "phone": "03-8320765",
+          "telHref": "tel:038320765"
+        },
+        {
+          "type": "火化場",
+          "name": "玉里鎮松浦火化場",
+          "ownership": "公立",
+          "address": "花蓮縣玉里鎮松浦里25鄰萬麗路208號",
+          "phone": "(038)883-166",
+          "telHref": "tel:038883166"
+        },
+        {
+          "type": "火化場",
+          "name": "吉安鄉慈雲山火化場",
+          "ownership": "公立",
+          "address": "花蓮縣吉安鄉福興村慈雲山1號",
+          "phone": "(038)523-126",
+          "telHref": "tel:038523126"
+        },
+        {
+          "type": "火化場",
+          "name": "瑞穗鄉立火化場",
+          "ownership": "公立",
+          "address": "花蓮縣瑞穗鄉瑞美村仁愛路234號",
+          "phone": "(038)872222轉170",
+          "telHref": null
+        },
+        {
+          "type": "火化場",
+          "name": "鳳林鎮第一公墓火化場",
+          "ownership": "公立",
+          "address": "花蓮縣鳳林鎮鳳信里民權路21巷26號",
+          "phone": "03-8762771ext166-168",
+          "telHref": null
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "花蓮市115年收費公告",
+          "url": "https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=Mzc2NTU1MTAwQV8xMTQwMDM2NjE5Q19BVFRBQ0g0LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzA1L3JlbGZpbGUvMTAwMTAvNzkxMTk2L2E1NzdkODAyLWRiMGItNGRmYS1hMzllLTc2NWQxMGYwNGY1OC5wZGY%3D#page=1"
+        },
+        {
+          "title": "鳳林鎮殯葬設施收費",
+          "url": "https://tower.fonglin.gov.tw/03/P03S01.aspx"
+        }
+      ]
+    },
+    {
+      "county": "臺東縣",
+      "region": "東部",
+      "overview": "臺東市及成功鎮各有公立設施，殯儀與火化服務依所在地安排。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "臺東市行政受理時間週一至五08:00–12:00、12:30–16:00；繳費至15:30，殯儀館24小時。",
+        "火化休爐日、假日領遺體及費用請先聯絡場館。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "臺東市立殯儀館",
+          "ownership": "公立",
+          "address": "臺東縣台東市民航路200巷150號",
+          "phone": "089-230016",
+          "telHref": "tel:089230016"
+        },
+        {
+          "type": "火化場",
+          "name": "台東市火化場",
+          "ownership": "公立",
+          "address": "臺東縣台東市民航路200巷150號",
+          "phone": "089-230016",
+          "telHref": "tel:089230016"
+        },
+        {
+          "type": "火化場",
+          "name": "成功鎮火葬場",
+          "ownership": "公立",
+          "address": "臺東縣成功鎮中山路176號",
+          "phone": "089-853226",
+          "telHref": "tel:089853226"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "臺東市殯葬管理所服務時間",
+          "url": "https://mso.taitungcity.gov.tw/ContentView.aspx?alias=Cht_ServiceTime&id=8"
+        },
+        {
+          "title": "市公所設施規費附表",
+          "url": "https://mso.taitungcity.gov.tw/RowContent.aspx?alias=Cht_FuneralRegulations&id=50"
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "region": "離島",
+      "overview": "菊島福園提供縣立殯儀與火化相關設施。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "跨島接運及船班、天候可能影響時程，請預留安排時間。",
+        "115年公報有規定更新；使用公立設施、減免與改期退費請洽福園。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "澎湖縣菊島福園(火化場)",
+          "ownership": "公立",
+          "address": "澎湖縣馬公市光華里150號",
+          "phone": "06-9221655",
+          "telHref": "tel:069221655"
+        },
+        {
+          "type": "殯儀館",
+          "name": "澎湖縣菊島福園(殯儀館)",
+          "ownership": "公立",
+          "address": "澎湖縣馬公市光華里150號",
+          "phone": "06-9221655",
+          "telHref": "tel:069221655"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "澎湖縣政府115年2月公報",
+          "url": "https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F202602101204020.pdf&filedisplay=%E6%BE%8E%E6%B9%96%E7%B8%A3%E6%94%BF%E5%BA%9C%E5%85%AC%E5%A0%B1115%E5%B9%B4%E7%AC%AC2%E6%9C%9F.pdf&flag=pdf#page=21"
+        }
+      ]
+    },
+    {
+      "county": "金門縣",
+      "region": "離島",
+      "overview": "仙州福園為主要縣立殯葬設施。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "115年自治條例已有修正；費用與優惠可能受戶籍、曾設籍條件影響。",
+        "自然葬、塔位及跨島接運等事項請洽管理所。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "火化場",
+          "name": "金門縣殯葬所(仙州福園)-火化場",
+          "ownership": "公立",
+          "address": "金門縣金寧鄉榜林村東洲68號",
+          "phone": "(082)322-379",
+          "telHref": "tel:082322379"
+        },
+        {
+          "type": "殯儀館",
+          "name": "金門縣殯葬所(仙州福園)-殯儀館",
+          "ownership": "公立",
+          "address": "金門縣金寧鄉榜林村東洲68號",
+          "phone": "082-322379",
+          "telHref": "tel:082322379"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "金門公立殯葬設施規費標準",
+          "url": "https://law.kinmen.gov.tw/LawContent.aspx?id=FL051817&media=print"
+        },
+        {
+          "title": "115年縣自治條例",
+          "url": "https://law.kinmen.gov.tw/LawContent.aspx?id=FL002313&kw="
+        },
+        {
+          "title": "金門殯葬管理所Q&A",
+          "url": "https://kmms.kinmen.gov.tw/qa.asp?page=3"
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "region": "離島",
+      "overview": "南竿、北竿、東引等島有公立殯葬設施；各島服務內容及交通條件不同。",
+      "feeCoverage": "僅提供官方查詢入口",
+      "feeHighlights": [],
+      "announcedChanges": [],
+      "familyNotes": [
+        "115年11月縣府公告公立火化及骨灰（骸）存放對低收入戶、中低收入戶的免收費規定，追溯115年1月1日。",
+        "跨島運送、天候與火化場實際服務狀況，請先向當地管理單位確認。"
+      ],
+      "publicFacilityDirectory": [
+        {
+          "type": "殯儀館",
+          "name": "北竿鄉殯儀館",
+          "ownership": "公立",
+          "address": null,
+          "phone": "0836-55218",
+          "telHref": "tel:083655218"
+        },
+        {
+          "type": "殯儀館",
+          "name": "東引鄉殯儀館",
+          "ownership": "公立",
+          "address": "連江縣東引鄉樂華村177號",
+          "phone": "0836-76206",
+          "telHref": "tel:083676206"
+        },
+        {
+          "type": "火化場",
+          "name": "南竿羽化館",
+          "ownership": "公立",
+          "address": "連江縣南竿鄉清水村132號",
+          "phone": "0836-22757",
+          "telHref": "tel:083622757"
+        },
+        {
+          "type": "殯儀館",
+          "name": "南竿鄉成功山殯儀館",
+          "ownership": "公立",
+          "address": "連江縣南竿鄉福澳村144號",
+          "phone": "0836-22316",
+          "telHref": "tel:083622316"
+        }
+      ],
+      "officialSources": [
+        {
+          "title": "115年11月12日縣減免規定",
+          "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000669"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "counties": 22,
+    "publicFacilityRecords": 78,
+    "announcedChanges": 2,
+    "familyFAQs": 7
+  }
+}
