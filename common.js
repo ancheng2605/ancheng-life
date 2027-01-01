@@ -31,6 +31,7 @@
       ['burial.html', '火葬／土葬／環保葬'],
       ['memorial.html', '百日・對年・三年與合爐'],
       ['fees.html', '公立殯葬規費參考'],
+      ['funeral-guide.html', '全臺殯葬設施與費用指南'],
       ['calculator.html', '治喪費用試算'],
       ['handbook.html', '治喪安心手札']
     ],
@@ -39,6 +40,7 @@
       ['western.html', '西式追思流程'],
       ['burial.html', '火葬／土葬／環保葬'],
       ['memorial.html', '百日・對年・三年與合爐'],
+      ['funeral-guide.html', '全臺殯葬設施與費用指南'],
       ['incense.html', '金誠金香舖']
     ]
   };
